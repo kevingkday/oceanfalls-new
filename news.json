@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-22",
+  "lastUpdated": "2026-11-29",
   "signals": [
     {
       "theme": "Enterprise Edge & Sovereign AI",
@@ -11,6 +11,46 @@
       "oceanFallsAngle": "Ocean Falls builds local, on-prem inference in B.C. so organizations that need data to stay under Canadian law don’t have to wait for a share of a 500 MW national pledge that still has no timeline or access rules.",
       "url": "https://www.cbc.ca/news/business/compute-canada-sovereignty-ai-9.7428523",
       "pinned": true
+    },
+    {
+      "theme": "Enterprise Edge & Sovereign AI",
+      "date": "2026-11-26",
+      "dateDisplay": "November 2026",
+      "outlet": "BetaKit / ISED Canada",
+      "headline": "Ottawa will now cover 80% of AI compute bought from Canadian sovereign providers",
+      "theFact": "The federal government added $700 million to the AI Compute Access Fund, bringing it to $1 billion, and opened a first sector call for health and life sciences projects that runs until Jan. 4, 2027. Eligible small and medium-sized firms can now recover up to 80% of compute costs from a sovereign, Canadian-owned provider, compared with 50% for other cloud compute and the 67% previously offered for Canadian providers.",
+      "oceanFallsAngle": "A wider subsidy gap in favour of Canadian-owned compute strengthens demand for small, Canadian-owned inference capacity like Ocean Falls' B.C. MicroNodes, especially for health data that has to stay in Canada.",
+      "url": "https://betakit.com/feds-will-now-pay-80-percent-of-costs-under-ai-compute-access-fund-if-purchased-from-a-sovereign-provider/"
+    },
+    {
+      "theme": "Digital Infrastructure Risk & Insurance",
+      "date": "2026-11-25",
+      "dateDisplay": "November 2026",
+      "outlet": "Insurance Times / Swiss Re",
+      "headline": "Swiss Re: bigger data centres will mean bigger, more complicated claims",
+      "theFact": "At Swiss Re's 2027/28 market outlook briefing in London, Jason Richards, CEO of P&C reinsurance for the UK and Ireland, warned that \"as these data centres get bigger, the claims will get bigger and the claims will get more complicated,\" with losses spanning construction, cargo, property and business interruption and involving separate owners, tenants and contractors. Swiss Re estimates AI, data-centre and renewable-energy investment could generate around $200 billion in cumulative insurance premiums by 2030.",
+      "oceanFallsAngle": "Spreading inference across many small sub-10 MW sites, with a captive program behind them, keeps each loss smaller and simpler than a single hyperscale campus claim.",
+      "url": "https://www.insurancetimes.co.uk/news/data-centre-boom-set-to-drive-bigger-and-more-complicated-claims/1460341.article"
+    },
+    {
+      "theme": "Community & Environmental Backlash",
+      "date": "2026-11-24",
+      "dateDisplay": "November 2026",
+      "outlet": "The Sarnia Journal",
+      "headline": "Sarnia orders data-centre zoning rules after residents push for a 12-month moratorium",
+      "theFact": "On November 23, Sarnia City Council asked staff to report on a planning and zoning framework for AI data centres, but it did not enact the interim control bylaw that the Stop Datacentres Sarnia campaign wanted. Campaigners sought a 12-month pause to study electricity demand, water use, noise, backup generators and infrastructure costs.",
+      "oceanFallsAngle": "Ocean Falls' small brownfield and on-premise MicroNode sites avoid the scale of power, water and noise that is pushing Ontario towns to write new data-centre rules.",
+      "url": "https://thesarniajournal.ca/news/sarnia-council-agrees-to-study-data-centre-rules-but-stops-short-of-development-moratorium"
+    },
+    {
+      "theme": "Utility Interconnect Bottlenecks",
+      "date": "2026-11-20",
+      "dateDisplay": "November 2026",
+      "outlet": "Canada's National Observer",
+      "headline": "Eleven Alberta data centres ask for exactly 74.9 MW, just under the 75 MW large-load line",
+      "theFact": "A Canada's National Observer analysis found 20 Alberta data-centre grid requests under the 75 MW \"large load\" threshold, 11 of them for exactly 74.9 MW and some only a few hundred metres apart, seeking more than 1,200 MW combined. Projects at 75 MW or more must bring their own generation, and University of Calgary economist Blake Shaffer says 20 sub-threshold projects together now constitute \"a large load in and of itself.\"",
+      "oceanFallsAngle": "When even 74.9 MW requests are piling into a provincial queue, Ocean Falls' sub-10 MW brownfield sites and on-premise MicroNodes put inference capacity where it can actually connect.",
+      "url": "https://www.nationalobserver.com/2026/11/19/investigations/why-are-so-many-data-centres-requesting-exactly-749-megawatts-power"
     },
     {
       "theme": "Enterprise Edge & Sovereign AI",
@@ -31,46 +71,6 @@
       "theFact": "Alberta's Bill 42 would bar data centres that draw 10 MW or more from being built within 600 metres of the nearest home or on the province's highest-quality farmland, and the province said about 30 per cent of current proposals would likely be affected. Technology Minister Nate Glubish said existing brownfield sites and designated industrial zones could be exempt from the setbacks, and the bill would also make data centres pay for their own power infrastructure and use close to zero water for cooling.",
       "oceanFallsAngle": "Alberta is writing brownfield exemptions and sub-10 MW thresholds into law, and those are the two things Ocean Falls already builds its site selection around.",
       "url": "https://www.cbc.ca/news/canada/edmonton/alberta-proposed-restrictions-data-centres-9.7427099"
-    },
-    {
-      "theme": "Digital Infrastructure Risk & Insurance",
-      "date": "2026-11-18",
-      "dateDisplay": "November 2026",
-      "outlet": "Insurance Business",
-      "headline": "Hyperscale campuses are worth up to $45B, but insurers top out at $5–10B",
-      "theFact": "A new LGT Capital Partners paper says AI hyperscale campuses carry $30 billion to $45 billion or more in insurable value, while the conventional property market's effective limit for a single risk generally tops out at $5 billion to $10 billion. LGT cites market estimates that one-third to half of data-centre value is currently uninsured, and Moody's analysts noted in March 2026 that investors including Blackstone reportedly passed on data-centre debt because coverage was insufficient.",
-      "oceanFallsAngle": "A sub-10 MW site keeps each insured value small enough for ordinary property capacity, and it is the kind of risk a captive program can write, while hyperscale campuses go partly uninsured.",
-      "url": "https://www.insurancebusinessmag.com/us/news/technology/data-center-values-outstrip-insurance-capacity-as-ai-buildout-accelerates-597876.aspx"
-    },
-    {
-      "theme": "Community & Environmental Backlash",
-      "date": "2026-11-18",
-      "dateDisplay": "November 2026",
-      "outlet": "Sitka Media",
-      "headline": "Vancouver council votes unanimously for third-party impact checks on AI data centres",
-      "theFact": "Vancouver city council unanimously passed Coun. Lucy Maloney's motion directing staff to urgently develop a Bulk Data Storage Public Impact Requirement. Before any rezoning or permitting, applicants would have to commission a third-party assessment of water, greenhouse gas emissions, air contaminants, noise and heat, mitigation including heat recovery, and employment impacts.",
-      "oceanFallsAngle": "As Vancouver adds third-party impact studies for big urban data centres, small brownfield sites and on-prem MicroNodes with a light local footprint become the easier way to get compute built in B.C.",
-      "url": "https://www.sitkamedia.ca/watch-vancouver-city-council-votes-unanimously-to-address-the-risks-of-ai-data-centres/"
-    },
-    {
-      "theme": "Utility Interconnect Bottlenecks",
-      "date": "2026-11-17",
-      "dateDisplay": "November 2026",
-      "outlet": "ThinkPol",
-      "headline": "B.C. has 800 MW of data-centre asks, a 400 MW target, and no decision yet",
-      "theFact": "BC Hydro's 2026 Call for Demand drew 15 applications totalling close to 800 megawatts, about twice the province's two-year allocation target of up to 400 MW, and the September 2026 notification date has slipped until after the provincial government transition. The delay lands as Telus pulls out of two Vancouver AI data centres and says it will focus on expanding its existing Kamloops site.",
-      "oceanFallsAngle": "Sites that ask for less than 10 MW stay out of B.C.'s competitive call and use the ordinary connection process, so Ocean Falls' sub-10 MW brownfield sites skip the queue that has stalled 800 MW of requests.",
-      "url": "https://thinkpol.ca/2026/11/17/telus-quits-vancouver-ai-data-centres-as-b-c-holds-off-on-deciding-who-gets-the-power/"
-    },
-    {
-      "theme": "Utility Interconnect Bottlenecks",
-      "date": "2026-11-10",
-      "dateDisplay": "November 2026",
-      "outlet": "Mission Critical Research / IESO",
-      "headline": "Ontario Is Writing Data Centre Grid Rules Into Its Market Rules, for Every Load Above 10 MW",
-      "theFact": "Ontario’s IESO is moving its technical requirements for large computational loads into the province’s Market Rules, with the proposed amendments going to a webinar on November 19 and the rule change targeted for Q2 2027. The requirements cover connection, reactive power, oscillation, ramp rates and ride-through, and apply to every transmission-connected computational load and to distribution-connected loads above 10 MW.",
-      "oceanFallsAngle": "Ocean Falls’ sub-10 MW brownfield siting stays under the size where grid operators from B.C. to Ontario are adding competitive calls and new technical obligations for data centres.",
-      "url": "https://research.missioncriticalengineers.com/article-ieso"
     }
   ]
 }
