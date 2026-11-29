@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-22",
+  "lastUpdated": "2026-11-29",
   "facilities": [
     {
       "id": "national:ieso:3019",
@@ -802,10 +802,11 @@
       "site_type": "datacentre",
       "developer": "Synapse",
       "noise_radius_m": 4000,
-      "notes": "Synapse Data Centre Project",
-      "source_url": "",
+      "notes": "Synapse Data Centre Project. Update (Nov 27, 2026): the AUC denied the associated 1.4 GW power plant in August 2026 and Synapse abandoned its Olds development permit (see the national:watchlist:adcw:synapse-olds record). This appears to duplicate that record.",
+      "source_url": "https://www.stalbertgazette.com/beyond-local/alberta-finance-minister-jason-nixon-opposes-agricultural-land-rezoning-for-data-centre-project-13068180",
       "ai_tag": 0,
-      "is_visible": 1
+      "is_visible": 1,
+      "last_verified": "2026-11-29"
     },
     {
       "id": "national:watchlist:adcw:beacon-harry-smith",
@@ -1300,10 +1301,11 @@
       "site_type": "ai_datacentre",
       "developer": "Synapse Real Estate Corp.",
       "noise_radius_m": 4000,
-      "notes": "A proposed 1 GW AI data centre campus in Olds.",
-      "source_url": "https://albertadatacentrewatch.ca/projects/synapse-olds-data-centre/",
+      "notes": "A proposed 1 GW AI data centre campus in Olds. Update (Nov 27, 2026, The Albertan via St. Albert Gazette): in August 2026 the AUC denied Synapse's 1.4 GW gas-fired power plant with attached data centre in Olds, citing more than 700 residences within 800 m, and the company then abandoned its development permit for the Olds site. Synapse is now holding preliminary talks with Clearwater County about a 1 GW campus on agricultural land; no application has been filed there. Status is left as-is for Kevin to decide whether to mark it cancelled or hide it.",
+      "source_url": "https://www.stalbertgazette.com/beyond-local/alberta-finance-minister-jason-nixon-opposes-agricultural-land-rezoning-for-data-centre-project-13068180",
       "ai_tag": 1,
-      "is_visible": 1
+      "is_visible": 1,
+      "last_verified": "2026-11-29"
     },
     {
       "id": "national:watchlist:adcw:data-district-olds",
@@ -1433,10 +1435,12 @@
       "site_type": "datacentre",
       "developer": "Mihta Askiy Datacenter LP / Cree Ative Datacenter Corp GP",
       "noise_radius_m": 4000,
-      "notes": "A majority Woodland Cree First Nation-owned proposal to reuse the former Carmon Creek industrial site for a 650 MW data centre and natural-gas power plant.",
-      "source_url": "https://albertadatacentrewatch.ca/projects/mihta-askiy-data-centre/",
+      "notes": "A majority Woodland Cree First Nation-owned proposal to reuse the former Carmon Creek industrial site for a 650 MW data centre and natural-gas power plant. Nov 24, 2026: Sovereign Digital Infrastructure Corp. (SDI) announced Alberta Utilities Commission approval to build and operate the 650 MW gas-fired Mihta Askiy Data Center Power Plant on a previously permitted, partially built brownfield site about 40 km northeast of Peace River (Carmon Creek industrial area). Simple-cycle operation is planned for 2028 and combined-cycle for 2029. The co-located data centre will be built in two phases starting in 2027, with closed-loop direct-to-chip cooling and a final investment decision targeted for early 2027. The Logic (Nov 24) reports the data centre is expected to consume up to 600 MW by 2031, as a joint venture of Woodland Cree First Nation and SDI. Map pin is approximate.",
+      "source_url": "https://sovereigndigitalinfrastructure.com/FINAL-AUC-Approval-News-Release.pdf",
       "ai_tag": 0,
-      "is_visible": 1
+      "is_visible": 1,
+      "interconnect_status": "Behind-the-meter: AUC approved the 650 MW natural gas-fired Mihta Askiy Data Center Power Plant (Nov 2026); proceeding under Alberta's Bring-Your-Own-Generation framework",
+      "last_verified": "2026-11-29"
     },
     {
       "id": "national:watchlist:adcw:malachite-one",
@@ -1536,6 +1540,27 @@
       "ai_tag": 1,
       "is_visible": 1,
       "last_verified": "2026-11-22"
+    },
+    {
+      "id": "national:news:iren-canal-flats-2026",
+      "name": "IREN Canal Flats AI data centre expansion",
+      "city": "Canal Flats",
+      "province_state": "BC",
+      "address": "Behind IREN's existing 10-acre Canal Flats campus (industrial zone), Canal Flats, BC",
+      "lat": 50.155,
+      "lng": -115.81,
+      "capacity_mw": null,
+      "capacity_display": "Unknown (expansion of existing site)",
+      "proposal_status": "announced",
+      "site_type": "ai_datacentre",
+      "developer": "IREN Ltd.",
+      "noise_radius_m": null,
+      "notes": "IREN (formerly Iris Energy) plans new AI computing facilities behind its existing Canal Flats campus, which has operated since 2019, with construction throughout 2027 and at least 200 short-term construction jobs. IREN says the expansion will not require new power or local water for cooling and will use a closed-loop cooling system. An open house was held Nov 17, 2026. IREN also runs B.C. data centres in Prince George and Mackenzie, and its three B.C. sites employ 275 people. Map pin is approximate (village centre).",
+      "source_url": "https://www.columbiavalleypioneer.com/iren-to-expand-hold-open-house/",
+      "interconnect_status": "Expansion will not require new power (IREN, Nov 2026)",
+      "ai_tag": 1,
+      "is_visible": 1,
+      "last_verified": "2026-11-29"
     }
   ]
 }
