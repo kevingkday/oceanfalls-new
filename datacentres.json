@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-06",
   "facilities": [
     {
       "id": "national:ieso:3019",
@@ -1515,11 +1515,11 @@
       "site_type": "ai_datacentre",
       "developer": "Westbank",
       "noise_radius_m": null,
-      "notes": "Telus withdrew as co-developer (Nov 2026). Westbank says it is proceeding with a new partner to be announced. The site still needs rezoning from industrial to comprehensive development to allow Bulk Data Storage, and a city Q&A period runs Dec 2–15, 2026. On Nov 18 Vancouver council passed a motion requiring third-party impact assessments for bulk data storage.",
+      "notes": "Telus withdrew as co-developer (Nov 2026). Westbank says it is proceeding with a new partner to be announced. The site still needs rezoning from industrial to comprehensive development to allow Bulk Data Storage, and a city Q&A period runs Dec 2–15, 2026. On Nov 18 Vancouver council passed a motion requiring third-party impact assessments for bulk data storage. Dec 4, 2026 (The Logic, https://thelogic.co/news/b-c-s-data-centres-are-getting-tangled-up-in-politics-and-protests/): Westbank confirmed it is still moving ahead with its proposed Vancouver data centres after Telus's departure, which it called a mutual decision, and expects to have news on the project in the new year. Westbank highlighted plans to feed waste heat into a district energy system and said it is commissioning an independent study of the project's potential environmental impacts as part of its rezoning conditions.",
       "source_url": "https://thinkpol.ca/2026/11/17/telus-quits-vancouver-ai-data-centres-as-b-c-holds-off-on-deciding-who-gets-the-power/",
       "ai_tag": 1,
       "is_visible": 1,
-      "last_verified": "2026-11-22"
+      "last_verified": "2026-12-06"
     },
     {
       "id": "national:news:westbank-150-west-georgia-2026",
@@ -1535,11 +1535,11 @@
       "site_type": "ai_datacentre",
       "developer": "Westbank",
       "noise_radius_m": null,
-      "notes": "Planned new 400,000 sq ft facility beside B.C. Place, originally slated for 2029 with Telus. Telus withdrew in Nov 2026, and Westbank says it will proceed with a new partner.",
+      "notes": "Planned new 400,000 sq ft facility beside B.C. Place, originally slated for 2029 with Telus. Telus withdrew in Nov 2026, and Westbank says it will proceed with a new partner. Dec 4, 2026 (The Logic, https://thelogic.co/news/b-c-s-data-centres-are-getting-tangled-up-in-politics-and-protests/): Westbank confirmed it is still moving ahead with its proposed Vancouver data centres and expects to have news in the new year.",
       "source_url": "https://thinkpol.ca/2026/11/17/telus-quits-vancouver-ai-data-centres-as-b-c-holds-off-on-deciding-who-gets-the-power/",
       "ai_tag": 1,
       "is_visible": 1,
-      "last_verified": "2026-11-22"
+      "last_verified": "2026-12-06"
     },
     {
       "id": "national:news:iren-canal-flats-2026",
@@ -1555,12 +1555,74 @@
       "site_type": "ai_datacentre",
       "developer": "IREN Ltd.",
       "noise_radius_m": null,
-      "notes": "IREN (formerly Iris Energy) plans new AI computing facilities behind its existing Canal Flats campus, which has operated since 2019, with construction throughout 2027 and at least 200 short-term construction jobs. IREN says the expansion will not require new power or local water for cooling and will use a closed-loop cooling system. An open house was held Nov 17, 2026. IREN also runs B.C. data centres in Prince George and Mackenzie, and its three B.C. sites employ 275 people. Map pin is approximate (village centre).",
+      "notes": "IREN (formerly Iris Energy) plans new AI computing facilities behind its existing Canal Flats campus, which has operated since 2019, with construction throughout 2027 and at least 200 short-term construction jobs. IREN says the expansion will not require new power or local water for cooling and will use a closed-loop cooling system. An open house was held Nov 17, 2026. IREN also runs B.C. data centres in Prince George and Mackenzie, and its three B.C. sites employ 275 people. Map pin is approximate (village centre). Dec 4, 2026 (The Logic, https://thelogic.co/news/b-c-s-data-centres-are-getting-tangled-up-in-politics-and-protests/): IREN spokesperson Matt Epting said IREN is upgrading its existing B.C. data centres in Canal Flats, Mackenzie and Prince George, initially opened to mine bitcoin, to handle AI workloads, with 180 MW of electricity already secured across them.",
       "source_url": "https://www.columbiavalleypioneer.com/iren-to-expand-hold-open-house/",
       "interconnect_status": "Expansion will not require new power (IREN, Nov 2026)",
       "ai_tag": 1,
       "is_visible": 1,
-      "last_verified": "2026-11-29"
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "national:news:wave-infra-junction42-2026",
+      "name": "Wave Infra Junction 42 data centre and AI research lab",
+      "city": "Red Deer County",
+      "province_state": "AB",
+      "address": "Near the Junction 42 truck stop, south of Red Deer (5.59 ha proposed for rezoning from agricultural to medium industrial)",
+      "lat": 52.11,
+      "lng": -113.79,
+      "capacity_mw": 5,
+      "capacity_display": "5",
+      "proposal_status": "rejected",
+      "site_type": "ai_datacentre",
+      "developer": "Wave Infra",
+      "noise_radius_m": null,
+      "notes": "Proposed $300-million, 5 MW data centre and AI research lab; Wave Infra's site said it aimed to be operational by early 2028. On Dec. 1, 2026, Red Deer County council voted 4-3 against second reading of the local area structure plan amendment, which made the rezoning vote unnecessary, after a public hearing with more than 100 attendees and over 150 written submissions; the Town of Penhold also submitted opposition. Residents raised heat, water use, utility bills, noise, emissions, wildlife, fire response and farmland loss. Map pin is approximate.",
+      "source_url": "https://www.cbc.ca/news/canada/edmonton/red-deer-county-rejects-data-centre-rezoning-9.7448542",
+      "ai_tag": 1,
+      "is_visible": 1,
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "national:news:waswanipi-micro-edge-2026",
+      "name": "E-New Data Corp Cree sovereign micro-edge data centre (concept)",
+      "city": "Waswanipi",
+      "province_state": "QC",
+      "address": "Waswanipi, QC (site not chosen; three possible sites suggested, including the community's old arena)",
+      "lat": 49.69,
+      "lng": -75.96,
+      "capacity_mw": 1,
+      "capacity_display": "1",
+      "proposal_status": "proposed",
+      "site_type": "datacentre",
+      "developer": "E-New Data Corp (Sam Gull)",
+      "noise_radius_m": null,
+      "notes": "Concept for a Cree sovereign micro-edge data centre: a 40-foot container hosting 10 to 20 servers at first, air-cooled with no water use, intended to keep regional data (e.g., mining safety, health services) within Cree territory. The proponent has not yet approached Waswanipi Council; the Cree Nation Government's Social Economy Round Table provided funding in 2024. Hydro-Québec is considering nearly tripling data-centre electricity rates, and Gull planned to argue at the energy board in December 2026 that his 1 MW project should not face the higher rates. Map pin is approximate (community centre).",
+      "source_url": "https://www.theregional.com/digital-sovereignty-proposed-waswanipi-data-centre-responds-to-controversy/",
+      "ai_tag": 0,
+      "is_visible": 1,
+      "utility": "Hydro-Québec",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "national:news:atikokan-tnsi-2026",
+      "name": "True North Sustainable Infrastructure (TNSI) data centre proposal",
+      "city": "Atikokan",
+      "province_state": "ON",
+      "address": "Atikokan, ON (site not disclosed)",
+      "lat": 48.757,
+      "lng": -91.622,
+      "capacity_mw": null,
+      "capacity_display": "Unknown (described by a resident at the Nov. 30 meeting as a 200 MW project)",
+      "proposal_status": "proposed",
+      "site_type": "datacentre",
+      "developer": "True North Sustainable Infrastructure",
+      "noise_radius_m": null,
+      "notes": "TNSI's Shawn Bouchard presented the proposal at a special Atikokan council meeting on Nov. 30, 2026, attended by at least 75 residents, some with protest signs. TNSI committed to a closed-loop water system, low noise and paying the full cost of grid connection and upgrades, and agreed to fund a third-party study and a community open house. No zoning vote has been scheduled. Map pin is approximate (town centre).",
+      "source_url": "https://www.nwonewswatch.com/local-journalism-initiative-lji/atikokan-residents-voice-opposition-to-proposed-data-centre-13079732",
+      "ai_tag": 0,
+      "is_visible": 1,
+      "interconnect_status": "TNSI says it will pay the full cost of power grid connection and upgrades (Nov. 30, 2026 council presentation)",
+      "last_verified": "2026-12-06"
     }
   ]
 }
