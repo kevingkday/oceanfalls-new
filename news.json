@@ -13,6 +13,28 @@
       "pinned": true
     },
     {
+      "theme": "Enterprise Edge & Sovereign AI",
+      "date": "2026-12-04",
+      "dateDisplay": "December 2026",
+      "outlet": "TheRegional / The Nation (Local Journalism Initiative)",
+      "headline": "A Cree entrepreneur pitches a 1 MW 'sovereign micro-edge' data centre in a shipping container",
+      "theFact": "E-New Data Corp owner Sam Gull is proposing a Cree sovereign micro-edge data centre in Waswanipi, Que.: a 40-foot container hosting 10 to 20 servers at first, air-cooled with no water use, to keep regional data such as mining-safety and health information in the territory. With Hydro-Québec considering nearly tripling data-centre electricity rates and only 7% of Quebec data centres under 10 MW, Gull plans to argue at the energy board in December that his 1 MW project should not face the higher rates.",
+      "oceanFallsAngle": "It is the same pattern Ocean Falls is building in B.C.: small, local, Canadian-controlled inference nodes that keep sensitive data in the community instead of shipping it to a distant campus.",
+      "url": "https://www.theregional.com/digital-sovereignty-proposed-waswanipi-data-centre-responds-to-controversy/",
+      "pinned": true
+    },
+    {
+      "theme": "Utility Interconnect Bottlenecks",
+      "date": "2026-11-30",
+      "dateDisplay": "November 2026",
+      "outlet": "CBC News",
+      "headline": "Ontario will charge every data centre over 1 MW a new $160/MWh rate, retroactively",
+      "theFact": "Ontario Energy Minister Stephen Lecce said every data centre using more than one megawatt will pay a new $160 per megawatt-hour rate, which he called the highest in Ontario, applied retroactively to existing facilities, plus two not-yet-finalized surcharges for new power plants and transmission lines. The rate and the province's Data Centre Playbook, which scores projects partly on keeping data under provincial or national control, are part of the Strengthening Sovereignty and Affordability Act, 2026, introduced Nov. 30.",
+      "oceanFallsAngle": "As provinces price data centres by the grid upgrades they trigger, Ocean Falls' model of placing small inference nodes where power and buildings already exist, instead of adding large new loads, keeps compute off the upgrade bill.",
+      "url": "https://www.cbc.ca/news/canada/toronto/ontario-data-centres-electricity-rate-9.7441927",
+      "pinned": true
+    },
+    {
       "theme": "Community & Environmental Backlash",
       "date": "2026-12-06",
       "dateDisplay": "December 2026",
@@ -41,26 +63,6 @@
       "theFact": "Marsh's Joanne Silberberg told Insurance Business the market can cover the hyperscale data centres planned for Canada, with at least $10 billion of operational property capacity identified, and said larger exposures will come as projects aggregate in certain jurisdictions and grow in scale. Falak Kothari of Marsh Risk Canada called the handover from construction to operations a weak point and said Canadian businesses now need to know where their data is stored and processed and who can access it, given laws such as the U.S. CLOUD Act.",
       "oceanFallsAngle": "Many small, separately located sub-10 MW sites backed by a captive program keep each exposure small and avoid the aggregation and multi-party contract gaps of a single hyperscale campus.",
       "url": "https://www.insurancebusinessmag.com/ca/news/construction/data-centres-arent-an-insurance-problem-theyre-a-contract-problem-marsh-execs-say-599654.aspx"
-    },
-    {
-      "theme": "Enterprise Edge & Sovereign AI",
-      "date": "2026-12-04",
-      "dateDisplay": "December 2026",
-      "outlet": "TheRegional / The Nation (Local Journalism Initiative)",
-      "headline": "A Cree entrepreneur pitches a 1 MW 'sovereign micro-edge' data centre in a shipping container",
-      "theFact": "E-New Data Corp owner Sam Gull is proposing a Cree sovereign micro-edge data centre in Waswanipi, Que.: a 40-foot container hosting 10 to 20 servers at first, air-cooled with no water use, to keep regional data such as mining-safety and health information in the territory. With Hydro-Québec considering nearly tripling data-centre electricity rates and only 7% of Quebec data centres under 10 MW, Gull plans to argue at the energy board in December that his 1 MW project should not face the higher rates.",
-      "oceanFallsAngle": "It is the same pattern Ocean Falls is building in B.C.: small, local, Canadian-controlled inference nodes that keep sensitive data in the community instead of shipping it to a distant campus.",
-      "url": "https://www.theregional.com/digital-sovereignty-proposed-waswanipi-data-centre-responds-to-controversy/"
-    },
-    {
-      "theme": "Utility Interconnect Bottlenecks",
-      "date": "2026-11-30",
-      "dateDisplay": "November 2026",
-      "outlet": "CBC News",
-      "headline": "Ontario will charge every data centre over 1 MW a new $160/MWh rate, retroactively",
-      "theFact": "Ontario Energy Minister Stephen Lecce said every data centre using more than one megawatt will pay a new $160 per megawatt-hour rate, which he called the highest in Ontario, applied retroactively to existing facilities, plus two not-yet-finalized surcharges for new power plants and transmission lines. The rate and the province's Data Centre Playbook, which scores projects partly on keeping data under provincial or national control, are part of the Strengthening Sovereignty and Affordability Act, 2026, introduced Nov. 30.",
-      "oceanFallsAngle": "As provinces price data centres by the grid upgrades they trigger, Ocean Falls' model of placing small inference nodes where power and buildings already exist, instead of adding large new loads, keeps compute off the upgrade bill.",
-      "url": "https://www.cbc.ca/news/canada/toronto/ontario-data-centres-electricity-rate-9.7441927"
     },
     {
       "theme": "Enterprise Edge & Sovereign AI",
