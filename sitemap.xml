@@ -7,37 +7,43 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://oceanfalls.com/market-signals.html</loc>
+    <loc>https://oceanfalls.com/market-signals</loc>
     <lastmod>2026-10-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://oceanfalls.com/map.html</loc>
+    <loc>https://oceanfalls.com/map</loc>
     <lastmod>2026-10-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://oceanfalls.com/site-assessment.html</loc>
+    <loc>https://oceanfalls.com/site-assessment</loc>
     <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://oceanfalls.com/investors.html</loc>
+    <loc>https://oceanfalls.com/investors</loc>
     <lastmod>2026-10-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://oceanfalls.com/legal-notice.html</loc>
+    <loc>https://oceanfalls.com/security-brief</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://oceanfalls.com/legal-notice</loc>
     <lastmod>2026-03-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://oceanfalls.com/privacy-policy.html</loc>
+    <loc>https://oceanfalls.com/privacy-policy</loc>
     <lastmod>2026-03-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>

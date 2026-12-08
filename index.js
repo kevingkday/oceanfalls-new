@@ -18,6 +18,11 @@ import { onRequestPost as seedDatacentresPost } from "./functions/api/admin/seed
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    if (url.hostname === "www.oceanfalls.com") {
+      url.hostname = "oceanfalls.com";
+      return Response.redirect(url.toString(), 301);
+    }
+
     const pathname = url.pathname;
 
     // Ensure database is initialized on every API request
