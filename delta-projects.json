@@ -1,0 +1,473 @@
+{
+  "meta": {
+    "source": "City of Delta Development Staff Reports",
+    "extraction_engine": "Ollama local 2-pass pipeline (qwen2.5vl:7b + qwen2.5:14b)",
+    "hardware": "Ocean Falls MicroNode (RTX 5080, 100% local, zero cloud egress)",
+    "updated_at": "2026-12-11"
+  },
+  "projects": [
+    {
+      "plain_english_summary": "An application has been submitted to rezone 1505 56 Street in Tsawwassen from Core Commercial (C1) to Mixed Use Apartment 6 Rental (MU6R) to permit a six-storey mixed-use rental apartment building with 45 rental units, four commercial units, and various amenities. The application also seeks development variance permits for lot area, setbacks, and parking ramp slope.",
+      "extraction_audit": {
+        "verbatim_quotes": [
+          {
+            "field": "file_number",
+            "page": 1,
+            "quote": "File No.: LU009955"
+          },
+          {
+            "field": "addresses",
+            "page": 1,
+            "quote": "1505 56 Street"
+          },
+          {
+            "field": "neighbourhood",
+            "page": 1,
+            "quote": "Tsawwassen"
+          },
+          {
+            "field": "zoning_change",
+            "page": 2,
+            "quote": "The owner wishes to rezone the subject property from Core Commercial (C1), to Mixed Use Apartment 6 Rental (MU6R)"
+          },
+          {
+            "field": "specs.storeys",
+            "page": 2,
+            "quote": "The proposal includes a six-storey mixed-use rental apartment building"
+          },
+          {
+            "field": "specs.total_units",
+            "page": 2,
+            "quote": "45 rental apartment units"
+          },
+          {
+            "field": "specs.unit_mix",
+            "page": 2,
+            "quote": "25 one-bedroom and 20 two-bedroom units"
+          },
+          {
+            "field": "specs.parking",
+            "page": 2,
+            "quote": "35 residential parking spaces, 14 commercial spaces, and one loading space"
+          },
+          {
+            "field": "specs.fsr",
+            "page": 2,
+            "quote": "floor space ratio of 2.5"
+          },
+          {
+            "field": "variances",
+            "page": 2,
+            "quote": "The owner is requesting a development variance permit to vary the following bylaws"
+          },
+          {
+            "field": "tenure",
+            "page": 2,
+            "quote": "rental apartment building"
+          },
+          {
+            "field": "trees_landscaping",
+            "page": 3,
+            "quote": "Tree planting and landscaping along the front and rear of the site would enhance the existing streetscapes"
+          },
+          {
+            "field": "traffic_parkade_access",
+            "page": 3,
+            "quote": "Relocating all access, parking, and deliveries to the rear of the property would further enhance the pedestrian realm by removing vehicles and driveway crossings from the streetscape"
+          },
+          {
+            "field": "amenity_space",
+            "page": 2,
+            "quote": "198 m² (2,131 ft²) of common outdoor amenity space and 75 m² (807 ft²) of common indoor amenity area"
+          },
+          {
+            "field": "bylaw_numbers",
+            "page": 1,
+            "quote": "Bylaw No. 8574"
+          },
+          {
+            "field": "report_date",
+            "page": 1,
+            "quote": "Meeting Date: June 15, 2026"
+          },
+          {
+            "field": "staff_contact",
+            "page": 5,
+            "quote": "Department submission prepared by: Janet Zazubek, Planner"
+          }
+        ],
+        "missing_or_uncertain_fields": []
+      },
+      "file_number": "LU009955",
+      "project_title": "1505 56 Street Mixed-Use Rental Apartment Building",
+      "neighbourhood": "Tsawwassen",
+      "addresses": [
+        "1505 56 Street"
+      ],
+      "applicant": null,
+      "application_types": [],
+      "bylaw_numbers": [
+        "8574"
+      ],
+      "current_status": "Application submitted",
+      "report_date": "June 15, 2026",
+      "next_meeting_or_hearing_date": null,
+      "source_pdf_url": "https://pub-delta.escribemeetings.com/filestream.ashx?DocumentId=10168",
+      "specs": {
+        "zoning": {
+          "existing_zoning": "Core Commercial (C1)",
+          "proposed_zoning": "Mixed Use Apartment 6 Rental (MU6R)",
+          "ocp_designation": null
+        },
+        "storeys": "6 storeys",
+        "height": null,
+        "total_units": 45,
+        "unit_mix": [
+          {
+            "unit_type": "1-Bedroom",
+            "count": 25,
+            "notes": null
+          },
+          {
+            "unit_type": "2-Bedroom",
+            "count": 20,
+            "notes": null
+          },
+          {
+            "unit_type": "Commercial",
+            "count": 4,
+            "notes": null
+          }
+        ],
+        "parking": {
+          "provided_spaces": 49,
+          "required_spaces": null,
+          "visitor_spaces": null,
+          "bicycle_spaces": null,
+          "notes": "35 residential, 14 commercial"
+        },
+        "fsr": "2.5",
+        "cac": null,
+        "tenure": "rental",
+        "variances_requested": [],
+        "trees_and_landscaping": "Tree planting and landscaping",
+        "traffic_and_access": "Relocating access and parking to rear",
+        "amenity_space": "2131 sq ft outdoor, 807 sq ft indoor"
+      },
+      "timeline": [
+        {
+          "date": "June 15, 2026",
+          "event": "Application submitted",
+          "status_or_outcome": null
+        }
+      ],
+      "staff_contact": {
+        "name": "Janet Zazubek",
+        "title": "Planner",
+        "department": null,
+        "phone": null,
+        "email": null
+      }
+    },
+    {
+      "plain_english_summary": "An application has been submitted to rezone 715 Gilchrist Drive in Tsawwassen from Single Detached Residential 1 (RS1) to Townhouse Residential 76 (RT76) to permit a six-unit townhouse development. The proposal includes variances to reduce building setbacks and landscape requirements, and involves the removal of 10 trees on the property.",
+      "extraction_audit": {
+        "verbatim_quotes": [
+          {
+            "field": "file_number",
+            "page": 1,
+            "quote": "File No.:  LU009849"
+          },
+          {
+            "field": "addresses",
+            "page": 1,
+            "quote": "715 Gilchrist Drive"
+          },
+          {
+            "field": "neighbourhood",
+            "page": 1,
+            "quote": "Tsawwassen"
+          },
+          {
+            "field": "zoning_change",
+            "page": 2,
+            "quote": "The owner wishes to rezone the subject property from Single Detached Residential 1 (RS1) to Townhouse Residential 76 (RT76)"
+          },
+          {
+            "field": "specs.storeys",
+            "page": 2,
+            "quote": "Two three-storey buildings with three townhouse units in each"
+          },
+          {
+            "field": "specs.total_units",
+            "page": 2,
+            "quote": "Six three-bedroom units in two three-storey buildings are proposed"
+          },
+          {
+            "field": "specs.unit_mix",
+            "page": 2,
+            "quote": "Six three-bedroom units in two three-storey buildings are proposed"
+          },
+          {
+            "field": "specs.parking",
+            "page": 2,
+            "quote": "Four units would have two-car garages, and two units would have single-car garages, accessed by a shared driveway off Gilchrist Drive. One visitor parking space is proposed"
+          },
+          {
+            "field": "specs.fsr",
+            "page": 2,
+            "quote": "Section 13.24.6 by reducing the minimum exterior side setback from 3.5 m (11 ft) to 3 m (10 ft)"
+          },
+          {
+            "field": "specs.variances",
+            "page": 2,
+            "quote": "1. Section 6.2.13 (a) by reducing the minimum distance between buildings from 9 m (30 ft) to 6.5 m (21 ft). 2. Section 7.3.3 (b) by reducing the width of the required landscape strip along the west property line from 1.5 m (5 ft) to 0 m (0 ft), limited to the portion of the west lot line abutting the end of the drive aisle and visitor parking space. 3. Section 13.24.5 by increasing the maximum lot coverage from 45% to 46%. 4. Section 13.24.6 by reducing the minimum exterior side setback from 3.5 m (11 ft) to 3 m (10 ft)"
+          },
+          {
+            "field": "specs.tenure",
+            "page": 2,
+            "quote": "The proposal meets all other zoning bylaw requirements including off-street parking and outdoor amenity space"
+          },
+          {
+            "field": "specs.trees_landscaping",
+            "page": 3,
+            "quote": "There are 10 trees on the subject property, all of which are proposed to be removed. The applicant would be required to plant replacement trees and/or provide cash-in-lieu of replacement trees in accordance with the 'Delta Tree Protection and Regulation Bylaw No. 7969, 2021'"
+          },
+          {
+            "field": "specs.traffic_parkade_access",
+            "page": 2,
+            "quote": "A shared driveway off Gilchrist Drive"
+          },
+          {
+            "field": "specs.amenity_space",
+            "page": 3,
+            "quote": "Since the proposed development does not have more than 10 units, no common outdoor amenity space is required"
+          },
+          {
+            "field": "bylaw_numbers",
+            "page": 1,
+            "quote": "Delta Zoning Bylaw No. 7600, 2017 Amendment Bylaw No. 8566, 2026"
+          },
+          {
+            "field": "report_date",
+            "page": 1,
+            "quote": "May 25, 2026"
+          },
+          {
+            "field": "staff_contact",
+            "page": 4,
+            "quote": "Department submission prepared by: Amy Hsieh, Planner"
+          }
+        ],
+        "missing_or_uncertain_fields": []
+      },
+      "file_number": "LU009849",
+      "project_title": "715 Gilchrist Drive Six-Unit Townhouse Development",
+      "neighbourhood": "Tsawwassen",
+      "addresses": [
+        "715 Gilchrist Drive"
+      ],
+      "applicant": null,
+      "application_types": [],
+      "bylaw_numbers": [
+        "7600",
+        "8566"
+      ],
+      "current_status": null,
+      "report_date": "May 25, 2026",
+      "next_meeting_or_hearing_date": null,
+      "source_pdf_url": "https://pub-delta.escribemeetings.com/filestream.ashx?DocumentId=9980",
+      "specs": {
+        "zoning": {
+          "existing_zoning": "RS1",
+          "proposed_zoning": "RT76",
+          "ocp_designation": null
+        },
+        "storeys": "3 storeys",
+        "height": null,
+        "total_units": 6,
+        "unit_mix": [
+          {
+            "unit_type": "3-Bedroom",
+            "count": 6,
+            "notes": null
+          }
+        ],
+        "parking": {
+          "provided_spaces": 6,
+          "required_spaces": 7,
+          "visitor_spaces": 1,
+          "bicycle_spaces": null,
+          "notes": "6 residential; Four units would have two-car garages, and two units would have single-car garages, accessed by a shared driveway off Gilchrist Drive."
+        },
+        "fsr": "46%",
+        "cac": null,
+        "tenure": "Strata",
+        "variances_requested": [
+          "Section 6.2.13 (a) by reducing the minimum distance between buildings from 9 m (30 ft) to 6.5 m (21 ft)",
+          "Section 7.3.3 (b) by reducing the width of the required landscape strip along the west property line from 1.5 m (5 ft) to 0 m (0 ft), limited to the portion of the west lot line abutting the end of the drive aisle and visitor parking space",
+          "Section 13.24.5 by increasing the maximum lot coverage from 45% to 46%",
+          "Section 13.24.6 by reducing the minimum exterior side setback from 3.5 m (11 ft) to 3 m (10 ft)"
+        ],
+        "trees_and_landscaping": "10 trees to be removed",
+        "traffic_and_access": "Shared driveway",
+        "amenity_space": "No common outdoor space required"
+      },
+      "timeline": [
+        {
+          "date": "May 25, 2026",
+          "event": "Council Staff Report",
+          "status_or_outcome": null
+        }
+      ],
+      "staff_contact": null
+    },
+    {
+      "plain_english_summary": "An application has been submitted to rezone a property at 5125 Whitworth Crescent South from Residential Single Detached 1 (RS1) to Residential Single Detached 7 (RS7) to permit the subdivision of the property into two single detached residential lots. Each lot would accommodate up to four units and a maximum floor area of 250 m² (2,691 ft²).",
+      "extraction_audit": {
+        "verbatim_quotes": [
+          {
+            "field": "file_number",
+            "page": 1,
+            "quote": "File No.:  LU009776"
+          },
+          {
+            "field": "addresses",
+            "page": 1,
+            "quote": "5125 Whitworth Crescent South"
+          },
+          {
+            "field": "neighbourhood",
+            "page": 2,
+            "quote": "The subject property is located in the community of Ladner."
+          },
+          {
+            "field": "zoning_change",
+            "page": 2,
+            "quote": "From: Residential Single Detached 1 (RS1) To: Residential Single Detached 7 (RS7)"
+          },
+          {
+            "field": "specs.storeys",
+            "page": 2,
+            "quote": "Maximum No. of Storeys: 2.5"
+          },
+          {
+            "field": "specs.total_units",
+            "page": 2,
+            "quote": "No. of Lots: 1 | Proposed: 2"
+          },
+          {
+            "field": "specs.unit_mix",
+            "page": 2,
+            "quote": "Proposed Lots 1 and 2 would each be 12.2 m (40 ft) wide with an average lot depth of 44.4 m (146 ft) and a lot area of 541 m² (5,823 ft²)"
+          },
+          {
+            "field": "specs.parking",
+            "page": 2,
+            "quote": "Off-Street Parking: Single Detached Dwelling: 1 space per dwelling unit"
+          },
+          {
+            "field": "specs.fsr",
+            "page": 2,
+            "quote": "Maximum Floor Area: Lot 1 and 2: 250 m² (2,691 ft²)"
+          },
+          {
+            "field": "specs.variances",
+            "page": 2,
+            "quote": "Lot Width: 22.4 m (73.5 ft) | Proposed: 12.2 m (40 ft)"
+          },
+          {
+            "field": "specs.tenure",
+            "page": 2,
+            "quote": "Proposed Lots 1 and 2 would each be 12.2 m (40 ft) wide with an average lot depth of 44.4 m (146 ft) and a lot area of 541 m² (5,823 ft²)"
+          },
+          {
+            "field": "specs.trees_landscaping",
+            "page": 3,
+            "quote": "There are five trees on the subject property, all of which are proposed to be removed. There are also six off-site trees all of which would be retained. The applicant would be required to plant replacement trees and provide cash-in-lieu of replacement trees in accordance with the 'Delta Tree Protection and Regulation Bylaw No. 7969, 2021' and plant one new tree in the front yard of each lot as per Section 7.3.2 of 'Delta Zoning Bylaw No. 7600, 2017'"
+          },
+          {
+            "field": "specs.traffic_parkade_access",
+            "page": 3,
+            "quote": "A Public Hearing must not be held for Zoning Amendment Bylaw No. 8512, as the bylaw is consistent with the Official Community Plan. Notice of the application has been provided in accordance with Section 467 of the Local Government Act."
+          },
+          {
+            "field": "specs.amenity_space",
+            "page": 3,
+            "quote": "A Public Hearing must not be held for Zoning Amendment Bylaw No. 8512, as the bylaw is consistent with the Official Community Plan. Notice of the application has been provided in accordance with Section 467 of the Local Government Act."
+          },
+          {
+            "field": "bylaw_numbers",
+            "page": 1,
+            "quote": "Bylaw No(s):  8512"
+          },
+          {
+            "field": "report_date",
+            "page": 1,
+            "quote": "Date: July 10, 2025"
+          },
+          {
+            "field": "staff_contact",
+            "page": 1,
+            "quote": "Doreann Mayhew, P.Eng General Manager, Development Department submission prepared by: Emily Paterson, Planner"
+          }
+        ],
+        "missing_or_uncertain_fields": []
+      },
+      "file_number": "LU009776",
+      "project_title": "Two-Lot Subdivision at 5125 Whitworth Crescent South",
+      "neighbourhood": "Ladner",
+      "addresses": [
+        "5125 Whitworth Crescent South"
+      ],
+      "applicant": null,
+      "application_types": [],
+      "bylaw_numbers": [
+        "8512"
+      ],
+      "current_status": null,
+      "report_date": "July 10, 2025",
+      "next_meeting_or_hearing_date": null,
+      "source_pdf_url": "https://pub-delta.escribemeetings.com/filestream.ashx?DocumentId=1213",
+      "specs": {
+        "zoning": {
+          "existing_zoning": "RS1",
+          "proposed_zoning": "RS7",
+          "ocp_designation": null
+        },
+        "storeys": "2 storeys",
+        "height": null,
+        "total_units": 4,
+        "unit_mix": [],
+        "parking": {
+          "provided_spaces": 1,
+          "required_spaces": null,
+          "visitor_spaces": null,
+          "bicycle_spaces": null,
+          "notes": "1 residential"
+        },
+        "fsr": "250.0",
+        "cac": null,
+        "tenure": "Proposed Lots 1 and 2 would each be 12.2 m (40 ft) wide with an average lot depth of 44.4 m (146 ft) and a lot area of 541 m² (5,823 ft²)",
+        "variances_requested": [],
+        "trees_and_landscaping": "Five trees on property, all proposed to be removed; six off-site trees retained; replacement trees and cash-in-lieu required",
+        "traffic_and_access": "Public Hearing not required; bylaw consistent with Official Community Plan",
+        "amenity_space": null
+      },
+      "timeline": [
+        {
+          "date": "July 10, 2025",
+          "event": "Council Staff Report",
+          "status_or_outcome": null
+        }
+      ],
+      "staff_contact": {
+        "name": "Emily Paterson",
+        "title": "Planner",
+        "department": null,
+        "phone": null,
+        "email": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3VG7NTE3TN"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-3VG7NTE3TN');
+    </script>
+    <title>Delta &amp; Tsawwassen Development Tracker (Live Sovereign AI Demo) — Ocean Falls Technology Corp</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+    <meta name="description" content="Active City of Delta rezoning and development applications extracted 100% locally on an Ocean Falls MicroNode—zero cloud APIs and exact PDF page citations." />
+    <link rel="canonical" href="https://oceanfalls.com/delta-demo" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Public_Sans:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#465f88",
+                        "primary-light": "#aec7f7",
+                        "primary-dim": "#3a537c",
+                        "slate-950": "#0b0f10",
+                        "slate-900": "#0f172a",
+                        "slate-850": "#131c2e",
+                        "slate-800": "#1e293b",
+                        "slate-700": "#334155",
+                        "slate-400": "#94a3b8",
+                        "slate-300": "#cbd5e1",
+                        "slate-200": "#e2e8f0",
+                    },
+                    fontFamily: {
+                        "headline": ["Inter", "sans-serif"],
+                        "body": ["Public Sans", "sans-serif"],
+                        "label": ["Inter", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"]
+                    },
+                    borderRadius: { "DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Public Sans', sans-serif;
+            background-color: #0b0f10;
+            color: #e2e8f0;
+        }
+        .site-nav-links a {
+            white-space: nowrap;
+            font-size: 12px;
+        }
+        @media (min-width: 1536px) {
+            .site-nav-links a { font-size: 13px; }
+        }
+        .accordion-content {
+            display: none;
+        }
+        .accordion-item[data-open="true"] .accordion-content {
+            display: block;
+        }
+        .accordion-item[data-open="true"] .accordion-chevron {
+            transform: rotate(180deg);
+        }
+        .filter-pill[data-active="true"] {
+            background-color: #465f88;
+            color: #f6f7ff;
+            border-color: #6b88b8;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-200 antialiased min-h-screen flex flex-col">
+
+    <!-- Top Navigation Bar -->
+    <nav class="bg-slate-950/90 backdrop-blur-lg fixed w-full top-0 z-50 border-b border-slate-800">
+        <div class="flex justify-between items-center w-full px-6 xl:px-10 py-5 max-w-full gap-4">
+            <a href="/" class="flex items-center gap-2.5 font-headline font-bold text-xl tracking-tighter text-white whitespace-nowrap shrink-0 hover:opacity-90 transition-opacity">
+                <img src="/logo.png" alt="Ocean Falls logo" class="h-8 w-auto object-contain" width="46" height="32" onerror="this.style.display='none'" />
+                <span>Ocean Falls</span>
+            </a>
+            <div class="site-nav-links hidden min-[1380px]:flex items-center gap-4 2xl:gap-6">
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-slate-300 hover:text-primary-light transition-colors duration-200"
+                    href="/#micronode">MicroNode</a>
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-slate-300 hover:text-primary-light transition-colors duration-200"
+                    href="/#about">About</a>
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-slate-300 hover:text-primary-light transition-colors duration-200"
+                    href="/#focus">Capabilities</a>
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-slate-300 hover:text-primary-light transition-colors duration-200"
+                    href="/site-assessment">Site Assessment</a>
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-slate-300 hover:text-primary-light transition-colors duration-200"
+                    href="/map">Datacentres Map</a>
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-primary-light border-b-2 border-primary-light pb-1 transition-colors duration-200"
+                    href="/delta-demo">Delta Demo</a>
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-slate-300 hover:text-primary-light transition-colors duration-200"
+                    href="/#signals">Market Signals</a>
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-slate-300 hover:text-primary-light transition-colors duration-200"
+                    href="/#strategy">Approach</a>
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-slate-300 hover:text-primary-light transition-colors duration-200"
+                    href="/investors">Investors</a>
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-slate-300 hover:text-primary-light transition-colors duration-200"
+                    href="/#contact">Contact</a>
+            </div>
+            <a href="/#contact"
+                class="hidden min-[1380px]:inline-block bg-primary text-white px-4 xl:px-6 py-2 font-label font-semibold tracking-tight uppercase text-xs xl:text-sm hover:bg-primary-dim transition-colors whitespace-nowrap shrink-0">
+                Corporate Inquiries
+            </a>
+            <button id="mobile-menu-btn" type="button" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" aria-expanded="false"
+                class="min-[1380px]:hidden flex items-center justify-center p-2 -mr-2 text-slate-200 hover:text-primary-light transition-colors focus:outline-none">
+                <span id="mobile-menu-icon" class="material-symbols-outlined text-2xl">menu</span>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden min-[1380px]:hidden bg-slate-900/95 backdrop-blur-lg border-t border-slate-800 shadow-lg max-h-[calc(100vh-73px)] overflow-y-auto">
+            <div class="flex flex-col px-6 py-3 divide-y divide-slate-800">
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-slate-200 hover:text-primary-light transition-colors" href="/#micronode">MicroNode</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-slate-200 hover:text-primary-light transition-colors" href="/#about">About</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-slate-200 hover:text-primary-light transition-colors" href="/#focus">Capabilities</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-slate-200 hover:text-primary-light transition-colors" href="/site-assessment">Site Assessment</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-slate-200 hover:text-primary-light transition-colors" href="/map">Datacentres Map</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-primary-light transition-colors" href="/delta-demo">Delta Demo</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-slate-200 hover:text-primary-light transition-colors" href="/#signals">Market Signals</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-slate-200 hover:text-primary-light transition-colors" href="/#strategy">Approach</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-slate-200 hover:text-primary-light transition-colors" href="/investors">Investors</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-slate-200 hover:text-primary-light transition-colors" href="/#contact">Contact</a>
+                <div class="pt-4 pb-2">
+                    <a onclick="closeMobileMenu()" href="/#contact" class="block w-full text-center bg-primary text-white py-2.5 font-label font-semibold tracking-tight uppercase text-xs hover:bg-primary-dim transition-colors">
+                        Corporate Inquiries
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-1 pt-28 pb-20">
+        <!-- Section 1: Header & Neighbourhood Filter -->
+        <section class="border-b border-slate-800 bg-gradient-to-b from-slate-900/80 to-slate-950">
+            <div class="max-w-7xl mx-auto px-6 lg:px-10 py-12 lg:py-14">
+                <div class="flex flex-wrap items-center gap-3 mb-5">
+                    <span class="inline-flex items-center gap-2 px-3 py-1 bg-slate-900 border border-slate-700 text-emerald-400 font-mono text-[11px] uppercase tracking-wider">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Zero Cloud Egress · Local MicroNode Extraction
+                    </span>
+                    <span id="meta-badge" class="inline-flex items-center gap-1.5 px-3 py-1 bg-slate-900/70 border border-slate-800 text-slate-400 font-mono text-[11px] uppercase tracking-wider">
+                        Delta &amp; Tsawwassen Development Tracker
+                    </span>
+                </div>
+
+                <h1 class="font-headline font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight text-white max-w-4xl leading-tight">
+                    What's Being Built in Delta? <span class="text-primary-light">(Live Sovereign AI Demo)</span>
+                </h1>
+
+                <p class="mt-4 font-body text-base sm:text-lg text-slate-300 max-w-3xl leading-relaxed">
+                    Active rezoning and development applications extracted 100% locally from City of Delta staff reports—with zero cloud APIs and exact PDF page citations.
+                </p>
+
+                <!-- Citizen Summary Stats Strip -->
+                <div class="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-px bg-slate-800 border border-slate-800">
+                    <div class="bg-slate-900/90 px-5 py-4">
+                        <div class="font-label text-[10px] uppercase tracking-widest text-slate-400">Active Reports Indexed</div>
+                        <div id="stat-projects" class="mt-1 font-headline font-bold text-2xl text-white">—</div>
+                    </div>
+                    <div class="bg-slate-900/90 px-5 py-4">
+                        <div class="font-label text-[10px] uppercase tracking-widest text-slate-400">Proposed Homes</div>
+                        <div id="stat-units" class="mt-1 font-headline font-bold text-2xl text-primary-light">—</div>
+                    </div>
+                    <div class="bg-slate-900/90 px-5 py-4">
+                        <div class="font-label text-[10px] uppercase tracking-widest text-slate-400">Neighbourhoods</div>
+                        <div id="stat-neighbourhoods" class="mt-1 font-headline font-bold text-2xl text-white">—</div>
+                    </div>
+                    <div class="bg-slate-900/90 px-5 py-4">
+                        <div class="font-label text-[10px] uppercase tracking-widest text-slate-400">Last Local Sync</div>
+                        <div id="stat-updated" class="mt-1 font-mono font-semibold text-lg text-emerald-400">—</div>
+                    </div>
+                </div>
+
+                <!-- Neighbourhood Filter Pills + Search -->
+                <div class="mt-7 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+                    <div id="filter-bar" class="flex flex-wrap items-center gap-2.5" role="tablist" aria-label="Filter applications by Delta neighbourhood">
+                        <button type="button" data-filter="All" data-active="true"
+                            class="filter-pill px-4 py-2 border border-slate-700 bg-slate-900 text-slate-200 font-label font-semibold uppercase tracking-wider text-xs hover:border-primary-light transition-colors cursor-pointer">
+                            All <span class="ml-1.5 font-mono text-[11px] opacity-80" data-count="All">0</span>
+                        </button>
+                        <button type="button" data-filter="Tsawwassen" data-active="false"
+                            class="filter-pill px-4 py-2 border border-slate-700 bg-slate-900 text-slate-300 font-label font-semibold uppercase tracking-wider text-xs hover:border-primary-light transition-colors cursor-pointer">
+                            Tsawwassen <span class="ml-1.5 font-mono text-[11px] opacity-75" data-count="Tsawwassen">0</span>
+                        </button>
+                        <button type="button" data-filter="Ladner" data-active="false"
+                            class="filter-pill px-4 py-2 border border-slate-700 bg-slate-900 text-slate-300 font-label font-semibold uppercase tracking-wider text-xs hover:border-primary-light transition-colors cursor-pointer">
+                            Ladner <span class="ml-1.5 font-mono text-[11px] opacity-75" data-count="Ladner">0</span>
+                        </button>
+                        <button type="button" data-filter="North Delta" data-active="false"
+                            class="filter-pill px-4 py-2 border border-slate-700 bg-slate-900 text-slate-300 font-label font-semibold uppercase tracking-wider text-xs hover:border-primary-light transition-colors cursor-pointer">
+                            North Delta <span class="ml-1.5 font-mono text-[11px] opacity-75" data-count="North Delta">0</span>
+                        </button>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-3">
+                        <div class="relative min-w-[260px] sm:min-w-[300px]">
+                            <span class="material-symbols-outlined text-slate-400 text-lg absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+                            <input id="search-input" type="search"
+                                placeholder="Search street, LU #, zoning, variance..."
+                                aria-label="Search development applications"
+                                class="w-full bg-slate-900 border border-slate-700 pl-9 pr-3 py-2 text-xs text-slate-100 placeholder-slate-400 font-body focus:outline-none focus:border-primary-light transition-colors" />
+                        </div>
+                        <p id="results-summary" class="font-mono text-xs text-slate-400 whitespace-nowrap"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Project Cards Grid -->
+        <section class="max-w-7xl mx-auto px-6 lg:px-10 py-12">
+            <div id="projects-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Populated dynamically from delta-projects.json -->
+                <div class="col-span-full border border-slate-800 bg-slate-900/60 p-10 text-center text-slate-400 font-body text-sm">
+                    Loading extracted City of Delta development staff reports…
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: How This Works & What's Next Strip -->
+        <section class="max-w-7xl mx-auto px-6 lg:px-10 pt-6 pb-8">
+            <div class="border-t border-slate-800 pt-12">
+                <div class="mb-8">
+                    <span class="font-label font-semibold uppercase tracking-widest text-xs text-primary-light">
+                        Architecture &amp; Deployment Path
+                    </span>
+                    <h2 class="mt-2 font-headline font-bold text-2xl sm:text-3xl tracking-tight text-white">
+                        How This Works &amp; What's Next
+                    </h2>
+                    <p class="mt-2 font-body text-sm sm:text-base text-slate-400 max-w-3xl">
+                        Built for municipalities, planning departments, and regulated enterprises that require verifiable document intelligence without sending sensitive records to foreign cloud APIs.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <!-- Left Column: Live Today — Public Demo -->
+                    <div class="bg-slate-900 border border-slate-800 p-7 sm:p-8 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-3 mb-4">
+                                <span class="inline-flex items-center gap-2 px-2.5 py-1 bg-emerald-950/70 border border-emerald-800/70 text-emerald-300 font-mono text-[11px] uppercase tracking-wider">
+                                    <span class="material-symbols-outlined text-sm">memory</span>
+                                    Live Today — Public Demo
+                                </span>
+                                <span class="font-mono text-xs text-slate-400">RTX 5080 · Local Ollama</span>
+                            </div>
+                            <h3 class="font-headline font-bold text-xl text-white mb-3">
+                                Autonomous Local Extraction on a Single MicroNode
+                            </h3>
+                            <p class="font-body text-sm text-slate-300 leading-relaxed mb-6">
+                                Runs unattended on a single local <strong class="text-white">Ocean Falls MicroNode</strong> (RTX 5080, zero cloud egress, &lt;$1 electricity per batch). Table-heavy zoning and parking pages route to local vision transcription (<code class="font-mono text-xs text-primary-light">qwen2.5vl:7b</code>), while narrative pages extract via PyMuPDF and validate into typed Pydantic JSON with exact page-level audit quotes.
+                            </p>
+                            <ul class="space-y-2.5 text-sm text-slate-300 font-body">
+                                <li class="flex items-start gap-2.5">
+                                    <span class="material-symbols-outlined text-emerald-400 text-lg shrink-0 mt-0.5">check_circle</span>
+                                    <span>100% air-gappable inference — zero tokens leave Canadian soil</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="material-symbols-outlined text-emerald-400 text-lg shrink-0 mt-0.5">check_circle</span>
+                                    <span>Deterministic schema validation with verbatim PDF page citations</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="material-symbols-outlined text-emerald-400 text-lg shrink-0 mt-0.5">check_circle</span>
+                                    <span>Predictable flat power cost — &lt;$1 in BC hydro electricity per batch</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="mt-7 pt-5 border-t border-slate-800 flex items-center justify-between text-xs font-mono text-slate-400">
+                            <span>PIPELINE: 2-PASS LOCAL VISION + JSON</span>
+                            <span class="text-emerald-400">STATUS: ACTIVE</span>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Managed Pilot — Private Records -->
+                    <div class="bg-slate-900 border border-primary/60 p-7 sm:p-8 flex flex-col justify-between relative overflow-hidden">
+                        <div class="absolute top-0 left-0 right-0 h-1 bg-primary"></div>
+                        <div>
+                            <div class="flex items-center justify-between gap-3 mb-4">
+                                <span class="inline-flex items-center gap-2 px-2.5 py-1 bg-primary/20 border border-primary/50 text-primary-light font-mono text-[11px] uppercase tracking-wider">
+                                    <span class="material-symbols-outlined text-sm">shield_lock</span>
+                                    Managed Pilot — Private Records
+                                </span>
+                                <span class="font-mono text-xs text-slate-400">BC Sovereign Enclave</span>
+                            </div>
+                            <h3 class="font-headline font-bold text-xl text-white mb-3">
+                                Deploy on Internal Planning, FOI &amp; Policy Archives
+                            </h3>
+                            <p class="font-body text-sm text-slate-300 leading-relaxed mb-6">
+                                Point this exact same zero-egress engine at internal planning files, FOI archives, or commercial policies inside a <strong class="text-white">BC Sovereign Enclave</strong> or on-site <strong class="text-white">Ocean Falls MicroNode</strong>—complete with role-based access, audit trails, and FIPPA-aligned data residency.
+                            </p>
+                            <ul class="space-y-2.5 text-sm text-slate-300 font-body">
+                                <li class="flex items-start gap-2.5">
+                                    <span class="material-symbols-outlined text-primary-light text-lg shrink-0 mt-0.5">verified_user</span>
+                                    <span>On-premise MicroNode or dedicated BC Sovereign Enclave deployment</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="material-symbols-outlined text-primary-light text-lg shrink-0 mt-0.5">verified_user</span>
+                                    <span>Custom schemas for zoning bylaws, FOI redaction, or underwriting</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="material-symbols-outlined text-primary-light text-lg shrink-0 mt-0.5">verified_user</span>
+                                    <span>15-minute readiness review to scope hardware, VLAN &amp; document feeds</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="mt-7 pt-5 border-t border-slate-800 flex flex-wrap items-center justify-between gap-4">
+                            <span class="font-mono text-xs text-slate-400">FIPPA &amp; ZERO-EGRESS READY</span>
+                            <a href="/site-assessment"
+                                class="inline-flex items-center gap-2 bg-primary hover:bg-primary-dim text-white px-5 py-3 font-label font-semibold uppercase tracking-wider text-xs transition-colors">
+                                <span>Book a Site Assessment</span>
+                                <span class="material-symbols-outlined text-base">arrow_forward</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 w-full border-t border-slate-800 mt-auto">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-8 lg:px-12 py-14 w-full max-w-full items-start">
+            <div class="space-y-5">
+                <div class="font-headline font-bold text-lg text-white">
+                    Ocean Falls
+                </div>
+                <p class="font-body text-xs leading-relaxed tracking-wide uppercase text-slate-400">
+                    &copy; 2026 Ocean Falls Technology Corp. All rights reserved.
+                </p>
+                <p class="font-body text-xs leading-relaxed text-slate-400/80">
+                    Insurance products and advisory services are provided by Ocean Falls Insurance Services Limited.
+                </p>
+                <p class="font-body text-sm leading-relaxed text-slate-300 flex items-center gap-2">
+                    <svg class="w-4 h-4 text-primary-light" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-2.896-1.596-5.48-4.18-7.076-7.076l1.293-.97c.362-.271.527-.733.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" /></svg>
+                    <a href="tel:+17789065933" class="hover:text-primary-light transition-colors">+1 778-906-5933</a>
+                </p>
+                <p class="font-body text-xs leading-relaxed tracking-wide text-slate-400">
+                    Powered by <a href="https://kevinday.ai" target="_blank" rel="noopener noreferrer" class="hover:text-primary-light transition-colors hover:underline">KevinDay.ai</a>
+                </p>
+            </div>
+            <div></div>
+            <div class="flex flex-col gap-3 md:items-end">
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-slate-200 hover:text-primary-light transition-colors hover:underline" href="/delta-demo">Delta Demo</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-slate-200 hover:text-primary-light transition-colors hover:underline" href="/site-assessment">Site Assessment</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-slate-200 hover:text-primary-light transition-colors hover:underline" href="/map">Datacentres Map</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-slate-200 hover:text-primary-light transition-colors hover:underline" href="/#signals">Market Signals</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-slate-200 hover:text-primary-light transition-colors hover:underline" href="/investors">Investors</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-slate-200 hover:text-primary-light transition-colors hover:underline" href="/legal-notice">Legal Notice</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-slate-200 hover:text-primary-light transition-colors hover:underline" href="/privacy-policy">Privacy Policy</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-slate-200 hover:text-primary-light transition-colors hover:underline" href="/#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let allProjects = [];
+        let activeFilter = "All";
+        let searchQuery = "";
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById("mobile-menu");
+            const btn = document.getElementById("mobile-menu-btn");
+            const icon = document.getElementById("mobile-menu-icon");
+            const isHidden = menu.classList.contains("hidden");
+            menu.classList.toggle("hidden", !isHidden);
+            btn.setAttribute("aria-expanded", String(isHidden));
+            icon.textContent = isHidden ? "close" : "menu";
+        }
+
+        function closeMobileMenu() {
+            const menu = document.getElementById("mobile-menu");
+            const btn = document.getElementById("mobile-menu-btn");
+            const icon = document.getElementById("mobile-menu-icon");
+            menu.classList.add("hidden");
+            btn.setAttribute("aria-expanded", "false");
+            icon.textContent = "menu";
+        }
+
+        function escapeHtml(value) {
+            return String(value ?? "")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#39;");
+        }
+
+        function formatUnitMix(unitMix) {
+            if (!Array.isArray(unitMix) || unitMix.length === 0) return "Not stated";
+            return unitMix
+                .map((item) => {
+                    const count = item.count != null ? `${item.count} ` : "";
+                    return `${count}${item.unit_type || "Unit"}`;
+                })
+                .join(" · ");
+        }
+
+        function formatParking(parking) {
+            if (!parking) return "Not stated";
+            if (typeof parking === "string") return parking;
+            const parts = [];
+            if (parking.provided_spaces != null) parts.push(`${parking.provided_spaces} spaces`);
+            if (parking.notes) parts.push(`(${parking.notes})`);
+            return parts.length ? parts.join(" ") : "Not stated";
+        }
+
+        function formatPlanner(contact) {
+            if (!contact) return "City of Delta Planning";
+            if (typeof contact === "string") return contact;
+            const name = contact.name || "";
+            const title = contact.title ? `, ${contact.title}` : "";
+            return (name + title).trim() || "City of Delta Planning";
+        }
+
+        function neighbourhoodBadgeClass(neighbourhood) {
+            const n = (neighbourhood || "").toLowerCase();
+            if (n.includes("tsawwassen")) return "bg-sky-950/80 text-sky-300 border-sky-800/80";
+            if (n.includes("ladner")) return "bg-emerald-950/80 text-emerald-300 border-emerald-800/80";
+            if (n.includes("north delta")) return "bg-amber-950/80 text-amber-300 border-amber-800/80";
+            return "bg-slate-800 text-slate-300 border-slate-700";
+        }
+
+        function toggleAccordion(id) {
+            const item = document.getElementById(id);
+            if (!item) return;
+            const isOpen = item.getAttribute("data-open") === "true";
+            item.setAttribute("data-open", String(!isOpen));
+            const btn = item.querySelector("button[aria-expanded]");
+            if (btn) btn.setAttribute("aria-expanded", String(!isOpen));
+        }
+
+        function matchesSearch(project, query) {
+            if (!query) return true;
+            const q = query.toLowerCase();
+            const specs = project.specs || {};
+            const haystack = [
+                project.file_number,
+                project.project_title,
+                project.neighbourhood,
+                project.plain_english_summary,
+                project.current_status,
+                ...(project.addresses || []),
+                ...(project.bylaw_numbers || []),
+                specs.tenure,
+                specs.zoning && specs.zoning.existing_zoning,
+                specs.zoning && specs.zoning.proposed_zoning,
+                specs.trees_and_landscaping,
+                specs.traffic_and_access,
+                specs.cac,
+                ...(specs.variances_requested || []),
+                project.staff_contact && project.staff_contact.name,
+            ]
+                .filter(Boolean)
+                .join(" ")
+                .toLowerCase();
+            return haystack.includes(q);
+        }
+
+        function updateStatsAndCounts(meta) {
+            const filters = ["All", "Tsawwassen", "Ladner", "North Delta"];
+            filters.forEach((f) => {
+                const count = f === "All"
+                    ? allProjects.length
+                    : allProjects.filter((p) => (p.neighbourhood || "").toLowerCase() === f.toLowerCase()).length;
+                const el = document.querySelector(`[data-count="${f}"]`);
+                if (el) el.textContent = String(count);
+            });
+
+            const totalUnits = allProjects.reduce((sum, p) => {
+                const u = p.specs && typeof p.specs.total_units === "number" ? p.specs.total_units : 0;
+                return sum + u;
+            }, 0);
+            const uniqueNeighbourhoods = new Set(
+                allProjects.map((p) => (p.neighbourhood || "").trim()).filter(Boolean)
+            ).size;
+
+            const statProjects = document.getElementById("stat-projects");
+            const statUnits = document.getElementById("stat-units");
+            const statNeighbourhoods = document.getElementById("stat-neighbourhoods");
+            const statUpdated = document.getElementById("stat-updated");
+
+            if (statProjects) statProjects.textContent = String(allProjects.length);
+            if (statUnits) statUnits.textContent = totalUnits > 0 ? totalUnits.toLocaleString() : "—";
+            if (statNeighbourhoods) statNeighbourhoods.textContent = String(uniqueNeighbourhoods || 0);
+            if (statUpdated) statUpdated.textContent = (meta && meta.updated_at) ? meta.updated_at : "Live";
+        }
+
+        function renderProjects() {
+            const grid = document.getElementById("projects-grid");
+            const summaryEl = document.getElementById("results-summary");
+
+            const filtered = allProjects.filter((p) => {
+                const matchesNeighbourhood = activeFilter === "All"
+                    || (p.neighbourhood || "").toLowerCase() === activeFilter.toLowerCase();
+                return matchesNeighbourhood && matchesSearch(p, searchQuery);
+            });
+
+            summaryEl.textContent = `Showing ${filtered.length} of ${allProjects.length} extracted ${allProjects.length === 1 ? "report" : "reports"}`;
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full border border-slate-800 bg-slate-900/60 p-10 text-center">
+                        <span class="material-symbols-outlined text-3xl text-slate-500 mb-2 block">folder_open</span>
+                        <p class="font-headline font-semibold text-white text-base mb-1">No matching reports found</p>
+                        <p class="font-body text-sm text-slate-400">
+                            Try clearing your search or run <code class="font-mono text-xs text-primary-light">python delta_extract_test.py &lt;pdf&gt; --update-feed delta-projects.json</code> to index more City of Delta staff reports.
+                        </p>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = filtered.map((project, idx) => {
+                const specs = project.specs || {};
+                const zoning = specs.zoning || {};
+                const quotes = (project.extraction_audit && Array.isArray(project.extraction_audit.verbatim_quotes))
+                    ? project.extraction_audit.verbatim_quotes
+                    : [];
+                const addresses = Array.isArray(project.addresses) && project.addresses.length
+                    ? project.addresses.join(", ")
+                    : "Address pending";
+                const mapQuery = encodeURIComponent(`${addresses}, Delta, BC`);
+                const mapUrl = `https://www.google.com/maps/search/?api=1&query=${mapQuery}`;
+                const accordionId = `verify-accordion-${idx}`;
+                const pdfUrl = project.source_pdf_url || "";
+                const storeys = specs.storeys || "Not stated";
+                const totalUnits = specs.total_units != null ? `${specs.total_units} units` : "Not stated";
+                const unitMix = formatUnitMix(specs.unit_mix);
+                const parking = formatParking(specs.parking);
+                const planner = formatPlanner(project.staff_contact);
+                const variances = Array.isArray(specs.variances_requested) ? specs.variances_requested.filter(Boolean) : [];
+                const bylaws = Array.isArray(project.bylaw_numbers)
+                    ? project.bylaw_numbers
+                        .filter((b) => b && b.trim() && b.trim().toUpperCase() !== (project.file_number || "").trim().toUpperCase())
+                        .map((b) => (/^\d+$/.test(b.trim()) ? `Bylaw No. ${b.trim()}` : b.trim()))
+                    : [];
+
+                const feedbackSubject = encodeURIComponent(
+                    `Public Feedback — ${project.file_number || "Development Application"} (${addresses})`
+                );
+                const mailtoUrl = `mailto:mayor-council@delta.ca?subject=${feedbackSubject}`;
+
+                const zoningStripHtml = (zoning.existing_zoning || zoning.proposed_zoning || specs.fsr || bylaws.length)
+                    ? `
+                        <div class="mb-5 p-3.5 bg-slate-950/90 border border-slate-800 flex flex-wrap items-center justify-between gap-3">
+                            ${(zoning.existing_zoning || zoning.proposed_zoning) ? `
+                                <div class="flex flex-wrap items-center gap-2 text-xs">
+                                    <span class="font-label text-[10px] uppercase tracking-wider text-slate-400">Zoning</span>
+                                    <span class="font-mono text-slate-300">${escapeHtml(zoning.existing_zoning || "Current")}</span>
+                                    <span class="material-symbols-outlined text-primary-light text-sm">arrow_forward</span>
+                                    <span class="font-mono font-semibold text-primary-light">${escapeHtml(zoning.proposed_zoning || "Proposed")}</span>
+                                </div>
+                            ` : ""}
+                            <div class="flex flex-wrap items-center gap-2">
+                                ${specs.fsr ? `<span class="px-2 py-0.5 bg-slate-900 border border-slate-700 font-mono text-[11px] text-slate-200">FSR ${escapeHtml(specs.fsr)}</span>` : ""}
+                                ${bylaws.map((b) => `<span class="px-2 py-0.5 bg-slate-900 border border-slate-700 font-mono text-[11px] text-slate-300">${escapeHtml(b)}</span>`).join("")}
+                            </div>
+                        </div>
+                    `
+                    : "";
+
+                const impactRows = [];
+                if (variances.length) {
+                    impactRows.push(`
+                        <div class="flex items-start gap-2.5 text-xs">
+                            <span class="material-symbols-outlined text-amber-400 text-base shrink-0 mt-0.5">warning</span>
+                            <div>
+                                <span class="font-label font-semibold uppercase tracking-wider text-[10px] text-amber-300 block mb-1">Variances Requested</span>
+                                <div class="flex flex-wrap gap-1.5">
+                                    ${variances.map((v) => `<span class="px-2 py-0.5 bg-amber-950/60 border border-amber-800/70 text-amber-200 font-body text-[11px]">${escapeHtml(v)}</span>`).join("")}
+                                </div>
+                            </div>
+                        </div>
+                    `);
+                }
+                if (specs.trees_and_landscaping) {
+                    impactRows.push(`
+                        <div class="flex items-start gap-2.5 text-xs">
+                            <span class="material-symbols-outlined text-emerald-400 text-base shrink-0 mt-0.5">park</span>
+                            <div>
+                                <span class="font-label font-semibold uppercase tracking-wider text-[10px] text-slate-400 mr-1.5">Trees &amp; Streetscape:</span>
+                                <span class="font-body text-slate-200">${escapeHtml(specs.trees_and_landscaping)}</span>
+                            </div>
+                        </div>
+                    `);
+                }
+                if (specs.traffic_and_access) {
+                    impactRows.push(`
+                        <div class="flex items-start gap-2.5 text-xs">
+                            <span class="material-symbols-outlined text-sky-400 text-base shrink-0 mt-0.5">directions_car</span>
+                            <div>
+                                <span class="font-label font-semibold uppercase tracking-wider text-[10px] text-slate-400 mr-1.5">Access &amp; Traffic:</span>
+                                <span class="font-body text-slate-200">${escapeHtml(specs.traffic_and_access)}</span>
+                            </div>
+                        </div>
+                    `);
+                }
+                if (specs.amenity_space) {
+                    impactRows.push(`
+                        <div class="flex items-start gap-2.5 text-xs">
+                            <span class="material-symbols-outlined text-primary-light text-base shrink-0 mt-0.5">deck</span>
+                            <div>
+                                <span class="font-label font-semibold uppercase tracking-wider text-[10px] text-slate-400 mr-1.5">Amenity Space:</span>
+                                <span class="font-body text-slate-200">${escapeHtml(specs.amenity_space)}</span>
+                            </div>
+                        </div>
+                    `);
+                }
+                if (specs.cac) {
+                    impactRows.push(`
+                        <div class="flex items-start gap-2.5 text-xs">
+                            <span class="material-symbols-outlined text-emerald-300 text-base shrink-0 mt-0.5">account_balance</span>
+                            <div>
+                                <span class="font-label font-semibold uppercase tracking-wider text-[10px] text-slate-400 mr-1.5">Community Contribution (CAC):</span>
+                                <span class="font-body text-slate-200">${escapeHtml(specs.cac)}</span>
+                            </div>
+                        </div>
+                    `);
+                }
+
+                const impactBlockHtml = impactRows.length
+                    ? `
+                        <div class="mt-5 p-4 bg-slate-950/70 border border-slate-800/90 space-y-3">
+                            <div class="font-label font-semibold uppercase tracking-widest text-[10px] text-slate-400">
+                                Neighbourhood Impact Highlights
+                            </div>
+                            ${impactRows.join("")}
+                        </div>
+                    `
+                    : "";
+
+                const timelineEvents = Array.isArray(project.timeline) ? project.timeline.filter((e) => e && e.event) : [];
+                const timelineBlockHtml = timelineEvents.length
+                    ? `
+                        <div class="mt-4 p-4 bg-slate-950/70 border border-slate-800/90">
+                            <div class="font-label font-semibold uppercase tracking-widest text-[10px] text-slate-400 mb-3">
+                                Council Timeline &amp; Status History
+                            </div>
+                            <ol class="relative border-l border-slate-700 ml-1.5 space-y-2.5">
+                                ${timelineEvents.map((ev, eIdx) => {
+                                    const isLatest = eIdx === timelineEvents.length - 1;
+                                    return `
+                                        <li class="pl-4 relative">
+                                            <span class="w-2 h-2 rounded-full absolute -left-[4.5px] top-1.5 ${isLatest ? "bg-emerald-400 ring-2 ring-emerald-400/25" : "bg-slate-500"}"></span>
+                                            <div class="flex flex-wrap items-baseline justify-between gap-2 text-xs">
+                                                <span class="font-body ${isLatest ? "text-white font-semibold" : "text-slate-300"}">${escapeHtml(ev.event)}</span>
+                                                ${ev.date ? `<span class="font-mono text-[11px] ${isLatest ? "text-emerald-400" : "text-slate-400"}">${escapeHtml(ev.date)}</span>` : ""}
+                                            </div>
+                                            ${ev.status_or_outcome ? `<p class="font-body text-[11px] text-slate-400 mt-0.5">${escapeHtml(ev.status_or_outcome)}</p>` : ""}
+                                        </li>
+                                    `;
+                                }).join("")}
+                            </ol>
+                        </div>
+                    `
+                    : "";
+
+                const quotesHtml = quotes.length
+                    ? quotes.map((q) => `
+                        <li class="p-3 bg-slate-950/90 border border-slate-800/90 flex items-start gap-3">
+                            <span class="shrink-0 inline-flex items-center px-2 py-0.5 bg-primary/20 border border-primary/50 text-primary-light font-mono text-[11px] font-semibold">
+                                Page ${escapeHtml(q.page ?? "?")}
+                            </span>
+                            <div class="min-w-0">
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-slate-400 mb-0.5">${escapeHtml(q.field || "citation")}</div>
+                                <p class="font-body text-xs text-slate-200 leading-relaxed">&ldquo;${escapeHtml(q.quote)}&rdquo;</p>
+                            </div>
+                        </li>
+                    `).join("")
+                    : `<li class="text-xs text-slate-400 font-body">No verbatim quotes recorded for this report.</li>`;
+
+                const pdfLinkHtml = pdfUrl
+                    ? `<a href="${escapeHtml(pdfUrl)}" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-1.5 text-xs font-label font-semibold uppercase tracking-wider text-primary-light hover:text-white transition-colors">
+                           <span class="material-symbols-outlined text-base">picture_as_pdf</span>
+                           <span>Open Official City of Delta PDF</span>
+                           <span class="material-symbols-outlined text-sm">open_in_new</span>
+                       </a>`
+                    : `<span class="text-xs font-mono text-slate-500">Source PDF URL not attached</span>`;
+
+                return `
+                    <article class="bg-slate-900 border border-slate-800 hover:border-slate-700 transition-colors flex flex-col justify-between">
+                        <div class="p-6 sm:p-7">
+                            <!-- Card Top Meta Row -->
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="inline-flex items-center px-2.5 py-1 border font-label font-semibold uppercase tracking-wider text-[11px] ${neighbourhoodBadgeClass(project.neighbourhood)}">
+                                        ${escapeHtml(project.neighbourhood || "Delta")}
+                                    </span>
+                                    <span class="inline-flex items-center px-2.5 py-1 bg-slate-950 border border-slate-700 text-slate-200 font-mono font-semibold text-xs">
+                                        ${escapeHtml(project.file_number || "File Pending")}
+                                    </span>
+                                    ${specs.tenure ? `
+                                        <span class="inline-flex items-center px-2.5 py-1 bg-primary/15 border border-primary/40 text-primary-light font-label font-semibold uppercase tracking-wider text-[10px]">
+                                            ${escapeHtml(specs.tenure)}
+                                        </span>
+                                    ` : ""}
+                                </div>
+                                <div class="flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-slate-400">
+                                    ${project.report_date ? `<span>${escapeHtml(project.report_date)}</span>` : ""}
+                                    ${(project.report_date && project.current_status) ? `<span>·</span>` : ""}
+                                    ${project.current_status ? `<span class="text-slate-300">${escapeHtml(project.current_status)}</span>` : ""}
+                                </div>
+                            </div>
+
+                            <!-- Address + Map Link & Project Title -->
+                            <div class="mb-4">
+                                <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                                    <div class="flex items-center gap-1.5 text-primary-light font-label font-semibold text-xs uppercase tracking-wider">
+                                        <span class="material-symbols-outlined text-base">location_on</span>
+                                        <span>${escapeHtml(addresses)}</span>
+                                    </div>
+                                    <a href="${mapUrl}" target="_blank" rel="noopener noreferrer"
+                                        class="inline-flex items-center gap-1 font-mono text-[11px] text-slate-400 hover:text-primary-light transition-colors">
+                                        <span>View on Map</span>
+                                        <span class="material-symbols-outlined text-xs">open_in_new</span>
+                                    </a>
+                                </div>
+                                <h2 class="font-headline font-bold text-lg sm:text-xl text-white leading-snug">
+                                    ${escapeHtml(project.project_title || "Development Application")}
+                                </h2>
+                            </div>
+
+                            <!-- Plain-English Summary -->
+                            <p class="font-body text-sm text-slate-300 leading-relaxed mb-5">
+                                ${escapeHtml(project.plain_english_summary || "No summary available.")}
+                            </p>
+
+                            <!-- Zoning Change & Bylaw Strip -->
+                            ${zoningStripHtml}
+
+                            <!-- Compact Spec Strip -->
+                            <div class="grid grid-cols-2 sm:grid-cols-3 gap-px bg-slate-800 border border-slate-800">
+                                <div class="bg-slate-950/90 p-3">
+                                    <div class="font-label text-[10px] uppercase tracking-wider text-slate-400 mb-1">Storeys</div>
+                                    <div class="font-headline font-semibold text-sm text-white">${escapeHtml(storeys)}</div>
+                                </div>
+                                <div class="bg-slate-950/90 p-3">
+                                    <div class="font-label text-[10px] uppercase tracking-wider text-slate-400 mb-1">Total Units</div>
+                                    <div class="font-headline font-semibold text-sm text-white">${escapeHtml(totalUnits)}</div>
+                                </div>
+                                <div class="bg-slate-950/90 p-3 col-span-2 sm:col-span-1">
+                                    <div class="font-label text-[10px] uppercase tracking-wider text-slate-400 mb-1">Planner Contact</div>
+                                    <div class="font-headline font-semibold text-xs text-white leading-snug">${escapeHtml(planner)}</div>
+                                </div>
+                                <div class="bg-slate-950/90 p-3 col-span-2 sm:col-span-2">
+                                    <div class="font-label text-[10px] uppercase tracking-wider text-slate-400 mb-1">Unit Mix</div>
+                                    <div class="font-body text-xs text-slate-200">${escapeHtml(unitMix)}</div>
+                                </div>
+                                <div class="bg-slate-950/90 p-3 col-span-2 sm:col-span-1">
+                                    <div class="font-label text-[10px] uppercase tracking-wider text-slate-400 mb-1">Parking</div>
+                                    <div class="font-body text-xs text-slate-200">${escapeHtml(parking)}</div>
+                                </div>
+                            </div>
+
+                            <!-- Neighbourhood Impact Highlights -->
+                            ${impactBlockHtml}
+
+                            <!-- Council Timeline & Status History -->
+                            ${timelineBlockHtml}
+
+                            <!-- Have Your Say Action Bar -->
+                            <div class="mt-5 pt-4 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-3">
+                                <span class="font-label text-[10px] uppercase tracking-widest text-slate-400">Have Your Say</span>
+                                <div class="flex flex-wrap items-center gap-3">
+                                    <a href="${mailtoUrl}"
+                                        class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-slate-950 border border-slate-700 hover:border-primary-light text-slate-200 hover:text-white font-label font-semibold uppercase tracking-wider text-[11px] transition-colors">
+                                        <span class="material-symbols-outlined text-sm">mail</span>
+                                        <span>Email Council</span>
+                                    </a>
+                                    <a href="https://www.delta.ca/business-development/development-applications" target="_blank" rel="noopener noreferrer"
+                                        class="inline-flex items-center gap-1 text-[11px] font-label font-semibold uppercase tracking-wider text-slate-400 hover:text-primary-light transition-colors">
+                                        <span>Delta Portal</span>
+                                        <span class="material-symbols-outlined text-xs">open_in_new</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Expandable "Verify in Official Staff Report" Accordion -->
+                        <div id="${accordionId}" class="accordion-item border-t border-slate-800 bg-slate-950/60" data-open="false">
+                            <button type="button" onclick="toggleAccordion('${accordionId}')" aria-expanded="false"
+                                class="w-full px-6 sm:px-7 py-4 flex items-center justify-between gap-3 text-left hover:bg-slate-800/40 transition-colors cursor-pointer">
+                                <span class="inline-flex items-center gap-2 font-label font-semibold uppercase tracking-wider text-xs text-primary-light">
+                                    <span class="material-symbols-outlined text-base">fact_check</span>
+                                    <span>Verify in Official Staff Report</span>
+                                    <span class="font-mono text-[11px] text-slate-400">(${quotes.length} citations)</span>
+                                </span>
+                                <span class="accordion-chevron material-symbols-outlined text-slate-400 transition-transform duration-200">expand_more</span>
+                            </button>
+                            <div class="accordion-content px-6 sm:px-7 pb-6 pt-1 border-t border-slate-800/70">
+                                <div class="flex flex-wrap items-center justify-between gap-3 py-3 mb-3 border-b border-slate-800/70">
+                                    <span class="font-mono text-[11px] uppercase tracking-wider text-slate-400">
+                                        Verbatim Audit Trail · Exact PDF Page Citations
+                                    </span>
+                                    ${pdfLinkHtml}
+                                </div>
+                                <ul class="space-y-2.5">
+                                    ${quotesHtml}
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join("");
+        }
+
+        function bindControls() {
+            const pills = document.querySelectorAll("#filter-bar .filter-pill");
+            pills.forEach((pill) => {
+                pill.addEventListener("click", () => {
+                    activeFilter = pill.getAttribute("data-filter") || "All";
+                    pills.forEach((p) => p.setAttribute("data-active", String(p === pill)));
+                    renderProjects();
+                });
+            });
+
+            const searchInput = document.getElementById("search-input");
+            if (searchInput) {
+                searchInput.addEventListener("input", (e) => {
+                    searchQuery = (e.target.value || "").trim();
+                    renderProjects();
+                });
+            }
+        }
+
+        async function loadProjects() {
+            const grid = document.getElementById("projects-grid");
+            try {
+                const res = await fetch("delta-projects.json", { cache: "no-store" });
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const data = await res.json();
+                allProjects = Array.isArray(data) ? data : (Array.isArray(data.projects) ? data.projects : []);
+                const meta = (!Array.isArray(data) && data && data.meta) ? data.meta : {};
+                if (meta.updated_at) {
+                    const metaBadge = document.getElementById("meta-badge");
+                    if (metaBadge) metaBadge.textContent = `Updated ${meta.updated_at} · ${allProjects.length} ${allProjects.length === 1 ? "Report" : "Reports"}`;
+                }
+                updateStatsAndCounts(meta);
+                renderProjects();
+            } catch (err) {
+                grid.innerHTML = `
+                    <div class="col-span-full border border-rose-900/70 bg-rose-950/40 p-8 text-center">
+                        <p class="font-headline font-semibold text-rose-200 text-base mb-1">Unable to load delta-projects.json</p>
+                        <p class="font-body text-xs text-rose-300/80">Serve this folder over HTTP (e.g. <code class="font-mono">python -m http.server 8787 --bind 127.0.0.1</code>) or deploy to Cloudflare Pages so the browser can fetch <code class="font-mono">delta-projects.json</code>.</p>
+                    </div>
+                `;
+                console.error("Failed to load delta-projects.json:", err);
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            bindControls();
+            loadProjects();
+        });
+    </script>
+</body>
+</html>
