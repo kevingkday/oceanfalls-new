@@ -265,7 +265,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.030198,
+      "lng": -123.069074,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "An application has been submitted to rezone 715 Gilchrist Drive in Tsawwassen from Single Detached Residential 1 (RS1) to Townhouse Residential 76 (RT76) to allow for a six-unit townhouse development. The proposal includes variances for reduced setbacks and lot coverage, and requires the removal of 10 trees with replacement and cash-in-lieu contributions.",
@@ -484,7 +487,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.015295,
+      "lng": -123.070275,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The report proposes to rezone 5125 Whitworth Crescent South from RS1 to RS7 to allow the subdivision of the property into two lots for the construction of single detached dwellings with secondary suites and garden suites on each lot.",
@@ -805,7 +811,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.080185,
+      "lng": -123.081275,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The City of Delta proposes to rezone 5055 Whitworth Crescent North from Single Detached Residential 1 (RS1) to Comprehensive Development Zone 51 (CDZ51) to allow the subdivision of the property into two small-scale residential lots. Each lot will have specific dimensions and requirements for lot coverage, parking, and tree retention.",
@@ -950,7 +959,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.081047,
+      "lng": -123.083492,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The City of Delta proposes to rezone six properties along Hopcott Road from Medium Impact Industrial (I2) to Marine Terminal Industrial (I4) to allow for the outdoor storage of shipping containers on an existing marine transshipment facility operated by Seaspan Ferries. The rezoning is conditional upon a $720,000 cash contribution by the owner to defer dike improvements.",
@@ -1048,7 +1060,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.141721,
+      "lng": -123.030775,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The City of Delta received two development applications for four-unit townhouse developments at 11220 and 11230 83 Avenue, each requesting two driveways per lot, which is contrary to the City's Subdivision and Development Standards Bylaw No. 7162, 2015. Staff recommend denying the applications due to concerns about traffic safety, loss of on-street parking, and impacts to boulevard green space.",
@@ -1522,7 +1537,10 @@
         "department": null,
         "phone": null,
         "email": "Email from Staff to Applicant"
-      }
+      },
+      "lat": 49.154058,
+      "lng": -122.91203,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The application proposes to rezone 11493 86 Avenue from Duplex/Single Detached Residential 3 (RD3) to Single Detached Residential 7 (RS7) to allow subdivision into two small-scale residential lots. Each lot will be 11.3 meters wide and 30.5 meters deep, with a total of 4 dwelling units.",
@@ -1686,7 +1704,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.159739,
+      "lng": -122.904327,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "Red Door Housing Society Inc. has proposed to rezone a property at 5625 Ladner Trunk Road to build a 146-unit non-market rental apartment building for families and seniors. The rezoning requires underground utilities and includes a housing agreement for below-market rental rates.",
@@ -1800,7 +1821,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.090441,
+      "lng": -123.067783,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The application proposes to rezone two properties at 10637 Ramona Way and 8104 Wiltshire Boulevard from RS2 to RS6 to allow for the subdivision into three small-scale residential lots. The applicant plans to construct single detached dwellings with secondary suites on two of the new lots and retain the existing dwelling on the third lot. A variance is requested to reduce the minimum interior side setback from 1.5 m to 1 m.",
@@ -1956,7 +1980,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.150523,
+      "lng": -122.927848,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The City of Delta proposes to rezone a portion of 4897 5 Avenue from RS4 to RS6 to allow subdivision into two residential lots. Lot A will be zoned RS6 and Lot B will remain RS4, with variances to reduce setbacks and increase roof height for the existing dwelling on Lot B.",
@@ -2113,7 +2140,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.012069,
+      "lng": -123.08822,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The report proposes to rezone a property at 5097 1A Avenue from RS1 to RS6 to allow for the subdivision into two small-scale residential lots, each with a maximum floor area of 275 m2.",
@@ -2254,7 +2284,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.005591,
+      "lng": -123.082809,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The application proposes to rezone 7660 116A Street from Duplex/Single Detached Residential 3 (RD3) to Single Detached Residential 7 (RS7) to allow the subdivision of the property into two small-scale residential lots, each 11.4 m wide and 36.6 m deep.",
@@ -2424,7 +2457,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.142329,
+      "lng": -122.899692,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "An application has been submitted to rezone a property at 5090 1 Avenue in Tsawwassen from Single Detached Residential 1 (RS1) to Comprehensive Development Zone No. 71 (CDZ71) to permit a ten-lot small scale residential subdivision with 27 dwelling units, including duplexes and houseplexes.",
@@ -2578,7 +2614,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.002336,
+      "lng": -123.082863,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The report recommends rescinding Bylaw No. 8499 to allow for an amended version that would permit the subdivision of four proposed lots and the construction of a four-unit houseplex on each lot. Each houseplex would have a maximum floor area of 758 m2 and would accommodate the construction of four units with specific zoning regulations.",
@@ -2743,7 +2782,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.017853,
+      "lng": -123.081991,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The City of Delta is proposing to rezone several properties at Chisholm and Delta Streets in Ladner Village to a new Mixed-Use Ladner (MUL) Zone, allowing for a mixed-use development up to six storeys high. The rezoning would consolidate seven lots into one and include road dedication and flood proofing covenants.",
@@ -2922,7 +2964,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.092645,
+      "lng": -123.086597,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "An application has been submitted to rezone 4739 and 4749 60B Street in East Ladner to permit a 16-unit townhouse development. The proposal includes two buildings with eight units each, and the site is currently zoned RS2 but would be rezoned to CDZ65 to allow for increased density and FSR.",
@@ -3078,7 +3123,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.089078,
+      "lng": -123.055466,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The report discusses a proposal to rezone a property at 11233 64 Avenue from Single Detached Residential 1 (RS1) to Single Detached Residential 7 (RS7) to allow for the subdivision into two small-scale residential lots.",
@@ -3248,7 +3296,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.119576,
+      "lng": -122.911635,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The report recommends approving an amendment to the Heritage Conservation Grant for the installation of an exterior lift at the Royal Canadian Legion building at 4896 Delta Street in Ladner Village, increasing the grant amount from $27,000 to $60,465 to cover the full installation costs.",
@@ -3368,7 +3419,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.091904,
+      "lng": -123.08641,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The application seeks to rezone two lots at 7410 and 7428 115 Street in North Delta from RS1 to RS6 to allow for a three-lot subdivision and construction of duplexes with up to four units per lot.",
@@ -3533,7 +3587,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.137778,
+      "lng": -122.903981,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "Strikers Lounge, a billiard hall located at 206-9557 120 Street in the Scott Road Corridor, has applied for a new liquor primary licence to serve alcohol from 5:00 pm to 12:00 am Monday to Thursday, and 5:00 pm to 1:00 am Friday to Sunday. The application is consistent with the current zoning and has received no public comments.",
@@ -3669,7 +3726,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.104988,
+      "lng": -122.890421,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The application seeks to rezone a property at 11755 79A Avenue in North Delta from Duplex/Single Detached Residential 3 (RD3) to Single Detached Residential 7 (RS7) to allow for a two-lot subdivision. Each lot would accommodate a single detached dwelling with a secondary suite, up to four units in total, and would require tree retention and replacement as per the Delta Tree Protection and Regulation Bylaw.",
@@ -3826,7 +3886,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.147894,
+      "lng": -122.897104,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The report proposes rezoning a portion of the property at 8662 River Road from Medium Impact Industrial (I2) to Comprehensive Development Zone 73 (CDZ73) to allow the permanent outdoor storage of shipping containers. The property is currently used for temporary storage under a Temporary Use Permit, and the rezoning would permit this use as a principal use. The owner has requested a delay in providing road improvements along River Way due to economic hardship.",
@@ -3937,7 +4000,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.152326,
+      "lng": -122.983121,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The application seeks to rezone two properties at 7918 and 7930 117 Street in North Delta from Duplex/Single Detached Residential 3 (RD3) to Single Detached Residential 6 (RS6) to allow for a subdivision into three small-scale residential lots. Each lot would accommodate up to four dwelling units, with a total of up to 12 units.",
@@ -4103,7 +4169,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.147131,
+      "lng": -122.898349,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "An application has been submitted to rezone 4984 45 Avenue in Ladner to permit a nine-unit townhouse development. The rezoning from Duplex/Single Detached Residential 3 (RD3) to Townhouse Residential 76 (RT76) includes variances for reduced building distances, parking, and setbacks.",
@@ -4258,7 +4327,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.085006,
+      "lng": -123.085478,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "Windset Farms Ltd. has submitted an application to construct a three-storey modular building for temporary farm worker housing at 3880 41B Street, which requires a Development Variance Permit to increase the farm home plate depth from 60 m to 578.7 m. The application also seeks non-adhering residential use approval from the Agricultural Land Commission.",
@@ -4402,7 +4474,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.073246,
+      "lng": -123.109135,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "An application has been submitted to rezone and subdivide a property at 11552 Commonwealth Crescent in North Delta from one lot to two small-scale residential lots. The rezoning from RS1 to RS7 would allow for the construction of single detached dwellings with secondary suites on each lot, up to a total of four units. The proposal has faced opposition from residents due to concerns about tree removal, traffic, and neighborhood character.",
@@ -4567,7 +4642,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.128311,
+      "lng": -122.902705,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The application proposes to rezone and subdivide a property at 9575/9577 118 Street in North Delta from one lot to two lots, allowing for the construction of up to four units on each lot under the Single Detached Residential 7 (RS7) zoning. The project includes the removal of two hedges and the planting of replacement trees as required by the Delta Tree Protection and Regulation Bylaw.",
@@ -4719,7 +4797,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.176906,
+      "lng": -122.895989,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The City of Delta is considering an application to rezone 3752 and 3760 Arthur Drive for temporary farm worker housing and a development variance permit to vary the size of the farm home plate. The proposal includes housing for 72 workers and new office, dining, warehousing, and product packing facilities.",
@@ -4870,7 +4951,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.065812,
+      "lng": -123.077474,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The application seeks to rezone a property at 10979 64A Avenue in North Delta from Single Detached Residential 1 (RS1) to Single Detached Residential 7 (RS7) to allow for a two-lot subdivision. Each lot would accommodate up to four units, but the owners propose to build three units per lot, totaling six units. The application includes tree removal and replacement plans, and addresses concerns about traffic, parking, and neighborhood character.",
@@ -5038,7 +5122,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.120483,
+      "lng": -122.918712,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The report discusses a Development Variance Permit application for 1202 56 Street in Tsawwassen Town Centre, seeking permission to install two EV charging stations with electronic message boards. The application requests variances to the Sign Bylaw to allow third-party advertising and increased copy areas. Staff recommend denying the permit due to concerns about visual clutter and character of the area.",
@@ -5148,7 +5235,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.025056,
+      "lng": -123.067907,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "An application has been submitted to rezone properties at 686 52 Street and 5236 7A Avenue in Tsawwassen to permit a three-storey, 50-unit stacked townhouse development. The proposal includes surface parking, outdoor amenity space, and landscaping improvements.",
@@ -5315,7 +5405,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.015158,
+      "lng": -123.079367,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The proposal is to amend the existing C.D. 495 Zone to allow for the expansion of a hotel at 6005 Highway 17A in Delta. The expansion includes a six-storey addition with 69 additional hotel rooms, bringing the total to 193 rooms.",
@@ -5496,7 +5589,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.109587,
+      "lng": -123.056792,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "An application has been submitted to rezone 3560 40 Street in Delta to vary the minimum setback for an accessory farm dwelling unit from the northern lot line to permit construction of a new dwelling in the front yard of the property.",
@@ -5640,7 +5736,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.068268,
+      "lng": -123.113557,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "An application has been submitted to demolish an existing single detached dwelling at 4488 Arthur Drive in Ladner and construct a new two-storey duplex dwelling with secondary suites. The proposal is consistent with the Small Scale Residential (SSR) designation and the Ladner Heritage Conservation Area 2 guidelines.",
@@ -5789,7 +5888,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.084747,
+      "lng": -123.078593,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The City of Delta proposes to rezone a property at 259 65B Street from Duplex/Single Detached Residential 3 (RD3) to Single Detached Residential 6 (RS6) to allow for a two-lot subdivision. Each lot will be 464.5 m2 in area and will accommodate a house with 232 m2 of total floor area.",
@@ -6051,7 +6153,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.007281,
+      "lng": -123.04199,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "An application has been submitted to rezone 5450 104 Street in East Delta to allow for a farm house with a covered rear patio. The owner is requesting a variance to reduce the minimum setback from 10 meters to 4.1 meters to accommodate the patio.",
@@ -6205,7 +6310,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.107491,
+      "lng": -122.93495,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "An application has been submitted to rezone 1050 54A Street in Tsawwassen to permit a six-storey seniors affordable rental building with 143 units and a community centre on the ground floor. The proposal includes a reduction in parking spaces and an increase in building projections to accommodate shared outdoor decks.",
@@ -6403,7 +6511,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.022164,
+      "lng": -123.072478,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The application seeks to rezone a property at 11452 87A Avenue in North Delta from Single Detached Residential 5 (RS5) to Single Detached Residential 6 (RS6) to allow for the subdivision into two small-scale residential lots, each capable of accommodating up to four units. The proposal includes the removal of six trees and the planting of replacement trees and cash-in-lieu contributions.",
@@ -6563,7 +6674,10 @@
         "department": null,
         "phone": null,
         "email": "amrit.sran@delta.ca"
-      }
+      },
+      "lat": 49.162557,
+      "lng": -122.906612,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The application seeks to rezone and subdivide a property at 8151 Turner Place in North Delta from Single Detached Residential 2 (RS2) to Single Detached Residential 7 (RS7) to allow for two small-scale residential lots, each with up to four dwelling units. The application also requests variances to reduce lot dimensions and rear setbacks.",
@@ -6725,7 +6839,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.150492,
+      "lng": -122.916408,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "An application has been submitted to rezone 3475 41B Street in an agricultural area southwest of Ladner to construct a 428 m² accessory residential building. The application seeks a development variance permit to increase the maximum permitted size and depth of the farm home plate to accommodate the new building.",
@@ -6918,7 +7035,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.066745,
+      "lng": -123.109803,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The application seeks to rezone two properties at 8085 and 8095 116A Street in North Delta from Duplex/Single Detached Residential 3 (RD3) to Single Detached Residential 7 (RS7) to permit subdivision into three small-scale residential lots. Each lot would accommodate up to four dwelling units and would have similar dimensions to existing lots in the area.",
@@ -7158,7 +7278,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.150081,
+      "lng": -122.900357,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "An application has been submitted to rezone 4501 Arthur Drive in Ladner from Health Care (HC) to Townhouse Residential 76 (RT76) to allow the demolition of a heritage building and construction of a 24-unit townhouse development. The proposal includes variances for building setbacks, lot coverage, and landscaping, and requires a heritage alteration permit.",
@@ -7311,7 +7434,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.084672,
+      "lng": -123.079526,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The application proposes to rezone and subdivide a property at 11122 90 Avenue in North Delta from RS1 to RS7 to create two small-scale residential lots, each allowing up to four dwelling units. The property currently has a single-detached dwelling and a secondary suite, which would be demolished.",
@@ -7479,7 +7605,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.167954,
+      "lng": -122.914704,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "An application has been submitted to rezone two lots at 1111 and 1123 50B Street in Tsawwassen from Single Detached Residential 1 (RS1) to Comprehensive Development Zone No. 72 (CDZ72) to permit the construction of a four-unit houseplex on each lot, for a total of eight units.",
@@ -7635,7 +7764,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.023103,
+      "lng": -123.083515,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The report discusses a rezoning application for 5300 112 Street in Delta to construct a barn with farm retail sales, allowing the sale of products not produced on the farm to exceed 50% of the farm retail area. The property is currently zoned Agriculture (A1) and the application seeks rezoning to Comprehensive Development Zone No. 64 (CDZ64).",
@@ -7777,7 +7909,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.099784,
+      "lng": -122.912516,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "An application has been submitted to amend the Comprehensive Development Zone No. 381 (C.D.381) for a property at 5002 56 Street in Ladner to increase the maximum floor space from 388 m² to 425 m² to convert an existing garage space into a secondary suite. The proposal includes no changes to the number of storeys or the number of lots, and the property will continue to provide four parking spaces.",
@@ -7931,7 +8066,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.093812,
+      "lng": -123.067051,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The report discusses a Development Variance Permit application to reduce the minimum separation distance between pharmacies to 225 meters to allow an integrated pharmacy within a new medical clinic at 9015 120 Street in North Delta. The current zoning allows pharmacies but requires a 400-meter separation distance. The proposal is supported by the community and staff, and a variance is recommended.",
@@ -8036,7 +8174,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.167381,
+      "lng": -122.890709,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The report recommends approving a $16,852.50 Heritage Conservation Grant for the replacement of windows at the Larsen Residence at 11102 River Road in North Delta, and adding the property to Delta’s Heritage Register.",
@@ -8129,7 +8270,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.174071,
+      "lng": -122.915203,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The application proposes to rezone and subdivide a property at 6467 Cabeldu Crescent in North Delta from Single Detached Residential 1 (RS1) to Single Detached Residential 6 (RS6) to create two small-scale residential lots, each allowing up to four dwelling units. The property currently has twelve trees, eleven of which are proposed to be removed, with replacement trees and cash-in-lieu payments required.",
@@ -8295,7 +8439,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.12041,
+      "lng": -122.905877,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The application seeks a development variance permit to reduce the setback for a farm house at 3560 40 Street to allow the construction of exterior stairs to the upper floor. The permit is subject to a condition that prohibits more than one secondary suite within the farm house.",
@@ -8438,7 +8585,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.068268,
+      "lng": -123.113557,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The City of Delta is recommending that the Agricultural Land Commission approve a non-farm use application for 3561 River Road West, which is currently used as an auto body shop. The property has been in industrial use since 1977 and does not qualify for an exemption from agricultural use restrictions.",
@@ -8574,7 +8724,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.082632,
+      "lng": -123.124155,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "An application has been submitted to rezone 1520 54 Street in Tsawwassen from Single Detached Residential (RS1) to Townhouse Residential 76 (RT76) to permit a nine-unit townhouse development. The proposal includes a variance to reduce the required landscaped strip width and involves tree removal and replacement.",
@@ -8733,7 +8886,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.030512,
+      "lng": -123.073242,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "An application has been submitted to waive the requirement to underground third-party utilities for a proposed 146-unit non-market affordable rental housing development at 5625 Ladner Trunk Road in Ladner. The applicant seeks to retain above-ground electrical and telephone utilities along the frontages of the property to reduce costs, but the City of Delta recommends denying the variance due to concerns about aesthetics, tree planting, and future maintenance costs.",
@@ -8835,7 +8991,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.090441,
+      "lng": -123.067783,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "An application has been submitted to rezone 4909 and 4917 Delta Street in Ladner for a six-storey mixed-use building with three commercial units and 52 non-profit rental apartments. The application seeks a variance to reduce parking spaces and a development permit to align with the Ladner Village Core guidelines.",
@@ -8973,7 +9132,10 @@
           "status_or_outcome": null
         }
       ],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.084626,
+      "lng": -123.057938,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The City of Delta is considering a new liquor primary licence for Cue's N Cushion, a café and recreational lounge located at 1244 56 Street in Tsawwassen. The establishment seeks to serve beer and wine and operate during specific hours, with a Family Foodservice term and condition to permit minors until 10:00 pm.",
@@ -9055,7 +9217,10 @@
         "amenity_space": null
       },
       "timeline": [],
-      "staff_contact": null
+      "staff_contact": null,
+      "lat": 49.025592,
+      "lng": -123.068222,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "A Development Variance Permit (DVP) is requested for 8968 Pineland Drive to allow the use of surety bonds instead of a letter of credit for the servicing works and services required under the existing servicing agreement.",
@@ -9149,7 +9314,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.0811,
+      "lng": -123.0551,
+      "geocode_precision": "neighbourhood"
     },
     {
       "plain_english_summary": "An application has been submitted to amend the strata plan at 4755 51 Street in Ladner Village to integrate a shared ground-level washroom into an existing commercial strata unit. The building is a three-storey mixed-use structure with commercial units on the ground floor and residential units above.",
@@ -9261,7 +9429,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.090333,
+      "lng": -123.083348,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The owners of 11914 Clark Drive in Panorama Ridge, North Delta, are requesting a development variance permit to retain a 91.4 m² (984 ft²) four-car detached garage that was constructed without permits. The permit would allow for a reduced front setback, increased height, and modified vertical building envelope calculation.",
@@ -9407,7 +9578,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.103702,
+      "lng": -122.892872,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "An application has been submitted to replace the main floor windows on the Nels Johnson Residence (Mackie Residence) at 10306 Main Street in North Delta, and to receive a $13,499 Heritage Conservation Grant for the project.",
@@ -9542,7 +9716,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.156715,
+      "lng": -122.937643,
+      "geocode_precision": "exact"
     },
     {
       "plain_english_summary": "The report discusses a request to amend an existing covenant at 122 Centennial Parkway in Tsawwassen to allow a single detached dwelling and a coach house to be built closer to the boundaries of the covenant area. The covenant amendment would reduce the setback from 9 meters to 0.9 meters for the dwelling and from 12 meters to 11.2 meters for the coach house.",
@@ -9713,7 +9890,10 @@
         "department": null,
         "phone": null,
         "email": null
-      }
+      },
+      "lat": 49.004241,
+      "lng": -123.036104,
+      "geocode_precision": "exact"
     }
   ]
 }

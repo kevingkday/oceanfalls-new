@@ -19,6 +19,8 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Public_Sans:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet" />
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+    <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <script>
         tailwind.config = {
@@ -78,6 +80,34 @@
             background-color: #465f88;
             color: #f6f7ff;
             border-color: #6b88b8;
+        }
+        /* Dark-slate MapLibre popup styling */
+        .maplibregl-popup-content {
+            background: #0f172a;
+            color: #e2e8f0;
+            border: 1px solid #334155;
+            border-radius: 0;
+            padding: 14px 16px;
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+            font-family: 'Public Sans', sans-serif;
+            max-width: 300px;
+        }
+        .maplibregl-popup-tip {
+            border-top-color: #0f172a !important;
+            border-bottom-color: #0f172a !important;
+        }
+        .maplibregl-popup-close-button {
+            color: #94a3b8;
+            font-size: 18px;
+            padding: 4px 8px;
+        }
+        .maplibregl-popup-close-button:hover {
+            color: #ffffff;
+            background: transparent;
+        }
+        .card-highlight {
+            border-color: #aec7f7 !important;
+            box-shadow: 0 0 0 2px rgba(174, 199, 247, 0.35);
         }
     </style>
 </head>
@@ -222,8 +252,42 @@
             </div>
         </section>
 
+        <!-- Interactive Delta Development Map -->
+        <section class="max-w-7xl mx-auto px-6 lg:px-10 pt-10 pb-2">
+            <div class="bg-slate-900 border border-slate-800">
+                <div class="px-5 py-3.5 border-b border-slate-800 flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex flex-wrap items-center gap-4">
+                        <div class="flex items-center gap-2">
+                            <span class="material-symbols-outlined text-primary-light text-lg">map</span>
+                            <span class="font-label font-semibold uppercase tracking-wider text-xs text-white">Interactive Development Map</span>
+                            <span id="map-pin-count" class="font-mono text-[11px] text-slate-400"></span>
+                        </div>
+                        <div class="hidden sm:flex items-center gap-3.5 text-[11px] font-mono text-slate-300">
+                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-sky-400"></span>Tsawwassen</span>
+                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>Ladner</span>
+                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>North Delta</span>
+                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-slate-400"></span>Other</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button type="button" onclick="fitMapToPins()"
+                            class="px-3 py-1.5 bg-slate-950 border border-slate-700 hover:border-primary-light text-slate-300 hover:text-white font-label font-semibold uppercase tracking-wider text-[11px] transition-colors cursor-pointer">
+                            Fit Pins
+                        </button>
+                        <button id="toggle-map-btn" type="button" onclick="toggleMapPanel()"
+                            class="px-3 py-1.5 bg-slate-950 border border-slate-700 hover:border-primary-light text-slate-300 hover:text-white font-label font-semibold uppercase tracking-wider text-[11px] transition-colors cursor-pointer">
+                            Hide Map
+                        </button>
+                    </div>
+                </div>
+                <div id="map-wrapper" class="relative w-full h-[380px] sm:h-[440px] bg-slate-950">
+                    <div id="delta-map" class="w-full h-full"></div>
+                </div>
+            </div>
+        </section>
+
         <!-- Section 2: Project Cards Grid -->
-        <section class="max-w-7xl mx-auto px-6 lg:px-10 py-12">
+        <section class="max-w-7xl mx-auto px-6 lg:px-10 py-10">
             <div id="projects-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
                 <!-- Populated dynamically from delta-projects.json -->
                 <div class="col-span-full border border-slate-800 bg-slate-900/60 p-10 text-center text-slate-400 font-body text-sm">
@@ -370,6 +434,135 @@
         let allProjects = [];
         let activeFilter = "All";
         let searchQuery = "";
+        let deltaMap = null;
+        let mapMarkers = [];
+        let lastFilteredProjects = [];
+
+        function pinColorForNeighbourhood(neighbourhood) {
+            const c = canonicalNeighbourhood(neighbourhood);
+            if (c === "Tsawwassen") return "#38bdf8";
+            if (c === "Ladner") return "#34d399";
+            if (c === "North Delta") return "#fbbf24";
+            return "#94a3b8";
+        }
+
+        function initDeltaMap() {
+            if (deltaMap || typeof maplibregl === "undefined") return;
+            const container = document.getElementById("delta-map");
+            if (!container) return;
+
+            deltaMap = new maplibregl.Map({
+                container: "delta-map",
+                style: "https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json",
+                center: [-123.02, 49.09],
+                zoom: 10.6,
+                attributionControl: true
+            });
+            deltaMap.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+        }
+
+        function toggleMapPanel() {
+            const wrapper = document.getElementById("map-wrapper");
+            const btn = document.getElementById("toggle-map-btn");
+            if (!wrapper || !btn) return;
+            const isHidden = wrapper.classList.toggle("hidden");
+            btn.textContent = isHidden ? "Show Map" : "Hide Map";
+            if (!isHidden && deltaMap) {
+                setTimeout(() => deltaMap.resize(), 50);
+            }
+        }
+
+        function jumpToProjectCard(cardId) {
+            const el = document.getElementById(cardId);
+            if (!el) return;
+            el.scrollIntoView({ behavior: "smooth", block: "center" });
+            el.classList.add("card-highlight");
+            setTimeout(() => el.classList.remove("card-highlight"), 2200);
+        }
+
+        function fitMapToPins() {
+            if (!deltaMap) return;
+            const pts = lastFilteredProjects.filter((p) => typeof p.lat === "number" && typeof p.lng === "number");
+            if (pts.length === 0) return;
+            if (pts.length === 1) {
+                deltaMap.flyTo({ center: [pts[0].lng, pts[0].lat], zoom: 14, duration: 700 });
+                return;
+            }
+            const bounds = new maplibregl.LngLatBounds();
+            pts.forEach((p) => bounds.extend([p.lng, p.lat]));
+            deltaMap.fitBounds(bounds, { padding: 55, maxZoom: 14, duration: 700 });
+        }
+
+        function renderMapPins(filtered) {
+            lastFilteredProjects = filtered;
+            const pinCountEl = document.getElementById("map-pin-count");
+            const mapped = filtered.filter((p) => typeof p.lat === "number" && typeof p.lng === "number");
+            if (pinCountEl) {
+                pinCountEl.textContent = `(${mapped.length} pinned)`;
+            }
+            if (!deltaMap) return;
+
+            mapMarkers.forEach((m) => m.remove());
+            mapMarkers = [];
+
+            mapped.forEach((project, idx) => {
+                const color = pinColorForNeighbourhood(project.neighbourhood);
+                const el = document.createElement("button");
+                el.type = "button";
+                el.setAttribute("aria-label", `${project.file_number || "Project"} at ${(project.addresses || []).join(", ")}`);
+                el.style.width = "14px";
+                el.style.height = "14px";
+                el.style.borderRadius = "9999px";
+                el.style.backgroundColor = color;
+                el.style.border = "2px solid #0b0f10";
+                el.style.boxShadow = `0 0 0 2px ${color}55`;
+                el.style.cursor = "pointer";
+
+                const specs = project.specs || {};
+                const addresses = Array.isArray(project.addresses) && project.addresses.length
+                    ? project.addresses.join(", ")
+                    : "Delta, BC";
+                const cardId = `project-card-${(project.file_number || idx).toString().replace(/[^a-zA-Z0-9_-]/g, "")}`;
+                const gmapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${addresses}, Delta, BC`)}`;
+                const metaBits = [
+                    specs.storeys,
+                    specs.total_units != null ? `${specs.total_units} units` : null,
+                    specs.tenure
+                ].filter(Boolean).join(" · ");
+
+                const popupHtml = `
+                    <div class="space-y-2">
+                        <div class="flex items-center gap-2">
+                            <span class="font-mono text-[10px] font-semibold px-1.5 py-0.5 bg-slate-800 border border-slate-700 text-white">${escapeHtml(project.file_number || "LU")}</span>
+                            <span class="font-label text-[10px] uppercase tracking-wider text-slate-300">${escapeHtml(project.neighbourhood || "Delta")}</span>
+                        </div>
+                        <div class="font-headline font-bold text-xs text-white leading-snug">${escapeHtml(project.project_title || addresses)}</div>
+                        <div class="font-mono text-[11px] text-primary-light">${escapeHtml(addresses)}</div>
+                        ${metaBits ? `<div class="font-body text-[11px] text-slate-300">${escapeHtml(metaBits)}</div>` : ""}
+                        <div class="pt-2 border-t border-slate-800 flex items-center justify-between gap-2">
+                            <button type="button" onclick="jumpToProjectCard('${cardId}')"
+                                class="text-[11px] font-label font-semibold uppercase tracking-wider text-primary-light hover:text-white cursor-pointer">
+                                View Details &darr;
+                            </button>
+                            <a href="${gmapsUrl}" target="_blank" rel="noopener noreferrer"
+                                class="text-[11px] font-mono text-slate-400 hover:text-white">
+                                Google Maps &nearr;
+                            </a>
+                        </div>
+                    </div>
+                `;
+
+                const marker = new maplibregl.Marker({ element: el })
+                    .setLngLat([project.lng, project.lat])
+                    .setPopup(new maplibregl.Popup({ offset: 14, closeButton: true }).setHTML(popupHtml))
+                    .addTo(deltaMap);
+                mapMarkers.push(marker);
+            });
+
+            if (mapped.length > 0) {
+                fitMapToPins();
+            }
+        }
 
         function toggleMobileMenu() {
             const menu = document.getElementById("mobile-menu");
@@ -525,6 +718,7 @@
             });
 
             summaryEl.textContent = `Showing ${filtered.length} of ${allProjects.length} extracted ${allProjects.length === 1 ? "report" : "reports"}`;
+            renderMapPins(filtered);
 
             if (filtered.length === 0) {
                 grid.innerHTML = `
@@ -713,8 +907,9 @@
                            <span class="material-symbols-outlined text-sm">open_in_new</span>
                        </a>`;
 
+                const cardId = `project-card-${(project.file_number || idx).toString().replace(/[^a-zA-Z0-9_-]/g, "")}`;
                 return `
-                    <article class="bg-slate-900 border border-slate-800 hover:border-slate-700 transition-colors flex flex-col justify-between">
+                    <article id="${cardId}" class="bg-slate-900 border border-slate-800 hover:border-slate-700 transition-all duration-300 flex flex-col justify-between">
                         <div class="p-6 sm:p-7">
                             <!-- Card Top Meta Row -->
                             <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
@@ -885,6 +1080,7 @@
         }
 
         document.addEventListener("DOMContentLoaded", () => {
+            initDeltaMap();
             bindControls();
             loadProjects();
         });
