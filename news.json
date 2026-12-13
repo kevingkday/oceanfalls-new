@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-13",
   "signals": [
     {
       "theme": "Enterprise Edge & Sovereign AI",
@@ -36,6 +36,56 @@
     },
     {
       "theme": "Community & Environmental Backlash",
+      "date": "2026-12-10",
+      "dateDisplay": "December 2026",
+      "outlet": "CBC News",
+      "headline": "Toronto freezes hyperscale data centres for a year but leaves room for smaller sites",
+      "theFact": "Toronto city council voted 22-2 on Dec. 10 for an interim control bylaw that pauses proposed 'hyperscale' data centre developments and expansions of 5,000 square metres or more for one year, extendable to two, while the city studies noise, water, grid and air-quality impacts. The bylaw still allows smaller-scale data centres and those tied to public utility, hospital and post-secondary spaces, and it follows similar freezes in Mississauga and Oakville.",
+      "oceanFallsAngle": "When Canada's largest city carves out smaller and institution-linked sites from its freeze, sub-10 MW brownfield and on-premise MicroNodes are the kind of compute that can still get built.",
+      "url": "https://www.cbc.ca/news/canada/toronto/toronto-city-council-data-centre-freeze-9.7456684"
+    },
+    {
+      "theme": "Enterprise Edge & Sovereign AI",
+      "date": "2026-12-10",
+      "dateDisplay": "December 2026",
+      "outlet": "Canadian Defence Review",
+      "headline": "Larus and Babcock put $2.5M into their own sovereign AI compute instead of renting cloud",
+      "theFact": "Larus Technologies and Babcock Canada announced a joint $2.5-million investment in secure, sovereign compute infrastructure where all data stays in Canada with no dependence on third-party cloud providers. The partners will train, fine-tune and run specialized AI models on Victoria-class submarine sustainment data first, then extend to other defence, aerospace and industrial assets.",
+      "oceanFallsAngle": "Defence suppliers building their own small in-country AI stacks show the demand for owned, on-premise inference capacity that Ocean Falls' MicroNodes and sub-10 MW sites are built to host.",
+      "url": "https://canadiandefencereview.com/larus-and-babcock-invest-2-5m-in-sovereign-ai-compute/"
+    },
+    {
+      "theme": "Digital Infrastructure Risk & Insurance",
+      "date": "2026-12-09",
+      "dateDisplay": "December 2026",
+      "outlet": "Beinsure",
+      "headline": "Marsh Re says giant data centre campuses are now an accumulation risk, not diversified property",
+      "theFact": "Marsh Re warns that data centres should no longer be treated as a diversified commercial property segment, because insured values at single large campuses are reaching $1 billion and one loss could hit construction, property, casualty and cyber towers across several insurers and reinsurance treaties at once. It recommends consolidating data centre exposures across classes, adding accumulation controls and measuring risk by megawatts, PUE, GPU inventories and cluster density, with global capacity projected to pass 140 GW by 2030.",
+      "oceanFallsAngle": "Spreading inference across many small sub-10 MW sites breaks up exactly the single-campus accumulation Marsh Re is flagging, which is what makes a captive program for distributed MicroNodes workable.",
+      "url": "https://beinsure.com/news/data-center-insured-values-hit-1bn-per-campus/"
+    },
+    {
+      "theme": "Digital Infrastructure Risk & Insurance",
+      "date": "2026-12-08",
+      "dateDisplay": "December 2026",
+      "outlet": "CBC News",
+      "headline": "One power issue at a Toronto data centre knocked out cell service across two provinces",
+      "theFact": "A Bell wireless outage on Dec. 8 left customers in Ontario and Manitoba without service for much of the afternoon, with Down Detector reports passing 8,000 by noon and Telus, Koodo and Public Mobile users also hit through network sharing. Telus said Bell told it the cause was a power issue at Bell's Toronto data centre, and Hamilton and Toronto police issued 911 advisories before Bell restored all services shortly before 5 p.m. ET.",
+      "oceanFallsAngle": "When one facility's power problem can ripple across two provinces, running critical AI inference on distributed sub-10 MW and on-premise MicroNodes is a resilience choice, not just a capacity one.",
+      "url": "https://www.cbc.ca/news/business/bell-cell-service-outage-9.7452761"
+    },
+    {
+      "theme": "Community & Environmental Backlash",
+      "date": "2026-12-08",
+      "dateDisplay": "December 2026",
+      "outlet": "BBC News",
+      "headline": "Scotland calls in every large data centre application and expects to 'significantly limit' new builds",
+      "theFact": "Scotland's Public Finance Minister Hannah Mary Goodlad told Parliament on Dec. 8 that ministers will call in all live planning applications for large data centres and do not expect any decisions until a six-month consultation is complete. Under the draft framework, large projects must exclusively use renewable and low-carbon energy, minimise water use, reuse excess heat and avoid prime agricultural, greenfield and flood-risk land, which Goodlad said she expects to significantly limit how many get built.",
+      "oceanFallsAngle": "As jurisdictions push big campuses toward brownfield land, low water use and heat reuse, small sub-10 MW sites in existing B.C. industrial buildings are the version of AI infrastructure that already fits those rules.",
+      "url": "https://www.bbc.co.uk/news/articles/ckm2mp4rd49eo"
+    },
+    {
+      "theme": "Community & Environmental Backlash",
       "date": "2026-12-06",
       "dateDisplay": "December 2026",
       "outlet": "CBC News",
@@ -43,36 +93,6 @@
       "theFact": "Red Deer County council voted 4-3 on Dec. 1 against amending the local area structure plan for Wave Infra's proposed $300-million, 5-megawatt data centre and AI research lab near Junction 42, ending the bid to rezone 5.59 hectares of agricultural land to medium industrial use. More than 100 people attended the hearing and over 150 written submissions came in, raising heat, water use, utility bills, noise, emissions, wildlife and the loss of farmland.",
       "oceanFallsAngle": "If even a 5 MW project fails when it needs farmland rezoned, the path for inference capacity runs through existing brownfield and industrial buildings and customers' own premises, which is where Ocean Falls sites its sub-10 MW MicroNodes.",
       "url": "https://www.cbc.ca/news/canada/edmonton/red-deer-county-rejects-data-centre-rezoning-9.7448542"
-    },
-    {
-      "theme": "Utility Interconnect Bottlenecks",
-      "date": "2026-12-04",
-      "dateDisplay": "December 2026",
-      "outlet": "The Logic",
-      "headline": "B.C.'s 400 MW data-centre power decision is still on hold under the new government",
-      "theFact": "BC Hydro received 15 applications seeking almost 800 MW for a 400 MW, two-year data-centre allocation; the decision expected by September was pushed past the election, and a BC Hydro spokesperson could not say when it will be announced. Premier Lorne Doerkson's mandate letter tells the energy minister to make B.C. the fastest place in North America to permit a mine and an LNG facility, while IREN says it already has 180 MW secured as it upgrades its Canal Flats, Mackenzie and Prince George sites for AI.",
-      "oceanFallsAngle": "With the large-load allocation oversubscribed two to one and still frozen, Ocean Falls' sub-10 MW brownfield sites and on-premise MicroNodes add B.C. inference capacity without waiting on the Call for Demand.",
-      "url": "https://thelogic.co/news/b-c-s-data-centres-are-getting-tangled-up-in-politics-and-protests/"
-    },
-    {
-      "theme": "Digital Infrastructure Risk & Insurance",
-      "date": "2026-12-04",
-      "dateDisplay": "December 2026",
-      "outlet": "Insurance Business Canada",
-      "headline": "Marsh: Canada's data-centre risk is in the contracts and the clustering, not the capacity",
-      "theFact": "Marsh's Joanne Silberberg told Insurance Business the market can cover the hyperscale data centres planned for Canada, with at least $10 billion of operational property capacity identified, and said larger exposures will come as projects aggregate in certain jurisdictions and grow in scale. Falak Kothari of Marsh Risk Canada called the handover from construction to operations a weak point and said Canadian businesses now need to know where their data is stored and processed and who can access it, given laws such as the U.S. CLOUD Act.",
-      "oceanFallsAngle": "Many small, separately located sub-10 MW sites backed by a captive program keep each exposure small and avoid the aggregation and multi-party contract gaps of a single hyperscale campus.",
-      "url": "https://www.insurancebusinessmag.com/ca/news/construction/data-centres-arent-an-insurance-problem-theyre-a-contract-problem-marsh-execs-say-599654.aspx"
-    },
-    {
-      "theme": "Enterprise Edge & Sovereign AI",
-      "date": "2026-11-26",
-      "dateDisplay": "November 2026",
-      "outlet": "BetaKit / ISED Canada",
-      "headline": "Ottawa will now cover 80% of AI compute bought from Canadian sovereign providers",
-      "theFact": "The federal government added $700 million to the AI Compute Access Fund, bringing it to $1 billion, and opened a first sector call for health and life sciences projects that runs until Jan. 4, 2027. Eligible small and medium-sized firms can now recover up to 80% of compute costs from a sovereign, Canadian-owned provider, compared with 50% for other cloud compute and the 67% previously offered for Canadian providers.",
-      "oceanFallsAngle": "A wider subsidy gap in favour of Canadian-owned compute strengthens demand for small, Canadian-owned inference capacity like Ocean Falls' B.C. MicroNodes, especially for health data that has to stay in Canada.",
-      "url": "https://betakit.com/feds-will-now-pay-80-percent-of-costs-under-ai-compute-access-fund-if-purchased-from-a-sovereign-provider/"
     }
   ]
 }
