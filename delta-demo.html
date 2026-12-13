@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html class="dark" lang="en">
+<html class="light" lang="en">
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
@@ -28,9 +28,15 @@
             theme: {
                 extend: {
                     colors: {
-                        "primary": "#465f88",
-                        "primary-light": "#aec7f7",
-                        "primary-dim": "#3a537c",
+                        "primary": "#37557D",
+                        "primary-light": "#37557D",
+                        "primary-dim": "#2b4464",
+                        "surface": "#f8fafc",
+                        "surface-dim": "#e2e8f0",
+                        "on-background": "#111827",
+                        "on-surface": "#111827",
+                        "on-surface-variant": "#475569",
+                        "on-primary": "#ffffff",
                         "slate-950": "#0b0f10",
                         "slate-900": "#0f172a",
                         "slate-850": "#131c2e",
@@ -57,15 +63,17 @@
         }
         body {
             font-family: 'Public Sans', sans-serif;
-            background-color: #0b0f10;
-            color: #e2e8f0;
+            background-color: #f8fafc;
+            color: #111827;
         }
-        .site-nav-links a {
+        .site-nav-links > a,
+        .site-nav-links .nav-dropdown-trigger {
             white-space: nowrap;
             font-size: 12px;
         }
         @media (min-width: 1536px) {
-            .site-nav-links a { font-size: 13px; }
+            .site-nav-links > a,
+            .site-nav-links .nav-dropdown-trigger { font-size: 13px; }
         }
         .accordion-content {
             display: none;
@@ -77,69 +85,96 @@
             transform: rotate(180deg);
         }
         .filter-pill[data-active="true"] {
-            background-color: #465f88;
-            color: #f6f7ff;
-            border-color: #6b88b8;
+            background-color: #37557D;
+            color: #ffffff;
+            border-color: #37557D;
         }
-        /* Dark-slate MapLibre popup styling */
+        /* Clean light MapLibre popup styling */
         .maplibregl-popup-content {
-            background: #0f172a;
-            color: #e2e8f0;
-            border: 1px solid #334155;
+            background: #ffffff;
+            color: #111827;
+            border: 1px solid #e2e8f0;
             border-radius: 0;
             padding: 14px 16px;
-            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+            box-shadow: 0 12px 32px rgba(15, 23, 42, 0.14);
             font-family: 'Public Sans', sans-serif;
             max-width: 300px;
         }
         .maplibregl-popup-tip {
-            border-top-color: #0f172a !important;
-            border-bottom-color: #0f172a !important;
+            border-top-color: #ffffff !important;
+            border-bottom-color: #ffffff !important;
         }
         .maplibregl-popup-close-button {
-            color: #94a3b8;
+            color: #64748b;
             font-size: 18px;
             padding: 4px 8px;
         }
         .maplibregl-popup-close-button:hover {
-            color: #ffffff;
+            color: #111827;
             background: transparent;
         }
         .card-highlight {
-            border-color: #aec7f7 !important;
-            box-shadow: 0 0 0 2px rgba(174, 199, 247, 0.35);
+            border-color: #37557D !important;
+            box-shadow: 0 0 0 2px rgba(55, 85, 125, 0.25);
         }
     </style>
 </head>
-<body class="bg-slate-950 text-slate-200 antialiased min-h-screen flex flex-col">
+<body class="bg-[#F8FAFC] text-[#111827] antialiased min-h-screen flex flex-col">
 
     <!-- Top Navigation Bar -->
-    <nav class="bg-slate-950/90 backdrop-blur-lg fixed w-full top-0 z-50 border-b border-slate-800">
-        <div class="flex justify-between items-center w-full px-6 xl:px-10 py-5 max-w-full gap-4">
-            <a href="/" class="flex items-center gap-2.5 font-headline font-bold text-xl tracking-tighter text-white whitespace-nowrap shrink-0 hover:opacity-90 transition-opacity">
+    <nav class="bg-white/95 backdrop-blur-lg fixed w-full top-0 z-50 border-b border-slate-200">
+        <div class="flex justify-between items-center w-full px-6 xl:px-10 py-6 max-w-full gap-4">
+            <a href="/" class="flex items-center gap-2.5 font-headline font-bold text-xl tracking-tighter text-[#111827] whitespace-nowrap shrink-0 hover:opacity-90 transition-opacity">
                 <img src="/logo.png" alt="Ocean Falls logo" class="h-8 w-auto object-contain" width="46" height="32" onerror="this.style.display='none'" />
                 <span>Ocean Falls</span>
             </a>
             <div class="site-nav-links hidden min-[1380px]:flex items-center gap-4 2xl:gap-6">
-                <a class="font-label font-semibold tracking-tight uppercase text-sm text-slate-300 hover:text-primary-light transition-colors duration-200"
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-[#111827] hover:text-primary transition-colors duration-200"
                     href="/#micronode">MicroNode</a>
-                <a class="font-label font-semibold tracking-tight uppercase text-sm text-slate-300 hover:text-primary-light transition-colors duration-200"
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-[#111827] hover:text-primary transition-colors duration-200"
                     href="/#about">About</a>
-                <a class="font-label font-semibold tracking-tight uppercase text-sm text-slate-300 hover:text-primary-light transition-colors duration-200"
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-[#111827] hover:text-primary transition-colors duration-200"
                     href="/#focus">Capabilities</a>
-                <a class="font-label font-semibold tracking-tight uppercase text-sm text-slate-300 hover:text-primary-light transition-colors duration-200"
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-[#111827] hover:text-primary transition-colors duration-200"
                     href="/site-assessment">Site Assessment</a>
-                <a class="font-label font-semibold tracking-tight uppercase text-sm text-slate-300 hover:text-primary-light transition-colors duration-200"
-                    href="/map">Datacentres Map</a>
-                <a class="font-label font-semibold tracking-tight uppercase text-sm text-primary-light border-b-2 border-primary-light pb-1 transition-colors duration-200"
-                    href="/delta-demo">Delta Demo</a>
-                <a class="font-label font-semibold tracking-tight uppercase text-sm text-slate-300 hover:text-primary-light transition-colors duration-200"
+                <div class="live-demos-dropdown relative" onmouseenter="openLiveDemosMenu()" onmouseleave="scheduleCloseLiveDemosMenu()">
+                    <button id="live-demos-btn" type="button" onclick="toggleLiveDemosMenu(event)"
+                        aria-haspopup="true" aria-expanded="false" aria-controls="live-demos-menu"
+                        class="nav-dropdown-trigger inline-flex items-center gap-1 font-label font-semibold tracking-tight uppercase text-sm text-primary border-b-2 border-primary pb-1 transition-colors duration-200 cursor-pointer bg-transparent border-x-0 border-t-0 px-0 pt-0">
+                        <span>Live Demos</span>
+                        <span id="live-demos-caret" class="text-[10px] leading-none transition-transform duration-200" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div id="live-demos-menu" role="menu" aria-labelledby="live-demos-btn"
+                        class="hidden absolute left-0 top-full pt-2.5 z-[100] w-80">
+                        <div class="bg-white border border-slate-200 shadow-xl py-2">
+                            <a href="/delta-demo" role="menuitem"
+                                class="block px-4 py-3 bg-slate-50/80 hover:bg-slate-50 transition-colors whitespace-normal border-b border-slate-100">
+                                <div class="font-headline font-semibold text-sm text-primary leading-snug">Delta Development Tracker</div>
+                                <div class="font-body text-xs text-[#475569] mt-0.5 leading-snug">Local MicroNode PDF extraction (60 City of Delta reports)</div>
+                            </a>
+                            <a href="https://twinrover.com" target="_blank" rel="noopener" role="menuitem"
+                                class="block px-4 py-3 hover:bg-slate-50 transition-colors whitespace-normal border-b border-slate-100">
+                                <div class="font-headline font-semibold text-sm text-[#111827] leading-snug flex items-center justify-between gap-2">
+                                    <span>TwinRover Edge Sandbox</span>
+                                    <span class="material-symbols-outlined text-sm text-slate-400">open_in_new</span>
+                                </div>
+                                <div class="font-body text-xs text-[#475569] mt-0.5 leading-snug">100% offline mobile vision &amp; voice AI (WebGPU)</div>
+                            </a>
+                            <a href="/map" role="menuitem"
+                                class="block px-4 py-3 hover:bg-slate-50 transition-colors whitespace-normal">
+                                <div class="font-headline font-semibold text-sm text-[#111827] leading-snug">Canadian Datacentres Map</div>
+                                <div class="font-body text-xs text-[#475569] mt-0.5 leading-snug">Interactive public AI &amp; power infrastructure map</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-[#111827] hover:text-primary transition-colors duration-200"
                     href="/#signals">Market Signals</a>
-                <a class="font-label font-semibold tracking-tight uppercase text-sm text-slate-300 hover:text-primary-light transition-colors duration-200"
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-[#111827] hover:text-primary transition-colors duration-200"
                     href="/#strategy">Approach</a>
-                <a class="font-label font-semibold tracking-tight uppercase text-sm text-slate-300 hover:text-primary-light transition-colors duration-200"
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-[#111827] hover:text-primary transition-colors duration-200"
                     href="/investors">Investors</a>
-                <a class="font-label font-semibold tracking-tight uppercase text-sm text-slate-300 hover:text-primary-light transition-colors duration-200"
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-[#111827] hover:text-primary transition-colors duration-200"
                     href="/#contact">Contact</a>
             </div>
             <a href="/#contact"
@@ -147,24 +182,42 @@
                 Corporate Inquiries
             </a>
             <button id="mobile-menu-btn" type="button" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" aria-expanded="false"
-                class="min-[1380px]:hidden flex items-center justify-center p-2 -mr-2 text-slate-200 hover:text-primary-light transition-colors focus:outline-none">
+                class="min-[1380px]:hidden flex items-center justify-center p-2 -mr-2 text-[#111827] hover:text-primary transition-colors focus:outline-none">
                 <span id="mobile-menu-icon" class="material-symbols-outlined text-2xl">menu</span>
             </button>
         </div>
 
         <!-- Mobile Navigation Menu -->
-        <div id="mobile-menu" class="hidden min-[1380px]:hidden bg-slate-900/95 backdrop-blur-lg border-t border-slate-800 shadow-lg max-h-[calc(100vh-73px)] overflow-y-auto">
-            <div class="flex flex-col px-6 py-3 divide-y divide-slate-800">
-                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-slate-200 hover:text-primary-light transition-colors" href="/#micronode">MicroNode</a>
-                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-slate-200 hover:text-primary-light transition-colors" href="/#about">About</a>
-                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-slate-200 hover:text-primary-light transition-colors" href="/#focus">Capabilities</a>
-                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-slate-200 hover:text-primary-light transition-colors" href="/site-assessment">Site Assessment</a>
-                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-slate-200 hover:text-primary-light transition-colors" href="/map">Datacentres Map</a>
-                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-primary-light transition-colors" href="/delta-demo">Delta Demo</a>
-                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-slate-200 hover:text-primary-light transition-colors" href="/#signals">Market Signals</a>
-                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-slate-200 hover:text-primary-light transition-colors" href="/#strategy">Approach</a>
-                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-slate-200 hover:text-primary-light transition-colors" href="/investors">Investors</a>
-                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-slate-200 hover:text-primary-light transition-colors" href="/#contact">Contact</a>
+        <div id="mobile-menu" class="hidden min-[1380px]:hidden bg-white/95 backdrop-blur-lg border-t border-slate-200 shadow-lg max-h-[calc(100vh-73px)] overflow-y-auto">
+            <div class="flex flex-col px-6 py-3 divide-y divide-slate-200">
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-[#111827] hover:text-primary transition-colors" href="/#micronode">MicroNode</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-[#111827] hover:text-primary transition-colors" href="/#about">About</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-[#111827] hover:text-primary transition-colors" href="/#focus">Capabilities</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-[#111827] hover:text-primary transition-colors" href="/site-assessment">Site Assessment</a>
+                <div class="py-3">
+                    <div class="font-label font-semibold tracking-widest uppercase text-[10px] text-slate-500 mb-2">Live Demos</div>
+                    <div class="flex flex-col gap-2 pl-2 border-l-2 border-slate-200">
+                        <a onclick="closeMobileMenu()" href="/delta-demo" class="py-1.5 group">
+                            <div class="font-headline font-semibold text-xs text-primary transition-colors">Delta Development Tracker</div>
+                            <div class="font-body text-[11px] text-[#475569] leading-snug">Local MicroNode PDF extraction (60 City of Delta reports)</div>
+                        </a>
+                        <a onclick="closeMobileMenu()" href="https://twinrover.com" target="_blank" rel="noopener" class="py-1.5 group">
+                            <div class="font-headline font-semibold text-xs text-[#111827] group-hover:text-primary transition-colors flex items-center gap-1">
+                                <span>TwinRover Edge Sandbox</span>
+                                <span class="material-symbols-outlined text-xs text-slate-400">open_in_new</span>
+                            </div>
+                            <div class="font-body text-[11px] text-[#475569] leading-snug">100% offline mobile vision &amp; voice AI (WebGPU)</div>
+                        </a>
+                        <a onclick="closeMobileMenu()" href="/map" class="py-1.5 group">
+                            <div class="font-headline font-semibold text-xs text-[#111827] group-hover:text-primary transition-colors">Canadian Datacentres Map</div>
+                            <div class="font-body text-[11px] text-[#475569] leading-snug">Interactive public AI &amp; power infrastructure map</div>
+                        </a>
+                    </div>
+                </div>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-[#111827] hover:text-primary transition-colors" href="/#signals">Market Signals</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-[#111827] hover:text-primary transition-colors" href="/#strategy">Approach</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-[#111827] hover:text-primary transition-colors" href="/investors">Investors</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-[#111827] hover:text-primary transition-colors" href="/#contact">Contact</a>
                 <div class="pt-4 pb-2">
                     <a onclick="closeMobileMenu()" href="/#contact" class="block w-full text-center bg-primary text-white py-2.5 font-label font-semibold tracking-tight uppercase text-xs hover:bg-primary-dim transition-colors">
                         Corporate Inquiries
@@ -175,45 +228,45 @@
     </nav>
 
     <!-- Main Content -->
-    <main class="flex-1 pt-28 pb-20">
+    <main class="flex-1 pt-24 pb-20">
         <!-- Section 1: Header & Neighbourhood Filter -->
-        <section class="border-b border-slate-800 bg-gradient-to-b from-slate-900/80 to-slate-950">
+        <section class="border-b border-slate-200 bg-white">
             <div class="max-w-7xl mx-auto px-6 lg:px-10 py-12 lg:py-14">
                 <div class="flex flex-wrap items-center gap-3 mb-5">
-                    <span class="inline-flex items-center gap-2 px-3 py-1 bg-slate-900 border border-slate-700 text-emerald-400 font-mono text-[11px] uppercase tracking-wider">
-                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span class="inline-flex items-center gap-2 px-3 py-1 bg-emerald-50 border border-emerald-200 text-emerald-800 font-mono text-[11px] uppercase tracking-wider">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
                         Zero Cloud Egress · Local MicroNode Extraction
                     </span>
-                    <span id="meta-badge" class="inline-flex items-center gap-1.5 px-3 py-1 bg-slate-900/70 border border-slate-800 text-slate-400 font-mono text-[11px] uppercase tracking-wider">
+                    <span id="meta-badge" class="inline-flex items-center gap-1.5 px-3 py-1 bg-[#F8FAFC] border border-slate-200 text-[#475569] font-mono text-[11px] uppercase tracking-wider">
                         Delta &amp; Tsawwassen Development Tracker
                     </span>
                 </div>
 
-                <h1 class="font-headline font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight text-white max-w-4xl leading-tight">
-                    What's Being Built in Delta? <span class="text-primary-light">(Live Sovereign AI Demo)</span>
+                <h1 class="font-headline font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight text-[#111827] max-w-4xl leading-tight">
+                    What's Being Built in Delta? <span class="text-primary">(Live Sovereign AI Demo)</span>
                 </h1>
 
-                <p class="mt-4 font-body text-base sm:text-lg text-slate-300 max-w-3xl leading-relaxed">
+                <p class="mt-4 font-body text-base sm:text-lg text-[#475569] max-w-3xl leading-relaxed">
                     Active rezoning and development applications extracted 100% locally from City of Delta staff reports—with zero cloud APIs and exact PDF page citations.
                 </p>
 
                 <!-- Citizen Summary Stats Strip -->
-                <div class="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-px bg-slate-800 border border-slate-800">
-                    <div class="bg-slate-900/90 px-5 py-4">
-                        <div class="font-label text-[10px] uppercase tracking-widest text-slate-400">Active Reports Indexed</div>
-                        <div id="stat-projects" class="mt-1 font-headline font-bold text-2xl text-white">—</div>
+                <div class="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-px bg-slate-200 border border-slate-200">
+                    <div class="bg-[#F8FAFC] px-5 py-4">
+                        <div class="font-label text-[10px] uppercase tracking-widest text-[#475569]">Active Reports Indexed</div>
+                        <div id="stat-projects" class="mt-1 font-headline font-bold text-2xl text-[#111827]">—</div>
                     </div>
-                    <div class="bg-slate-900/90 px-5 py-4">
-                        <div class="font-label text-[10px] uppercase tracking-widest text-slate-400">Proposed Homes</div>
-                        <div id="stat-units" class="mt-1 font-headline font-bold text-2xl text-primary-light">—</div>
+                    <div class="bg-[#F8FAFC] px-5 py-4">
+                        <div class="font-label text-[10px] uppercase tracking-widest text-[#475569]">Proposed Homes</div>
+                        <div id="stat-units" class="mt-1 font-headline font-bold text-2xl text-primary">—</div>
                     </div>
-                    <div class="bg-slate-900/90 px-5 py-4">
-                        <div class="font-label text-[10px] uppercase tracking-widest text-slate-400">Neighbourhoods</div>
-                        <div id="stat-neighbourhoods" class="mt-1 font-headline font-bold text-2xl text-white">—</div>
+                    <div class="bg-[#F8FAFC] px-5 py-4">
+                        <div class="font-label text-[10px] uppercase tracking-widest text-[#475569]">Neighbourhoods</div>
+                        <div id="stat-neighbourhoods" class="mt-1 font-headline font-bold text-2xl text-[#111827]">—</div>
                     </div>
-                    <div class="bg-slate-900/90 px-5 py-4">
-                        <div class="font-label text-[10px] uppercase tracking-widest text-slate-400">Last Local Sync</div>
-                        <div id="stat-updated" class="mt-1 font-mono font-semibold text-lg text-emerald-400">—</div>
+                    <div class="bg-[#F8FAFC] px-5 py-4">
+                        <div class="font-label text-[10px] uppercase tracking-widest text-[#475569]">Last Local Sync</div>
+                        <div id="stat-updated" class="mt-1 font-mono font-semibold text-lg text-emerald-700">—</div>
                     </div>
                 </div>
 
@@ -221,19 +274,19 @@
                 <div class="mt-7 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
                     <div id="filter-bar" class="flex flex-wrap items-center gap-2.5" role="tablist" aria-label="Filter applications by Delta neighbourhood">
                         <button type="button" data-filter="All" data-active="true"
-                            class="filter-pill px-4 py-2 border border-slate-700 bg-slate-900 text-slate-200 font-label font-semibold uppercase tracking-wider text-xs hover:border-primary-light transition-colors cursor-pointer">
+                            class="filter-pill px-4 py-2 border border-slate-200 bg-white text-[#111827] font-label font-semibold uppercase tracking-wider text-xs hover:border-primary hover:text-primary transition-colors cursor-pointer">
                             All <span class="ml-1.5 font-mono text-[11px] opacity-80" data-count="All">0</span>
                         </button>
                         <button type="button" data-filter="Tsawwassen" data-active="false"
-                            class="filter-pill px-4 py-2 border border-slate-700 bg-slate-900 text-slate-300 font-label font-semibold uppercase tracking-wider text-xs hover:border-primary-light transition-colors cursor-pointer">
+                            class="filter-pill px-4 py-2 border border-slate-200 bg-white text-[#475569] font-label font-semibold uppercase tracking-wider text-xs hover:border-primary hover:text-primary transition-colors cursor-pointer">
                             Tsawwassen <span class="ml-1.5 font-mono text-[11px] opacity-75" data-count="Tsawwassen">0</span>
                         </button>
                         <button type="button" data-filter="Ladner" data-active="false"
-                            class="filter-pill px-4 py-2 border border-slate-700 bg-slate-900 text-slate-300 font-label font-semibold uppercase tracking-wider text-xs hover:border-primary-light transition-colors cursor-pointer">
+                            class="filter-pill px-4 py-2 border border-slate-200 bg-white text-[#475569] font-label font-semibold uppercase tracking-wider text-xs hover:border-primary hover:text-primary transition-colors cursor-pointer">
                             Ladner <span class="ml-1.5 font-mono text-[11px] opacity-75" data-count="Ladner">0</span>
                         </button>
                         <button type="button" data-filter="North Delta" data-active="false"
-                            class="filter-pill px-4 py-2 border border-slate-700 bg-slate-900 text-slate-300 font-label font-semibold uppercase tracking-wider text-xs hover:border-primary-light transition-colors cursor-pointer">
+                            class="filter-pill px-4 py-2 border border-slate-200 bg-white text-[#475569] font-label font-semibold uppercase tracking-wider text-xs hover:border-primary hover:text-primary transition-colors cursor-pointer">
                             North Delta <span class="ml-1.5 font-mono text-[11px] opacity-75" data-count="North Delta">0</span>
                         </button>
                     </div>
@@ -244,9 +297,9 @@
                             <input id="search-input" type="search"
                                 placeholder="Search street, LU #, zoning, variance..."
                                 aria-label="Search development applications"
-                                class="w-full bg-slate-900 border border-slate-700 pl-9 pr-3 py-2 text-xs text-slate-100 placeholder-slate-400 font-body focus:outline-none focus:border-primary-light transition-colors" />
+                                class="w-full bg-white border border-slate-200 pl-9 pr-3 py-2 text-xs text-[#111827] placeholder-slate-400 font-body focus:outline-none focus:border-primary transition-colors" />
                         </div>
-                        <p id="results-summary" class="font-mono text-xs text-slate-400 whitespace-nowrap"></p>
+                        <p id="results-summary" class="font-mono text-xs text-[#475569] whitespace-nowrap"></p>
                     </div>
                 </div>
             </div>
@@ -254,34 +307,34 @@
 
         <!-- Interactive Delta Development Map -->
         <section class="max-w-7xl mx-auto px-6 lg:px-10 pt-10 pb-2">
-            <div class="bg-slate-900 border border-slate-800">
-                <div class="px-5 py-3.5 border-b border-slate-800 flex flex-wrap items-center justify-between gap-3">
+            <div class="bg-white border border-slate-200 shadow-sm">
+                <div class="px-5 py-3.5 border-b border-slate-200 bg-[#F8FAFC] flex flex-wrap items-center justify-between gap-3">
                     <div class="flex flex-wrap items-center gap-4">
                         <div class="flex items-center gap-2">
-                            <span class="material-symbols-outlined text-primary-light text-lg">map</span>
-                            <span class="font-label font-semibold uppercase tracking-wider text-xs text-white">Interactive Development Map</span>
-                            <span id="map-pin-count" class="font-mono text-[11px] text-slate-400"></span>
+                            <span class="material-symbols-outlined text-primary text-lg">map</span>
+                            <span class="font-label font-semibold uppercase tracking-wider text-xs text-[#111827]">Interactive Development Map</span>
+                            <span id="map-pin-count" class="font-mono text-[11px] text-[#475569]"></span>
                         </div>
-                        <div class="hidden sm:flex flex-wrap items-center gap-3.5 text-[11px] font-mono text-slate-300">
-                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>Final Adoption</span>
-                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-sky-400"></span>1st–3rd Reading</span>
-                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>Permit / Variance</span>
-                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-violet-400"></span>Early Review</span>
-                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>Rescinded</span>
+                        <div class="hidden sm:flex flex-wrap items-center gap-3.5 text-[11px] font-mono text-[#475569]">
+                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-emerald-400 ring-1 ring-slate-300"></span>Final Adoption</span>
+                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-sky-400 ring-1 ring-slate-300"></span>1st–3rd Reading</span>
+                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-amber-400 ring-1 ring-slate-300"></span>Permit / Variance</span>
+                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-violet-400 ring-1 ring-slate-300"></span>Early Review</span>
+                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-rose-400 ring-1 ring-slate-300"></span>Rescinded</span>
                         </div>
                     </div>
                     <div class="flex items-center gap-2">
                         <button type="button" onclick="fitMapToPins()"
-                            class="px-3 py-1.5 bg-slate-950 border border-slate-700 hover:border-primary-light text-slate-300 hover:text-white font-label font-semibold uppercase tracking-wider text-[11px] transition-colors cursor-pointer">
+                            class="px-3 py-1.5 bg-white border border-slate-200 hover:border-primary text-[#111827] hover:text-primary font-label font-semibold uppercase tracking-wider text-[11px] transition-colors cursor-pointer">
                             Fit Pins
                         </button>
                         <button id="toggle-map-btn" type="button" onclick="toggleMapPanel()"
-                            class="px-3 py-1.5 bg-slate-950 border border-slate-700 hover:border-primary-light text-slate-300 hover:text-white font-label font-semibold uppercase tracking-wider text-[11px] transition-colors cursor-pointer">
+                            class="px-3 py-1.5 bg-white border border-slate-200 hover:border-primary text-[#111827] hover:text-primary font-label font-semibold uppercase tracking-wider text-[11px] transition-colors cursor-pointer">
                             Hide Map
                         </button>
                     </div>
                 </div>
-                <div id="map-wrapper" class="relative w-full h-[380px] sm:h-[440px] bg-slate-950">
+                <div id="map-wrapper" class="relative w-full h-[380px] sm:h-[440px] bg-slate-100">
                     <div id="delta-map" class="w-full h-full"></div>
                 </div>
             </div>
@@ -291,7 +344,7 @@
         <section class="max-w-7xl mx-auto px-6 lg:px-10 py-10">
             <div id="projects-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
                 <!-- Populated dynamically from delta-projects.json -->
-                <div class="col-span-full border border-slate-800 bg-slate-900/60 p-10 text-center text-slate-400 font-body text-sm">
+                <div class="col-span-full border border-slate-200 bg-white p-10 text-center text-[#475569] font-body text-sm">
                     Loading extracted City of Delta development staff reports…
                 </div>
             </div>
@@ -299,91 +352,91 @@
 
         <!-- Section 3: How This Works & What's Next Strip -->
         <section class="max-w-7xl mx-auto px-6 lg:px-10 pt-6 pb-8">
-            <div class="border-t border-slate-800 pt-12">
+            <div class="border-t border-slate-200 pt-12">
                 <div class="mb-8">
-                    <span class="font-label font-semibold uppercase tracking-widest text-xs text-primary-light">
+                    <span class="font-label font-semibold uppercase tracking-widest text-xs text-primary">
                         Architecture &amp; Deployment Path
                     </span>
-                    <h2 class="mt-2 font-headline font-bold text-2xl sm:text-3xl tracking-tight text-white">
+                    <h2 class="mt-2 font-headline font-bold text-2xl sm:text-3xl tracking-tight text-[#111827]">
                         How This Works &amp; What's Next
                     </h2>
-                    <p class="mt-2 font-body text-sm sm:text-base text-slate-400 max-w-3xl">
+                    <p class="mt-2 font-body text-sm sm:text-base text-[#475569] max-w-3xl">
                         Built for municipalities, planning departments, and regulated enterprises that require verifiable document intelligence without sending sensitive records to foreign cloud APIs.
                     </p>
                 </div>
 
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
                     <!-- Left Column: Live Today — Public Demo -->
-                    <div class="bg-slate-900 border border-slate-800 p-7 sm:p-8 flex flex-col justify-between">
+                    <div class="bg-white border border-slate-200 shadow-sm p-7 sm:p-8 flex flex-col justify-between">
                         <div>
                             <div class="flex items-center justify-between gap-3 mb-4">
-                                <span class="inline-flex items-center gap-2 px-2.5 py-1 bg-emerald-950/70 border border-emerald-800/70 text-emerald-300 font-mono text-[11px] uppercase tracking-wider">
+                                <span class="inline-flex items-center gap-2 px-2.5 py-1 bg-emerald-50 border border-emerald-200 text-emerald-800 font-mono text-[11px] uppercase tracking-wider">
                                     <span class="material-symbols-outlined text-sm">memory</span>
                                     Live Today — Public Demo
                                 </span>
-                                <span class="font-mono text-xs text-slate-400">RTX 5080 · Local Ollama</span>
+                                <span class="font-mono text-xs text-[#475569]">RTX 5080 · Local Ollama</span>
                             </div>
-                            <h3 class="font-headline font-bold text-xl text-white mb-3">
+                            <h3 class="font-headline font-bold text-xl text-[#111827] mb-3">
                                 Autonomous Local Extraction on a Single MicroNode
                             </h3>
-                            <p class="font-body text-sm text-slate-300 leading-relaxed mb-6">
-                                Runs unattended on a single local <strong class="text-white">Ocean Falls MicroNode</strong> (RTX 5080, zero cloud egress, &lt;$1 electricity per batch). Table-heavy zoning and parking pages route to local vision transcription (<code class="font-mono text-xs text-primary-light">qwen2.5vl:7b</code>), while narrative pages extract via PyMuPDF and validate into typed Pydantic JSON with exact page-level audit quotes.
+                            <p class="font-body text-sm text-[#475569] leading-relaxed mb-6">
+                                Runs unattended on a single local <strong class="text-[#111827]">Ocean Falls MicroNode</strong> (RTX 5080, zero cloud egress, &lt;$1 electricity per batch). Table-heavy zoning and parking pages route to local vision transcription (<code class="font-mono text-xs text-primary bg-slate-100 px-1 py-0.5">qwen2.5vl:7b</code>), while narrative pages extract via PyMuPDF and validate into typed Pydantic JSON with exact page-level audit quotes.
                             </p>
-                            <ul class="space-y-2.5 text-sm text-slate-300 font-body">
+                            <ul class="space-y-2.5 text-sm text-[#475569] font-body">
                                 <li class="flex items-start gap-2.5">
-                                    <span class="material-symbols-outlined text-emerald-400 text-lg shrink-0 mt-0.5">check_circle</span>
+                                    <span class="material-symbols-outlined text-emerald-600 text-lg shrink-0 mt-0.5">check_circle</span>
                                     <span>100% air-gappable inference — zero tokens leave Canadian soil</span>
                                 </li>
                                 <li class="flex items-start gap-2.5">
-                                    <span class="material-symbols-outlined text-emerald-400 text-lg shrink-0 mt-0.5">check_circle</span>
+                                    <span class="material-symbols-outlined text-emerald-600 text-lg shrink-0 mt-0.5">check_circle</span>
                                     <span>Deterministic schema validation with verbatim PDF page citations</span>
                                 </li>
                                 <li class="flex items-start gap-2.5">
-                                    <span class="material-symbols-outlined text-emerald-400 text-lg shrink-0 mt-0.5">check_circle</span>
+                                    <span class="material-symbols-outlined text-emerald-600 text-lg shrink-0 mt-0.5">check_circle</span>
                                     <span>Predictable flat power cost — &lt;$1 in BC hydro electricity per batch</span>
                                 </li>
                             </ul>
                         </div>
-                        <div class="mt-7 pt-5 border-t border-slate-800 flex items-center justify-between text-xs font-mono text-slate-400">
+                        <div class="mt-7 pt-5 border-t border-slate-200 flex items-center justify-between text-xs font-mono text-[#475569]">
                             <span>PIPELINE: 2-PASS LOCAL VISION + JSON</span>
-                            <span class="text-emerald-400">STATUS: ACTIVE</span>
+                            <span class="text-emerald-700 font-semibold">STATUS: ACTIVE</span>
                         </div>
                     </div>
 
                     <!-- Right Column: Managed Pilot — Private Records -->
-                    <div class="bg-slate-900 border border-primary/60 p-7 sm:p-8 flex flex-col justify-between relative overflow-hidden">
+                    <div class="bg-white border border-primary/40 shadow-sm p-7 sm:p-8 flex flex-col justify-between relative overflow-hidden">
                         <div class="absolute top-0 left-0 right-0 h-1 bg-primary"></div>
                         <div>
                             <div class="flex items-center justify-between gap-3 mb-4">
-                                <span class="inline-flex items-center gap-2 px-2.5 py-1 bg-primary/20 border border-primary/50 text-primary-light font-mono text-[11px] uppercase tracking-wider">
+                                <span class="inline-flex items-center gap-2 px-2.5 py-1 bg-primary/10 border border-primary/25 text-primary font-mono text-[11px] uppercase tracking-wider">
                                     <span class="material-symbols-outlined text-sm">shield_lock</span>
                                     Managed Pilot — Private Records
                                 </span>
-                                <span class="font-mono text-xs text-slate-400">BC Sovereign Enclave</span>
+                                <span class="font-mono text-xs text-[#475569]">BC Sovereign Enclave</span>
                             </div>
-                            <h3 class="font-headline font-bold text-xl text-white mb-3">
+                            <h3 class="font-headline font-bold text-xl text-[#111827] mb-3">
                                 Deploy on Internal Planning, FOI &amp; Policy Archives
                             </h3>
-                            <p class="font-body text-sm text-slate-300 leading-relaxed mb-6">
-                                Point this exact same zero-egress engine at internal planning files, FOI archives, or commercial policies inside a <strong class="text-white">BC Sovereign Enclave</strong> or on-site <strong class="text-white">Ocean Falls MicroNode</strong>—complete with role-based access, audit trails, and FIPPA-aligned data residency.
+                            <p class="font-body text-sm text-[#475569] leading-relaxed mb-6">
+                                Point this exact same zero-egress engine at internal planning files, FOI archives, or commercial policies inside a <strong class="text-[#111827]">BC Sovereign Enclave</strong> or on-site <strong class="text-[#111827]">Ocean Falls MicroNode</strong>—complete with role-based access, audit trails, and FIPPA-aligned data residency.
                             </p>
-                            <ul class="space-y-2.5 text-sm text-slate-300 font-body">
+                            <ul class="space-y-2.5 text-sm text-[#475569] font-body">
                                 <li class="flex items-start gap-2.5">
-                                    <span class="material-symbols-outlined text-primary-light text-lg shrink-0 mt-0.5">verified_user</span>
+                                    <span class="material-symbols-outlined text-primary text-lg shrink-0 mt-0.5">verified_user</span>
                                     <span>On-premise MicroNode or dedicated BC Sovereign Enclave deployment</span>
                                 </li>
                                 <li class="flex items-start gap-2.5">
-                                    <span class="material-symbols-outlined text-primary-light text-lg shrink-0 mt-0.5">verified_user</span>
+                                    <span class="material-symbols-outlined text-primary text-lg shrink-0 mt-0.5">verified_user</span>
                                     <span>Custom schemas for zoning bylaws, FOI redaction, or underwriting</span>
                                 </li>
                                 <li class="flex items-start gap-2.5">
-                                    <span class="material-symbols-outlined text-primary-light text-lg shrink-0 mt-0.5">verified_user</span>
+                                    <span class="material-symbols-outlined text-primary text-lg shrink-0 mt-0.5">verified_user</span>
                                     <span>15-minute readiness review to scope hardware, VLAN &amp; document feeds</span>
                                 </li>
                             </ul>
                         </div>
-                        <div class="mt-7 pt-5 border-t border-slate-800 flex flex-wrap items-center justify-between gap-4">
-                            <span class="font-mono text-xs text-slate-400">FIPPA &amp; ZERO-EGRESS READY</span>
+                        <div class="mt-7 pt-5 border-t border-slate-200 flex flex-wrap items-center justify-between gap-4">
+                            <span class="font-mono text-xs text-[#475569]">FIPPA &amp; ZERO-EGRESS READY</span>
                             <a href="/site-assessment"
                                 class="inline-flex items-center gap-2 bg-primary hover:bg-primary-dim text-white px-5 py-3 font-label font-semibold uppercase tracking-wider text-xs transition-colors">
                                 <span>Book a Site Assessment</span>
@@ -397,36 +450,36 @@
     </main>
 
     <!-- Footer -->
-    <footer class="bg-slate-900 w-full border-t border-slate-800 mt-auto">
+    <footer class="bg-[#F8FAFC] w-full border-t border-slate-200 mt-auto">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-8 lg:px-12 py-14 w-full max-w-full items-start">
             <div class="space-y-5">
-                <div class="font-headline font-bold text-lg text-white">
+                <div class="font-headline font-bold text-lg text-[#111827]">
                     Ocean Falls
                 </div>
-                <p class="font-body text-xs leading-relaxed tracking-wide uppercase text-slate-400">
+                <p class="font-body text-xs leading-relaxed tracking-wide uppercase text-[#475569]">
                     &copy; 2026 Ocean Falls Technology Corp. All rights reserved.
                 </p>
-                <p class="font-body text-xs leading-relaxed text-slate-400/80">
+                <p class="font-body text-xs leading-relaxed text-[#475569]/80">
                     Insurance products and advisory services are provided by Ocean Falls Insurance Services Limited.
                 </p>
-                <p class="font-body text-sm leading-relaxed text-slate-300 flex items-center gap-2">
-                    <svg class="w-4 h-4 text-primary-light" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-2.896-1.596-5.48-4.18-7.076-7.076l1.293-.97c.362-.271.527-.733.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" /></svg>
-                    <a href="tel:+17789065933" class="hover:text-primary-light transition-colors">+1 778-906-5933</a>
+                <p class="font-body text-sm leading-relaxed text-[#475569] flex items-center gap-2">
+                    <svg class="w-4 h-4 text-primary" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-2.896-1.596-5.48-4.18-7.076-7.076l1.293-.97c.362-.271.527-.733.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" /></svg>
+                    <a href="tel:+17789065933" class="hover:text-primary transition-colors">+1 778-906-5933</a>
                 </p>
-                <p class="font-body text-xs leading-relaxed tracking-wide text-slate-400">
-                    Powered by <a href="https://kevinday.ai" target="_blank" rel="noopener noreferrer" class="hover:text-primary-light transition-colors hover:underline">KevinDay.ai</a>
+                <p class="font-body text-xs leading-relaxed tracking-wide text-[#475569]">
+                    Powered by <a href="https://kevinday.ai" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors hover:underline">KevinDay.ai</a>
                 </p>
             </div>
             <div></div>
             <div class="flex flex-col gap-3 md:items-end">
-                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-slate-200 hover:text-primary-light transition-colors hover:underline" href="/delta-demo">Delta Demo</a>
-                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-slate-200 hover:text-primary-light transition-colors hover:underline" href="/site-assessment">Site Assessment</a>
-                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-slate-200 hover:text-primary-light transition-colors hover:underline" href="/map">Datacentres Map</a>
-                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-slate-200 hover:text-primary-light transition-colors hover:underline" href="/#signals">Market Signals</a>
-                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-slate-200 hover:text-primary-light transition-colors hover:underline" href="/investors">Investors</a>
-                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-slate-200 hover:text-primary-light transition-colors hover:underline" href="/legal-notice">Legal Notice</a>
-                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-slate-200 hover:text-primary-light transition-colors hover:underline" href="/privacy-policy">Privacy Policy</a>
-                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-slate-200 hover:text-primary-light transition-colors hover:underline" href="/#contact">Contact</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-[#111827] hover:text-primary transition-colors hover:underline" href="/delta-demo">Delta Demo</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-[#111827] hover:text-primary transition-colors hover:underline" href="/site-assessment">Site Assessment</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-[#111827] hover:text-primary transition-colors hover:underline" href="/map">Datacentres Map</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-[#111827] hover:text-primary transition-colors hover:underline" href="/#signals">Market Signals</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-[#111827] hover:text-primary transition-colors hover:underline" href="/investors">Investors</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-[#111827] hover:text-primary transition-colors hover:underline" href="/legal-notice">Legal Notice</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-[#111827] hover:text-primary transition-colors hover:underline" href="/privacy-policy">Privacy Policy</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-[#111827] hover:text-primary transition-colors hover:underline" href="/#contact">Contact</a>
             </div>
         </div>
     </footer>
@@ -443,18 +496,18 @@
             const stage = (project.approval_stage || "").toLowerCase();
             const status = project.current_status || "Under Council Review";
             if (stage === "final_adoption") {
-                return { color: "#34d399", badge: "bg-emerald-950/80 text-emerald-300 border-emerald-800/80", label: status };
+                return { color: "#34d399", badge: "bg-emerald-50 text-emerald-800 border-emerald-200", label: status };
             }
             if (stage === "third_reading") {
-                return { color: "#38bdf8", badge: "bg-sky-950/80 text-sky-300 border-sky-800/80", label: status };
+                return { color: "#38bdf8", badge: "bg-sky-50 text-sky-800 border-sky-200", label: status };
             }
             if (stage === "permit_variance") {
-                return { color: "#fbbf24", badge: "bg-amber-950/80 text-amber-300 border-amber-800/80", label: status };
+                return { color: "#fbbf24", badge: "bg-amber-50 text-amber-800 border-amber-200", label: status };
             }
             if (stage === "rescinded") {
-                return { color: "#fb7185", badge: "bg-rose-950/80 text-rose-300 border-rose-800/80", label: status };
+                return { color: "#fb7185", badge: "bg-rose-50 text-rose-800 border-rose-200", label: status };
             }
-            return { color: "#a78bfa", badge: "bg-violet-950/80 text-violet-300 border-violet-800/80", label: status };
+            return { color: "#a78bfa", badge: "bg-violet-50 text-violet-800 border-violet-200", label: status };
         }
 
         function initDeltaMap() {
@@ -464,7 +517,7 @@
 
             deltaMap = new maplibregl.Map({
                 container: "delta-map",
-                style: "https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json",
+                style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json",
                 center: [-123.02, 49.09],
                 zoom: 10.6,
                 attributionControl: true
@@ -526,8 +579,8 @@
                 el.style.height = "14px";
                 el.style.borderRadius = "9999px";
                 el.style.backgroundColor = color;
-                el.style.border = "2px solid #0b0f10";
-                el.style.boxShadow = `0 0 0 2px ${color}55`;
+                el.style.border = "2px solid #ffffff";
+                el.style.boxShadow = `0 1px 4px rgba(15, 23, 42, 0.35), 0 0 0 2px ${color}44`;
                 el.style.cursor = "pointer";
 
                 const specs = project.specs || {};
@@ -545,19 +598,19 @@
                 const popupHtml = `
                     <div class="space-y-2">
                         <div class="flex flex-wrap items-center gap-1.5">
-                            <span class="font-mono text-[10px] font-semibold px-1.5 py-0.5 bg-slate-800 border border-slate-700 text-white">${escapeHtml(project.file_number || "LU")}</span>
+                            <span class="font-mono text-[10px] font-semibold px-1.5 py-0.5 bg-slate-100 border border-slate-200 text-[#111827]">${escapeHtml(project.file_number || "LU")}</span>
                             <span class="font-label text-[10px] font-semibold uppercase tracking-wider px-1.5 py-0.5 border ${st.badge}">${escapeHtml(st.label)}</span>
                         </div>
-                        <div class="font-headline font-bold text-xs text-white leading-snug">${escapeHtml(project.project_title || addresses)}</div>
-                        <div class="font-mono text-[11px] text-primary-light">${escapeHtml(addresses)} · ${escapeHtml(project.neighbourhood || "Delta")}</div>
-                        ${metaBits ? `<div class="font-body text-[11px] text-slate-300">${escapeHtml(metaBits)}</div>` : ""}
-                        <div class="pt-2 border-t border-slate-800 flex items-center justify-between gap-2">
+                        <div class="font-headline font-bold text-xs text-[#111827] leading-snug">${escapeHtml(project.project_title || addresses)}</div>
+                        <div class="font-mono text-[11px] text-primary">${escapeHtml(addresses)} · ${escapeHtml(project.neighbourhood || "Delta")}</div>
+                        ${metaBits ? `<div class="font-body text-[11px] text-[#475569]">${escapeHtml(metaBits)}</div>` : ""}
+                        <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-2">
                             <button type="button" onclick="jumpToProjectCard('${cardId}')"
-                                class="text-[11px] font-label font-semibold uppercase tracking-wider text-primary-light hover:text-white cursor-pointer">
+                                class="text-[11px] font-label font-semibold uppercase tracking-wider text-primary hover:text-primary-dim cursor-pointer">
                                 View Details &darr;
                             </button>
                             <a href="${gmapsUrl}" target="_blank" rel="noopener noreferrer"
-                                class="text-[11px] font-mono text-slate-400 hover:text-white">
+                                class="text-[11px] font-mono text-[#475569] hover:text-primary">
                                 Google Maps &nearr;
                             </a>
                         </div>
@@ -594,6 +647,54 @@
             btn.setAttribute("aria-expanded", "false");
             icon.textContent = "menu";
         }
+
+        let liveDemosCloseTimer = null;
+        let liveDemosOpenedAt = 0;
+        function openLiveDemosMenu() {
+            if (liveDemosCloseTimer) {
+                clearTimeout(liveDemosCloseTimer);
+                liveDemosCloseTimer = null;
+            }
+            const menu = document.getElementById("live-demos-menu");
+            const btn = document.getElementById("live-demos-btn");
+            const caret = document.getElementById("live-demos-caret");
+            if (menu) menu.classList.remove("hidden");
+            if (btn) btn.setAttribute("aria-expanded", "true");
+            if (caret) caret.style.transform = "rotate(180deg)";
+                liveDemosOpenedAt = Date.now();
+        }
+        function closeLiveDemosMenu() {
+            const menu = document.getElementById("live-demos-menu");
+            const btn = document.getElementById("live-demos-btn");
+            const caret = document.getElementById("live-demos-caret");
+            if (menu) menu.classList.add("hidden");
+            if (btn) btn.setAttribute("aria-expanded", "false");
+            if (caret) caret.style.transform = "";
+        }
+        function scheduleCloseLiveDemosMenu() {
+            liveDemosCloseTimer = setTimeout(closeLiveDemosMenu, 140);
+        }
+        function toggleLiveDemosMenu(e) {
+            if (e) e.stopPropagation();
+            const menu = document.getElementById("live-demos-menu");
+            if (!menu) return;
+            if (menu.classList.contains("hidden")) {
+                openLiveDemosMenu();
+            } else if (Date.now() - liveDemosOpenedAt > 350) {
+                closeLiveDemosMenu();
+            }
+        }
+        document.addEventListener("click", function (e) {
+            const dropdown = document.querySelector(".live-demos-dropdown");
+            if (dropdown && !dropdown.contains(e.target)) {
+                closeLiveDemosMenu();
+            }
+        });
+        document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape") {
+                closeLiveDemosMenu();
+            }
+        });
 
         function escapeHtml(value) {
             return String(value ?? "")
@@ -648,10 +749,10 @@
 
         function neighbourhoodBadgeClass(neighbourhood) {
             const c = canonicalNeighbourhood(neighbourhood);
-            if (c === "Tsawwassen") return "bg-sky-950/80 text-sky-300 border-sky-800/80";
-            if (c === "Ladner") return "bg-emerald-950/80 text-emerald-300 border-emerald-800/80";
-            if (c === "North Delta") return "bg-amber-950/80 text-amber-300 border-amber-800/80";
-            return "bg-slate-800 text-slate-300 border-slate-700";
+            if (c === "Tsawwassen") return "bg-sky-50 text-sky-800 border-sky-200";
+            if (c === "Ladner") return "bg-emerald-50 text-emerald-800 border-emerald-200";
+            if (c === "North Delta") return "bg-amber-50 text-amber-800 border-amber-200";
+            return "bg-slate-100 text-slate-700 border-slate-200";
         }
 
         function toggleAccordion(id) {
@@ -734,11 +835,11 @@
 
             if (filtered.length === 0) {
                 grid.innerHTML = `
-                    <div class="col-span-full border border-slate-800 bg-slate-900/60 p-10 text-center">
-                        <span class="material-symbols-outlined text-3xl text-slate-500 mb-2 block">folder_open</span>
-                        <p class="font-headline font-semibold text-white text-base mb-1">No matching reports found</p>
-                        <p class="font-body text-sm text-slate-400">
-                            Try clearing your search or run <code class="font-mono text-xs text-primary-light">python delta_extract_test.py &lt;pdf&gt; --update-feed delta-projects.json</code> to index more City of Delta staff reports.
+                    <div class="col-span-full border border-slate-200 bg-white p-10 text-center">
+                        <span class="material-symbols-outlined text-3xl text-slate-400 mb-2 block">folder_open</span>
+                        <p class="font-headline font-semibold text-[#111827] text-base mb-1">No matching reports found</p>
+                        <p class="font-body text-sm text-[#475569]">
+                            Try clearing your search or run <code class="font-mono text-xs text-primary bg-slate-100 px-1 py-0.5">python delta_extract_test.py &lt;pdf&gt; --update-feed delta-projects.json</code> to index more City of Delta staff reports.
                         </p>
                     </div>
                 `;
@@ -777,18 +878,18 @@
 
                 const zoningStripHtml = (zoning.existing_zoning || zoning.proposed_zoning || specs.fsr || bylaws.length)
                     ? `
-                        <div class="mb-5 p-3.5 bg-slate-950/90 border border-slate-800 flex flex-wrap items-center justify-between gap-3">
+                        <div class="mb-5 p-3.5 bg-[#F8FAFC] border border-slate-200 flex flex-wrap items-center justify-between gap-3">
                             ${(zoning.existing_zoning || zoning.proposed_zoning) ? `
                                 <div class="flex flex-wrap items-center gap-2 text-xs">
-                                    <span class="font-label text-[10px] uppercase tracking-wider text-slate-400">Zoning</span>
-                                    <span class="font-mono text-slate-300">${escapeHtml(zoning.existing_zoning || "Current")}</span>
-                                    <span class="material-symbols-outlined text-primary-light text-sm">arrow_forward</span>
-                                    <span class="font-mono font-semibold text-primary-light">${escapeHtml(zoning.proposed_zoning || "Proposed")}</span>
+                                    <span class="font-label text-[10px] uppercase tracking-wider text-[#475569]">Zoning</span>
+                                    <span class="font-mono text-[#111827]">${escapeHtml(zoning.existing_zoning || "Current")}</span>
+                                    <span class="material-symbols-outlined text-primary text-sm">arrow_forward</span>
+                                    <span class="font-mono font-semibold text-primary">${escapeHtml(zoning.proposed_zoning || "Proposed")}</span>
                                 </div>
                             ` : ""}
                             <div class="flex flex-wrap items-center gap-2">
-                                ${specs.fsr ? `<span class="px-2 py-0.5 bg-slate-900 border border-slate-700 font-mono text-[11px] text-slate-200">FSR ${escapeHtml(specs.fsr)}</span>` : ""}
-                                ${bylaws.map((b) => `<span class="px-2 py-0.5 bg-slate-900 border border-slate-700 font-mono text-[11px] text-slate-300">${escapeHtml(b)}</span>`).join("")}
+                                ${specs.fsr ? `<span class="px-2 py-0.5 bg-white border border-slate-200 font-mono text-[11px] text-[#111827]">FSR ${escapeHtml(specs.fsr)}</span>` : ""}
+                                ${bylaws.map((b) => `<span class="px-2 py-0.5 bg-white border border-slate-200 font-mono text-[11px] text-[#475569]">${escapeHtml(b)}</span>`).join("")}
                             </div>
                         </div>
                     `
@@ -798,11 +899,11 @@
                 if (variances.length) {
                     impactRows.push(`
                         <div class="flex items-start gap-2.5 text-xs">
-                            <span class="material-symbols-outlined text-amber-400 text-base shrink-0 mt-0.5">warning</span>
+                            <span class="material-symbols-outlined text-amber-600 text-base shrink-0 mt-0.5">warning</span>
                             <div>
-                                <span class="font-label font-semibold uppercase tracking-wider text-[10px] text-amber-300 block mb-1">Variances Requested</span>
+                                <span class="font-label font-semibold uppercase tracking-wider text-[10px] text-amber-800 block mb-1">Variances Requested</span>
                                 <div class="flex flex-wrap gap-1.5">
-                                    ${variances.map((v) => `<span class="px-2 py-0.5 bg-amber-950/60 border border-amber-800/70 text-amber-200 font-body text-[11px]">${escapeHtml(v)}</span>`).join("")}
+                                    ${variances.map((v) => `<span class="px-2 py-0.5 bg-amber-50 border border-amber-200 text-amber-900 font-body text-[11px]">${escapeHtml(v)}</span>`).join("")}
                                 </div>
                             </div>
                         </div>
@@ -811,10 +912,10 @@
                 if (specs.trees_and_landscaping) {
                     impactRows.push(`
                         <div class="flex items-start gap-2.5 text-xs">
-                            <span class="material-symbols-outlined text-emerald-400 text-base shrink-0 mt-0.5">park</span>
+                            <span class="material-symbols-outlined text-emerald-600 text-base shrink-0 mt-0.5">park</span>
                             <div>
-                                <span class="font-label font-semibold uppercase tracking-wider text-[10px] text-slate-400 mr-1.5">Trees &amp; Streetscape:</span>
-                                <span class="font-body text-slate-200">${escapeHtml(specs.trees_and_landscaping)}</span>
+                                <span class="font-label font-semibold uppercase tracking-wider text-[10px] text-[#475569] mr-1.5">Trees &amp; Streetscape:</span>
+                                <span class="font-body text-[#111827]">${escapeHtml(specs.trees_and_landscaping)}</span>
                             </div>
                         </div>
                     `);
@@ -822,10 +923,10 @@
                 if (specs.traffic_and_access) {
                     impactRows.push(`
                         <div class="flex items-start gap-2.5 text-xs">
-                            <span class="material-symbols-outlined text-sky-400 text-base shrink-0 mt-0.5">directions_car</span>
+                            <span class="material-symbols-outlined text-sky-600 text-base shrink-0 mt-0.5">directions_car</span>
                             <div>
-                                <span class="font-label font-semibold uppercase tracking-wider text-[10px] text-slate-400 mr-1.5">Access &amp; Traffic:</span>
-                                <span class="font-body text-slate-200">${escapeHtml(specs.traffic_and_access)}</span>
+                                <span class="font-label font-semibold uppercase tracking-wider text-[10px] text-[#475569] mr-1.5">Access &amp; Traffic:</span>
+                                <span class="font-body text-[#111827]">${escapeHtml(specs.traffic_and_access)}</span>
                             </div>
                         </div>
                     `);
@@ -833,10 +934,10 @@
                 if (specs.amenity_space) {
                     impactRows.push(`
                         <div class="flex items-start gap-2.5 text-xs">
-                            <span class="material-symbols-outlined text-primary-light text-base shrink-0 mt-0.5">deck</span>
+                            <span class="material-symbols-outlined text-primary text-base shrink-0 mt-0.5">deck</span>
                             <div>
-                                <span class="font-label font-semibold uppercase tracking-wider text-[10px] text-slate-400 mr-1.5">Amenity Space:</span>
-                                <span class="font-body text-slate-200">${escapeHtml(specs.amenity_space)}</span>
+                                <span class="font-label font-semibold uppercase tracking-wider text-[10px] text-[#475569] mr-1.5">Amenity Space:</span>
+                                <span class="font-body text-[#111827]">${escapeHtml(specs.amenity_space)}</span>
                             </div>
                         </div>
                     `);
@@ -844,10 +945,10 @@
                 if (specs.cac) {
                     impactRows.push(`
                         <div class="flex items-start gap-2.5 text-xs">
-                            <span class="material-symbols-outlined text-emerald-300 text-base shrink-0 mt-0.5">account_balance</span>
+                            <span class="material-symbols-outlined text-emerald-700 text-base shrink-0 mt-0.5">account_balance</span>
                             <div>
-                                <span class="font-label font-semibold uppercase tracking-wider text-[10px] text-slate-400 mr-1.5">Community Contribution (CAC):</span>
-                                <span class="font-body text-slate-200">${escapeHtml(specs.cac)}</span>
+                                <span class="font-label font-semibold uppercase tracking-wider text-[10px] text-[#475569] mr-1.5">Community Contribution (CAC):</span>
+                                <span class="font-body text-[#111827]">${escapeHtml(specs.cac)}</span>
                             </div>
                         </div>
                     `);
@@ -855,8 +956,8 @@
 
                 const impactBlockHtml = impactRows.length
                     ? `
-                        <div class="mt-5 p-4 bg-slate-950/70 border border-slate-800/90 space-y-3">
-                            <div class="font-label font-semibold uppercase tracking-widest text-[10px] text-slate-400">
+                        <div class="mt-5 p-4 bg-[#F8FAFC] border border-slate-200 space-y-3">
+                            <div class="font-label font-semibold uppercase tracking-widest text-[10px] text-[#475569]">
                                 Neighbourhood Impact Highlights
                             </div>
                             ${impactRows.join("")}
@@ -867,21 +968,21 @@
                 const timelineEvents = Array.isArray(project.timeline) ? project.timeline.filter((e) => e && e.event) : [];
                 const timelineBlockHtml = timelineEvents.length
                     ? `
-                        <div class="mt-4 p-4 bg-slate-950/70 border border-slate-800/90">
-                            <div class="font-label font-semibold uppercase tracking-widest text-[10px] text-slate-400 mb-3">
+                        <div class="mt-4 p-4 bg-[#F8FAFC] border border-slate-200">
+                            <div class="font-label font-semibold uppercase tracking-widest text-[10px] text-[#475569] mb-3">
                                 Council Timeline &amp; Status History
                             </div>
-                            <ol class="relative border-l border-slate-700 ml-1.5 space-y-2.5">
+                            <ol class="relative border-l border-slate-300 ml-1.5 space-y-2.5">
                                 ${timelineEvents.map((ev, eIdx) => {
                                     const isLatest = eIdx === timelineEvents.length - 1;
                                     return `
                                         <li class="pl-4 relative">
-                                            <span class="w-2 h-2 rounded-full absolute -left-[4.5px] top-1.5 ${isLatest ? "bg-emerald-400 ring-2 ring-emerald-400/25" : "bg-slate-500"}"></span>
+                                            <span class="w-2 h-2 rounded-full absolute -left-[4.5px] top-1.5 ${isLatest ? "bg-emerald-500 ring-2 ring-emerald-500/20" : "bg-slate-400"}"></span>
                                             <div class="flex flex-wrap items-baseline justify-between gap-2 text-xs">
-                                                <span class="font-body ${isLatest ? "text-white font-semibold" : "text-slate-300"}">${escapeHtml(ev.event)}</span>
-                                                ${ev.date ? `<span class="font-mono text-[11px] ${isLatest ? "text-emerald-400" : "text-slate-400"}">${escapeHtml(ev.date)}</span>` : ""}
+                                                <span class="font-body ${isLatest ? "text-[#111827] font-semibold" : "text-[#475569]"}">${escapeHtml(ev.event)}</span>
+                                                ${ev.date ? `<span class="font-mono text-[11px] ${isLatest ? "text-emerald-700 font-medium" : "text-slate-500"}">${escapeHtml(ev.date)}</span>` : ""}
                                             </div>
-                                            ${ev.status_or_outcome ? `<p class="font-body text-[11px] text-slate-400 mt-0.5">${escapeHtml(ev.status_or_outcome)}</p>` : ""}
+                                            ${ev.status_or_outcome ? `<p class="font-body text-[11px] text-[#475569] mt-0.5">${escapeHtml(ev.status_or_outcome)}</p>` : ""}
                                         </li>
                                     `;
                                 }).join("")}
@@ -892,28 +993,28 @@
 
                 const quotesHtml = quotes.length
                     ? quotes.map((q) => `
-                        <li class="p-3 bg-slate-950/90 border border-slate-800/90 flex items-start gap-3">
-                            <span class="shrink-0 inline-flex items-center px-2 py-0.5 bg-primary/20 border border-primary/50 text-primary-light font-mono text-[11px] font-semibold">
+                        <li class="p-3 bg-white border border-slate-200 flex items-start gap-3">
+                            <span class="shrink-0 inline-flex items-center px-2 py-0.5 bg-primary/10 border border-primary/25 text-primary font-mono text-[11px] font-semibold">
                                 Page ${escapeHtml(q.page ?? "?")}
                             </span>
                             <div class="min-w-0">
-                                <div class="font-mono text-[10px] uppercase tracking-wider text-slate-400 mb-0.5">${escapeHtml(q.field || "citation")}</div>
-                                <p class="font-body text-xs text-slate-200 leading-relaxed">&ldquo;${escapeHtml(q.quote)}&rdquo;</p>
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-[#475569] mb-0.5">${escapeHtml(q.field || "citation")}</div>
+                                <p class="font-body text-xs text-[#111827] leading-relaxed">&ldquo;${escapeHtml(q.quote)}&rdquo;</p>
                             </div>
                         </li>
                     `).join("")
-                    : `<li class="text-xs text-slate-400 font-body">No verbatim quotes recorded for this report.</li>`;
+                    : `<li class="text-xs text-[#475569] font-body">No verbatim quotes recorded for this report.</li>`;
 
                 const isPublicUrl = /^https?:\/\//i.test(pdfUrl);
                 const pdfLinkHtml = isPublicUrl
                     ? `<a href="${escapeHtml(pdfUrl)}" target="_blank" rel="noopener noreferrer"
-                           class="inline-flex items-center gap-1.5 text-xs font-label font-semibold uppercase tracking-wider text-primary-light hover:text-white transition-colors">
+                           class="inline-flex items-center gap-1.5 text-xs font-label font-semibold uppercase tracking-wider text-primary hover:text-primary-dim transition-colors">
                            <span class="material-symbols-outlined text-base">picture_as_pdf</span>
                            <span>Open Official City of Delta PDF</span>
                            <span class="material-symbols-outlined text-sm">open_in_new</span>
                        </a>`
                     : `<a href="https://pub-delta.escribemeetings.com/" target="_blank" rel="noopener noreferrer"
-                           class="inline-flex items-center gap-1.5 text-xs font-label font-semibold uppercase tracking-wider text-primary-light hover:text-white transition-colors">
+                           class="inline-flex items-center gap-1.5 text-xs font-label font-semibold uppercase tracking-wider text-primary hover:text-primary-dim transition-colors">
                            <span class="material-symbols-outlined text-base">picture_as_pdf</span>
                            <span>Search ${escapeHtml(project.file_number || "Report")} on Delta eSCRIBE</span>
                            <span class="material-symbols-outlined text-sm">open_in_new</span>
@@ -922,7 +1023,7 @@
                 const st = stageMeta(project);
                 const cardId = `project-card-${(project.file_number || idx).toString().replace(/[^a-zA-Z0-9_-]/g, "")}`;
                 return `
-                    <article id="${cardId}" class="bg-slate-900 border border-slate-800 hover:border-slate-700 transition-all duration-300 flex flex-col justify-between">
+                    <article id="${cardId}" class="bg-white border border-slate-200 hover:border-slate-300 shadow-sm transition-all duration-300 flex flex-col justify-between">
                         <div class="p-6 sm:p-7">
                             <!-- Card Top Meta Row -->
                             <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
@@ -930,16 +1031,16 @@
                                     <span class="inline-flex items-center px-2.5 py-1 border font-label font-semibold uppercase tracking-wider text-[11px] ${neighbourhoodBadgeClass(project.neighbourhood)}">
                                         ${escapeHtml(project.neighbourhood || "Delta")}
                                     </span>
-                                    <span class="inline-flex items-center px-2.5 py-1 bg-slate-950 border border-slate-700 text-slate-200 font-mono font-semibold text-xs">
+                                    <span class="inline-flex items-center px-2.5 py-1 bg-slate-100 border border-slate-200 text-[#111827] font-mono font-semibold text-xs">
                                         ${escapeHtml(project.file_number || "File Pending")}
                                     </span>
                                     ${specs.tenure ? `
-                                        <span class="inline-flex items-center px-2.5 py-1 bg-primary/15 border border-primary/40 text-primary-light font-label font-semibold uppercase tracking-wider text-[10px]">
+                                        <span class="inline-flex items-center px-2.5 py-1 bg-primary/10 border border-primary/25 text-primary font-label font-semibold uppercase tracking-wider text-[10px]">
                                             ${escapeHtml(specs.tenure)}
                                         </span>
                                     ` : ""}
                                 </div>
-                                <div class="flex flex-wrap items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-slate-400">
+                                <div class="flex flex-wrap items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-[#475569]">
                                     ${project.report_date ? `<span>${escapeHtml(project.report_date)}</span>` : ""}
                                     <span class="inline-flex items-center gap-1.5 px-2 py-0.5 border font-label font-semibold text-[10px] ${st.badge}">
                                         <span class="w-1.5 h-1.5 rounded-full" style="background:${st.color}"></span>
@@ -951,23 +1052,23 @@
                             <!-- Address + Map Link & Project Title -->
                             <div class="mb-4">
                                 <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
-                                    <div class="flex items-center gap-1.5 text-primary-light font-label font-semibold text-xs uppercase tracking-wider">
+                                    <div class="flex items-center gap-1.5 text-primary font-label font-semibold text-xs uppercase tracking-wider">
                                         <span class="material-symbols-outlined text-base">location_on</span>
                                         <span>${escapeHtml(addresses)}</span>
                                     </div>
                                     <a href="${mapUrl}" target="_blank" rel="noopener noreferrer"
-                                        class="inline-flex items-center gap-1 font-mono text-[11px] text-slate-400 hover:text-primary-light transition-colors">
+                                        class="inline-flex items-center gap-1 font-mono text-[11px] text-[#475569] hover:text-primary transition-colors">
                                         <span>View on Map</span>
                                         <span class="material-symbols-outlined text-xs">open_in_new</span>
                                     </a>
                                 </div>
-                                <h2 class="font-headline font-bold text-lg sm:text-xl text-white leading-snug">
+                                <h2 class="font-headline font-bold text-lg sm:text-xl text-[#111827] leading-snug">
                                     ${escapeHtml(project.project_title || "Development Application")}
                                 </h2>
                             </div>
 
                             <!-- Plain-English Summary -->
-                            <p class="font-body text-sm text-slate-300 leading-relaxed mb-5">
+                            <p class="font-body text-sm text-[#475569] leading-relaxed mb-5">
                                 ${escapeHtml(project.plain_english_summary || "No summary available.")}
                             </p>
 
@@ -975,26 +1076,26 @@
                             ${zoningStripHtml}
 
                             <!-- Compact Spec Strip -->
-                            <div class="grid grid-cols-2 sm:grid-cols-3 gap-px bg-slate-800 border border-slate-800">
-                                <div class="bg-slate-950/90 p-3">
-                                    <div class="font-label text-[10px] uppercase tracking-wider text-slate-400 mb-1">Storeys</div>
-                                    <div class="font-headline font-semibold text-sm text-white">${escapeHtml(storeys)}</div>
+                            <div class="grid grid-cols-2 sm:grid-cols-3 gap-px bg-slate-200 border border-slate-200">
+                                <div class="bg-[#F8FAFC] p-3">
+                                    <div class="font-label text-[10px] uppercase tracking-wider text-[#475569] mb-1">Storeys</div>
+                                    <div class="font-headline font-semibold text-sm text-[#111827]">${escapeHtml(storeys)}</div>
                                 </div>
-                                <div class="bg-slate-950/90 p-3">
-                                    <div class="font-label text-[10px] uppercase tracking-wider text-slate-400 mb-1">Total Units</div>
-                                    <div class="font-headline font-semibold text-sm text-white">${escapeHtml(totalUnits)}</div>
+                                <div class="bg-[#F8FAFC] p-3">
+                                    <div class="font-label text-[10px] uppercase tracking-wider text-[#475569] mb-1">Total Units</div>
+                                    <div class="font-headline font-semibold text-sm text-[#111827]">${escapeHtml(totalUnits)}</div>
                                 </div>
-                                <div class="bg-slate-950/90 p-3 col-span-2 sm:col-span-1">
-                                    <div class="font-label text-[10px] uppercase tracking-wider text-slate-400 mb-1">Planner Contact</div>
-                                    <div class="font-headline font-semibold text-xs text-white leading-snug">${escapeHtml(planner)}</div>
+                                <div class="bg-[#F8FAFC] p-3 col-span-2 sm:col-span-1">
+                                    <div class="font-label text-[10px] uppercase tracking-wider text-[#475569] mb-1">Planner Contact</div>
+                                    <div class="font-headline font-semibold text-xs text-[#111827] leading-snug">${escapeHtml(planner)}</div>
                                 </div>
-                                <div class="bg-slate-950/90 p-3 col-span-2 sm:col-span-2">
-                                    <div class="font-label text-[10px] uppercase tracking-wider text-slate-400 mb-1">Unit Mix</div>
-                                    <div class="font-body text-xs text-slate-200">${escapeHtml(unitMix)}</div>
+                                <div class="bg-[#F8FAFC] p-3 col-span-2 sm:col-span-2">
+                                    <div class="font-label text-[10px] uppercase tracking-wider text-[#475569] mb-1">Unit Mix</div>
+                                    <div class="font-body text-xs text-[#111827]">${escapeHtml(unitMix)}</div>
                                 </div>
-                                <div class="bg-slate-950/90 p-3 col-span-2 sm:col-span-1">
-                                    <div class="font-label text-[10px] uppercase tracking-wider text-slate-400 mb-1">Parking</div>
-                                    <div class="font-body text-xs text-slate-200">${escapeHtml(parking)}</div>
+                                <div class="bg-[#F8FAFC] p-3 col-span-2 sm:col-span-1">
+                                    <div class="font-label text-[10px] uppercase tracking-wider text-[#475569] mb-1">Parking</div>
+                                    <div class="font-body text-xs text-[#111827]">${escapeHtml(parking)}</div>
                                 </div>
                             </div>
 
@@ -1005,16 +1106,16 @@
                             ${timelineBlockHtml}
 
                             <!-- Have Your Say Action Bar -->
-                            <div class="mt-5 pt-4 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-3">
-                                <span class="font-label text-[10px] uppercase tracking-widest text-slate-400">Have Your Say</span>
+                            <div class="mt-5 pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
+                                <span class="font-label text-[10px] uppercase tracking-widest text-[#475569]">Have Your Say</span>
                                 <div class="flex flex-wrap items-center gap-3">
                                     <a href="${mailtoUrl}"
-                                        class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-slate-950 border border-slate-700 hover:border-primary-light text-slate-200 hover:text-white font-label font-semibold uppercase tracking-wider text-[11px] transition-colors">
+                                        class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-white border border-slate-200 hover:border-primary text-[#111827] hover:text-primary font-label font-semibold uppercase tracking-wider text-[11px] transition-colors">
                                         <span class="material-symbols-outlined text-sm">mail</span>
                                         <span>Email Council</span>
                                     </a>
                                     <a href="https://www.delta.ca/business-development/development-applications" target="_blank" rel="noopener noreferrer"
-                                        class="inline-flex items-center gap-1 text-[11px] font-label font-semibold uppercase tracking-wider text-slate-400 hover:text-primary-light transition-colors">
+                                        class="inline-flex items-center gap-1 text-[11px] font-label font-semibold uppercase tracking-wider text-[#475569] hover:text-primary transition-colors">
                                         <span>Delta Portal</span>
                                         <span class="material-symbols-outlined text-xs">open_in_new</span>
                                     </a>
@@ -1023,19 +1124,19 @@
                         </div>
 
                         <!-- Expandable "Verify in Official Staff Report" Accordion -->
-                        <div id="${accordionId}" class="accordion-item border-t border-slate-800 bg-slate-950/60" data-open="false">
+                        <div id="${accordionId}" class="accordion-item border-t border-slate-200 bg-[#F8FAFC]" data-open="false">
                             <button type="button" onclick="toggleAccordion('${accordionId}')" aria-expanded="false"
-                                class="w-full px-6 sm:px-7 py-4 flex items-center justify-between gap-3 text-left hover:bg-slate-800/40 transition-colors cursor-pointer">
-                                <span class="inline-flex items-center gap-2 font-label font-semibold uppercase tracking-wider text-xs text-primary-light">
+                                class="w-full px-6 sm:px-7 py-4 flex items-center justify-between gap-3 text-left hover:bg-slate-100/80 transition-colors cursor-pointer">
+                                <span class="inline-flex items-center gap-2 font-label font-semibold uppercase tracking-wider text-xs text-primary">
                                     <span class="material-symbols-outlined text-base">fact_check</span>
                                     <span>Verify in Official Staff Report</span>
-                                    <span class="font-mono text-[11px] text-slate-400">(${quotes.length} citations)</span>
+                                    <span class="font-mono text-[11px] text-[#475569]">(${quotes.length} citations)</span>
                                 </span>
-                                <span class="accordion-chevron material-symbols-outlined text-slate-400 transition-transform duration-200">expand_more</span>
+                                <span class="accordion-chevron material-symbols-outlined text-[#475569] transition-transform duration-200">expand_more</span>
                             </button>
-                            <div class="accordion-content px-6 sm:px-7 pb-6 pt-1 border-t border-slate-800/70">
-                                <div class="flex flex-wrap items-center justify-between gap-3 py-3 mb-3 border-b border-slate-800/70">
-                                    <span class="font-mono text-[11px] uppercase tracking-wider text-slate-400">
+                            <div class="accordion-content px-6 sm:px-7 pb-6 pt-1 border-t border-slate-200">
+                                <div class="flex flex-wrap items-center justify-between gap-3 py-3 mb-3 border-b border-slate-200">
+                                    <span class="font-mono text-[11px] uppercase tracking-wider text-[#475569]">
                                         Verbatim Audit Trail · Exact PDF Page Citations
                                     </span>
                                     ${pdfLinkHtml}
@@ -1085,9 +1186,9 @@
                 renderProjects();
             } catch (err) {
                 grid.innerHTML = `
-                    <div class="col-span-full border border-rose-900/70 bg-rose-950/40 p-8 text-center">
-                        <p class="font-headline font-semibold text-rose-200 text-base mb-1">Unable to load delta-projects.json</p>
-                        <p class="font-body text-xs text-rose-300/80">Serve this folder over HTTP (e.g. <code class="font-mono">python -m http.server 8787 --bind 127.0.0.1</code>) or deploy to Cloudflare Pages so the browser can fetch <code class="font-mono">delta-projects.json</code>.</p>
+                    <div class="col-span-full border border-rose-200 bg-rose-50 p-8 text-center">
+                        <p class="font-headline font-semibold text-rose-800 text-base mb-1">Unable to load delta-projects.json</p>
+                        <p class="font-body text-xs text-rose-700">Serve this folder over HTTP (e.g. <code class="font-mono">python -m http.server 8787 --bind 127.0.0.1</code>) or deploy to Cloudflare Pages so the browser can fetch <code class="font-mono">delta-projects.json</code>.</p>
                     </div>
                 `;
                 console.error("Failed to load delta-projects.json:", err);

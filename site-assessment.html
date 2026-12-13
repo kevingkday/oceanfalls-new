@@ -97,12 +97,14 @@
             background-color: #f7fafc;
             color: #283439;
         }
-        .site-nav-links a {
+        .site-nav-links > a,
+        .site-nav-links .nav-dropdown-trigger {
             white-space: nowrap;
             font-size: 12px;
         }
         @media (min-width: 1536px) {
-            .site-nav-links a { font-size: 13px; }
+            .site-nav-links > a,
+            .site-nav-links .nav-dropdown-trigger { font-size: 13px; }
         }
         .choice-card:hover .choice-arrow {
             transform: translateX(4px);
@@ -131,8 +133,37 @@
                     href="/#focus">Capabilities</a>
                 <a class="font-label font-semibold tracking-tight uppercase text-sm text-primary border-b-2 border-primary pb-1 transition-colors duration-200"
                     href="/site-assessment">Site Assessment</a>
-                <a class="font-label font-semibold tracking-tight uppercase text-sm text-on-background hover:text-primary transition-colors duration-200"
-                    href="/map">Datacentres Map</a>
+                <div class="live-demos-dropdown relative" onmouseenter="openLiveDemosMenu()" onmouseleave="scheduleCloseLiveDemosMenu()">
+                    <button id="live-demos-btn" type="button" onclick="toggleLiveDemosMenu(event)"
+                        aria-haspopup="true" aria-expanded="false" aria-controls="live-demos-menu"
+                        class="nav-dropdown-trigger inline-flex items-center gap-1 font-label font-semibold tracking-tight uppercase text-sm text-on-background hover:text-primary transition-colors duration-200 cursor-pointer bg-transparent border-0 p-0">
+                        <span>Live Demos</span>
+                        <span id="live-demos-caret" class="text-[10px] leading-none transition-transform duration-200" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div id="live-demos-menu" role="menu" aria-labelledby="live-demos-btn"
+                        class="hidden absolute left-0 top-full pt-2.5 z-[100] w-80">
+                        <div class="bg-white border border-slate-200 shadow-xl py-2">
+                            <a href="/delta-demo" role="menuitem"
+                                class="block px-4 py-3 hover:bg-slate-50 transition-colors whitespace-normal border-b border-slate-100">
+                                <div class="font-headline font-semibold text-sm text-[#111827] leading-snug">Delta Development Tracker</div>
+                                <div class="font-body text-xs text-[#475569] mt-0.5 leading-snug">Local MicroNode PDF extraction (60 City of Delta reports)</div>
+                            </a>
+                            <a href="https://twinrover.com" target="_blank" rel="noopener" role="menuitem"
+                                class="block px-4 py-3 hover:bg-slate-50 transition-colors whitespace-normal border-b border-slate-100">
+                                <div class="font-headline font-semibold text-sm text-[#111827] leading-snug flex items-center justify-between gap-2">
+                                    <span>TwinRover Edge Sandbox</span>
+                                    <span class="material-symbols-outlined text-sm text-slate-400">open_in_new</span>
+                                </div>
+                                <div class="font-body text-xs text-[#475569] mt-0.5 leading-snug">100% offline mobile vision &amp; voice AI (WebGPU)</div>
+                            </a>
+                            <a href="/map" role="menuitem"
+                                class="block px-4 py-3 hover:bg-slate-50 transition-colors whitespace-normal">
+                                <div class="font-headline font-semibold text-sm text-[#111827] leading-snug">Canadian Datacentres Map</div>
+                                <div class="font-body text-xs text-[#475569] mt-0.5 leading-snug">Interactive public AI &amp; power infrastructure map</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
                 <a class="font-label font-semibold tracking-tight uppercase text-sm text-on-background hover:text-primary transition-colors duration-200"
                     href="/#risks">Risks</a>
                 <a class="font-label font-semibold tracking-tight uppercase text-sm text-on-background hover:text-primary transition-colors duration-200"
@@ -165,8 +196,26 @@
                     href="/#focus">Capabilities</a>
                 <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-primary transition-colors"
                     href="/site-assessment">Site Assessment</a>
-                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-on-background hover:text-primary transition-colors"
-                    href="/map">Datacentres Map</a>
+                <div class="py-3">
+                    <div class="font-label font-semibold tracking-widest uppercase text-[10px] text-slate-500 mb-2">Live Demos</div>
+                    <div class="flex flex-col gap-2 pl-2 border-l-2 border-slate-200">
+                        <a onclick="closeMobileMenu()" href="/delta-demo" class="py-1.5 group">
+                            <div class="font-headline font-semibold text-xs text-[#111827] group-hover:text-primary transition-colors">Delta Development Tracker</div>
+                            <div class="font-body text-[11px] text-[#475569] leading-snug">Local MicroNode PDF extraction (60 City of Delta reports)</div>
+                        </a>
+                        <a onclick="closeMobileMenu()" href="https://twinrover.com" target="_blank" rel="noopener" class="py-1.5 group">
+                            <div class="font-headline font-semibold text-xs text-[#111827] group-hover:text-primary transition-colors flex items-center gap-1">
+                                <span>TwinRover Edge Sandbox</span>
+                                <span class="material-symbols-outlined text-xs text-slate-400">open_in_new</span>
+                            </div>
+                            <div class="font-body text-[11px] text-[#475569] leading-snug">100% offline mobile vision &amp; voice AI (WebGPU)</div>
+                        </a>
+                        <a onclick="closeMobileMenu()" href="/map" class="py-1.5 group">
+                            <div class="font-headline font-semibold text-xs text-[#111827] group-hover:text-primary transition-colors">Canadian Datacentres Map</div>
+                            <div class="font-body text-[11px] text-[#475569] leading-snug">Interactive public AI &amp; power infrastructure map</div>
+                        </a>
+                    </div>
+                </div>
                 <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-on-background hover:text-primary transition-colors"
                     href="/#risks">Risks</a>
                 <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-on-background hover:text-primary transition-colors"
@@ -206,6 +255,53 @@
                     if (btn) btn.setAttribute('aria-expanded', 'false');
                 }
             }
+            let liveDemosCloseTimer = null;
+            let liveDemosOpenedAt = 0;
+            function openLiveDemosMenu() {
+                if (liveDemosCloseTimer) {
+                    clearTimeout(liveDemosCloseTimer);
+                    liveDemosCloseTimer = null;
+                }
+                const menu = document.getElementById('live-demos-menu');
+                const btn = document.getElementById('live-demos-btn');
+                const caret = document.getElementById('live-demos-caret');
+                if (menu) menu.classList.remove('hidden');
+                if (btn) btn.setAttribute('aria-expanded', 'true');
+                if (caret) caret.style.transform = 'rotate(180deg)';
+                liveDemosOpenedAt = Date.now();
+            }
+            function closeLiveDemosMenu() {
+                const menu = document.getElementById('live-demos-menu');
+                const btn = document.getElementById('live-demos-btn');
+                const caret = document.getElementById('live-demos-caret');
+                if (menu) menu.classList.add('hidden');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
+                if (caret) caret.style.transform = '';
+            }
+            function scheduleCloseLiveDemosMenu() {
+                liveDemosCloseTimer = setTimeout(closeLiveDemosMenu, 140);
+            }
+            function toggleLiveDemosMenu(e) {
+                if (e) e.stopPropagation();
+                const menu = document.getElementById('live-demos-menu');
+                if (!menu) return;
+                if (menu.classList.contains('hidden')) {
+                    openLiveDemosMenu();
+                } else if (Date.now() - liveDemosOpenedAt > 350) {
+                    closeLiveDemosMenu();
+                }
+            }
+            document.addEventListener('click', function (e) {
+                const dropdown = document.querySelector('.live-demos-dropdown');
+                if (dropdown && !dropdown.contains(e.target)) {
+                    closeLiveDemosMenu();
+                }
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') {
+                    closeLiveDemosMenu();
+                }
+            });
         </script>
     </nav>
 
@@ -346,6 +442,10 @@
                 <!-- TRACK A FORM: MicroNode (4 Steps)                      -->
                 <!-- ====================================================== -->
                 <form id="micronode-form" onsubmit="handleMicroNodeSubmit(event)" class="hidden space-y-8">
+                    <div style="position:absolute;left:-9999px;opacity:0;height:0;width:0;overflow:hidden;" aria-hidden="true">
+                        <label for="mn_hp_website">Website</label>
+                        <input type="text" id="mn_hp_website" name="company_website" autocomplete="off" tabindex="-1" />
+                    </div>
                     
                     <!-- TRACK A — STEP 1: Organization Profile & Workload -->
                     <div id="mn-step-1" class="space-y-6">
@@ -591,6 +691,10 @@
                 <!-- TRACK B FORM: Industrial Power / Brownfield (5 Steps)  -->
                 <!-- ====================================================== -->
                 <form id="industrial-form" onsubmit="handleIndustrialSubmit(event)" class="hidden space-y-8">
+                    <div style="position:absolute;left:-9999px;opacity:0;height:0;width:0;overflow:hidden;" aria-hidden="true">
+                        <label for="ind_hp_website">Website</label>
+                        <input type="text" id="ind_hp_website" name="company_website" autocomplete="off" tabindex="-1" />
+                    </div>
                     
                     <!-- TRACK B — STEP 1: Site Classification -->
                     <div id="ind-step-1" class="space-y-6">
@@ -1083,6 +1187,7 @@
                 ]
             }
         };
+        const assessmentFormLoadedAt = Date.now();
 
         function selectTrack(track) {
             activeTrack = track === "micronode" ? "micronode" : "industrial";
@@ -1219,7 +1324,9 @@
                 mn_backup_power: document.getElementById("mn_backup_power").value,
                 mn_network: document.getElementById("mn_network").value,
                 mn_doc_volume: document.getElementById("mn_doc_volume").value,
-                mn_notes: document.getElementById("mn_notes").value.trim()
+                mn_notes: document.getElementById("mn_notes").value.trim(),
+                hp_website: document.getElementById("mn_hp_website").value,
+                form_elapsed_ms: Date.now() - assessmentFormLoadedAt
             };
 
             const btn = document.getElementById("mn-submit-btn");
@@ -1280,7 +1387,9 @@
                 cooling_suitability: document.getElementById("cooling_suitability").value,
                 data_centre_permitted: document.getElementById("data_centre_permitted").value,
                 community_attitude: document.getElementById("community_attitude").value,
-                opportunity_type: document.getElementById("opportunity_type").value
+                opportunity_type: document.getElementById("opportunity_type").value,
+                hp_website: document.getElementById("ind_hp_website").value,
+                form_elapsed_ms: Date.now() - assessmentFormLoadedAt
             };
 
             const btn = document.getElementById("ind-submit-btn");
