@@ -426,11 +426,26 @@
             return (name + title).trim() || "City of Delta Planning";
         }
 
+        function canonicalNeighbourhood(raw) {
+            const n = (raw || "").toLowerCase();
+            if (n.includes("tsawwassen") || n.includes("boundary bay")) return "Tsawwassen";
+            if (n.includes("ladner")) return "Ladner";
+            if (
+                n.includes("north delta")
+                || n.includes("scott road")
+                || n.includes("nordel")
+                || n.includes("sunbury")
+                || n.includes("panorama")
+                || n === "north"
+            ) return "North Delta";
+            return "Other";
+        }
+
         function neighbourhoodBadgeClass(neighbourhood) {
-            const n = (neighbourhood || "").toLowerCase();
-            if (n.includes("tsawwassen")) return "bg-sky-950/80 text-sky-300 border-sky-800/80";
-            if (n.includes("ladner")) return "bg-emerald-950/80 text-emerald-300 border-emerald-800/80";
-            if (n.includes("north delta")) return "bg-amber-950/80 text-amber-300 border-amber-800/80";
+            const c = canonicalNeighbourhood(neighbourhood);
+            if (c === "Tsawwassen") return "bg-sky-950/80 text-sky-300 border-sky-800/80";
+            if (c === "Ladner") return "bg-emerald-950/80 text-emerald-300 border-emerald-800/80";
+            if (c === "North Delta") return "bg-amber-950/80 text-amber-300 border-amber-800/80";
             return "bg-slate-800 text-slate-300 border-slate-700";
         }
 
@@ -475,7 +490,7 @@
             filters.forEach((f) => {
                 const count = f === "All"
                     ? allProjects.length
-                    : allProjects.filter((p) => (p.neighbourhood || "").toLowerCase() === f.toLowerCase()).length;
+                    : allProjects.filter((p) => canonicalNeighbourhood(p.neighbourhood) === f).length;
                 const el = document.querySelector(`[data-count="${f}"]`);
                 if (el) el.textContent = String(count);
             });
@@ -485,7 +500,7 @@
                 return sum + u;
             }, 0);
             const uniqueNeighbourhoods = new Set(
-                allProjects.map((p) => (p.neighbourhood || "").trim()).filter(Boolean)
+                allProjects.map((p) => canonicalNeighbourhood(p.neighbourhood)).filter((c) => c !== "Other")
             ).size;
 
             const statProjects = document.getElementById("stat-projects");
@@ -505,7 +520,7 @@
 
             const filtered = allProjects.filter((p) => {
                 const matchesNeighbourhood = activeFilter === "All"
-                    || (p.neighbourhood || "").toLowerCase() === activeFilter.toLowerCase();
+                    || canonicalNeighbourhood(p.neighbourhood) === activeFilter;
                 return matchesNeighbourhood && matchesSearch(p, searchQuery);
             });
 
@@ -683,14 +698,20 @@
                     `).join("")
                     : `<li class="text-xs text-slate-400 font-body">No verbatim quotes recorded for this report.</li>`;
 
-                const pdfLinkHtml = pdfUrl
+                const isPublicUrl = /^https?:\/\//i.test(pdfUrl);
+                const pdfLinkHtml = isPublicUrl
                     ? `<a href="${escapeHtml(pdfUrl)}" target="_blank" rel="noopener noreferrer"
                            class="inline-flex items-center gap-1.5 text-xs font-label font-semibold uppercase tracking-wider text-primary-light hover:text-white transition-colors">
                            <span class="material-symbols-outlined text-base">picture_as_pdf</span>
                            <span>Open Official City of Delta PDF</span>
                            <span class="material-symbols-outlined text-sm">open_in_new</span>
                        </a>`
-                    : `<span class="text-xs font-mono text-slate-500">Source PDF URL not attached</span>`;
+                    : `<a href="https://pub-delta.escribemeetings.com/" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-1.5 text-xs font-label font-semibold uppercase tracking-wider text-primary-light hover:text-white transition-colors">
+                           <span class="material-symbols-outlined text-base">picture_as_pdf</span>
+                           <span>Search ${escapeHtml(project.file_number || "Report")} on Delta eSCRIBE</span>
+                           <span class="material-symbols-outlined text-sm">open_in_new</span>
+                       </a>`;
 
                 return `
                     <article class="bg-slate-900 border border-slate-800 hover:border-slate-700 transition-colors flex flex-col justify-between">
