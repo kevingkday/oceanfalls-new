@@ -262,11 +262,12 @@
                             <span class="font-label font-semibold uppercase tracking-wider text-xs text-white">Interactive Development Map</span>
                             <span id="map-pin-count" class="font-mono text-[11px] text-slate-400"></span>
                         </div>
-                        <div class="hidden sm:flex items-center gap-3.5 text-[11px] font-mono text-slate-300">
-                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-sky-400"></span>Tsawwassen</span>
-                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>Ladner</span>
-                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>North Delta</span>
-                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-slate-400"></span>Other</span>
+                        <div class="hidden sm:flex flex-wrap items-center gap-3.5 text-[11px] font-mono text-slate-300">
+                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>Final Adoption</span>
+                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-sky-400"></span>1st–3rd Reading</span>
+                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>Permit / Variance</span>
+                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-violet-400"></span>Early Review</span>
+                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>Rescinded</span>
                         </div>
                     </div>
                     <div class="flex items-center gap-2">
@@ -438,12 +439,22 @@
         let mapMarkers = [];
         let lastFilteredProjects = [];
 
-        function pinColorForNeighbourhood(neighbourhood) {
-            const c = canonicalNeighbourhood(neighbourhood);
-            if (c === "Tsawwassen") return "#38bdf8";
-            if (c === "Ladner") return "#34d399";
-            if (c === "North Delta") return "#fbbf24";
-            return "#94a3b8";
+        function stageMeta(project) {
+            const stage = (project.approval_stage || "").toLowerCase();
+            const status = project.current_status || "Under Council Review";
+            if (stage === "final_adoption") {
+                return { color: "#34d399", badge: "bg-emerald-950/80 text-emerald-300 border-emerald-800/80", label: status };
+            }
+            if (stage === "third_reading") {
+                return { color: "#38bdf8", badge: "bg-sky-950/80 text-sky-300 border-sky-800/80", label: status };
+            }
+            if (stage === "permit_variance") {
+                return { color: "#fbbf24", badge: "bg-amber-950/80 text-amber-300 border-amber-800/80", label: status };
+            }
+            if (stage === "rescinded") {
+                return { color: "#fb7185", badge: "bg-rose-950/80 text-rose-300 border-rose-800/80", label: status };
+            }
+            return { color: "#a78bfa", badge: "bg-violet-950/80 text-violet-300 border-violet-800/80", label: status };
         }
 
         function initDeltaMap() {
@@ -506,7 +517,8 @@
             mapMarkers = [];
 
             mapped.forEach((project, idx) => {
-                const color = pinColorForNeighbourhood(project.neighbourhood);
+                const st = stageMeta(project);
+                const color = st.color;
                 const el = document.createElement("button");
                 el.type = "button";
                 el.setAttribute("aria-label", `${project.file_number || "Project"} at ${(project.addresses || []).join(", ")}`);
@@ -532,12 +544,12 @@
 
                 const popupHtml = `
                     <div class="space-y-2">
-                        <div class="flex items-center gap-2">
+                        <div class="flex flex-wrap items-center gap-1.5">
                             <span class="font-mono text-[10px] font-semibold px-1.5 py-0.5 bg-slate-800 border border-slate-700 text-white">${escapeHtml(project.file_number || "LU")}</span>
-                            <span class="font-label text-[10px] uppercase tracking-wider text-slate-300">${escapeHtml(project.neighbourhood || "Delta")}</span>
+                            <span class="font-label text-[10px] font-semibold uppercase tracking-wider px-1.5 py-0.5 border ${st.badge}">${escapeHtml(st.label)}</span>
                         </div>
                         <div class="font-headline font-bold text-xs text-white leading-snug">${escapeHtml(project.project_title || addresses)}</div>
-                        <div class="font-mono text-[11px] text-primary-light">${escapeHtml(addresses)}</div>
+                        <div class="font-mono text-[11px] text-primary-light">${escapeHtml(addresses)} · ${escapeHtml(project.neighbourhood || "Delta")}</div>
                         ${metaBits ? `<div class="font-body text-[11px] text-slate-300">${escapeHtml(metaBits)}</div>` : ""}
                         <div class="pt-2 border-t border-slate-800 flex items-center justify-between gap-2">
                             <button type="button" onclick="jumpToProjectCard('${cardId}')"
@@ -907,6 +919,7 @@
                            <span class="material-symbols-outlined text-sm">open_in_new</span>
                        </a>`;
 
+                const st = stageMeta(project);
                 const cardId = `project-card-${(project.file_number || idx).toString().replace(/[^a-zA-Z0-9_-]/g, "")}`;
                 return `
                     <article id="${cardId}" class="bg-slate-900 border border-slate-800 hover:border-slate-700 transition-all duration-300 flex flex-col justify-between">
@@ -926,10 +939,12 @@
                                         </span>
                                     ` : ""}
                                 </div>
-                                <div class="flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-slate-400">
+                                <div class="flex flex-wrap items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-slate-400">
                                     ${project.report_date ? `<span>${escapeHtml(project.report_date)}</span>` : ""}
-                                    ${(project.report_date && project.current_status) ? `<span>·</span>` : ""}
-                                    ${project.current_status ? `<span class="text-slate-300">${escapeHtml(project.current_status)}</span>` : ""}
+                                    <span class="inline-flex items-center gap-1.5 px-2 py-0.5 border font-label font-semibold text-[10px] ${st.badge}">
+                                        <span class="w-1.5 h-1.5 rounded-full" style="background:${st.color}"></span>
+                                        ${escapeHtml(st.label)}
+                                    </span>
                                 </div>
                             </div>
 
