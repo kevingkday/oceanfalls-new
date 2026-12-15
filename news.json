@@ -1,6 +1,17 @@
 {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-15",
   "signals": [
+    {
+      "theme": "Enterprise Edge & Sovereign AI",
+      "date": "2026-12-15",
+      "dateDisplay": "December 2026",
+      "outlet": "CNBC",
+      "headline": "A startup raises $41M to turn existing buildings into mini data centres for AI inference",
+      "theFact": "Perimeter Compute announced $41 million in seed funding led by Prelude Ventures, building on early support from Montauk Capital, to install GPUs in office buildings, hotels and warehouses that already have spare electrical and cooling capacity. It will be in four buildings in four U.S. markets in Q1 2027, and its CEO says it could add about one gigawatt of capacity in the U.S. within three years.",
+      "oceanFallsAngle": "Investors backing small inference sites that use power and buildings already in place is the same bet Ocean Falls is making with sub-10 MW sites in B.C., and Prelude's partner says it plainly: \"Inference doesn't need mega-campuses.\"",
+      "url": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
+      "pinned": true
+    },
     {
       "theme": "Enterprise Edge & Sovereign AI",
       "date": "2026-11-20",
