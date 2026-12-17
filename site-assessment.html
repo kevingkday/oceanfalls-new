@@ -307,110 +307,37 @@
 
     <main class="pt-[73px]">
         <!-- Page Header -->
-        <section class="py-16 md:py-20 px-6 md:px-12 bg-surface border-b border-outline-variant/15">
+        <section class="py-12 md:py-16 px-6 md:px-12 bg-surface border-b border-outline-variant/15">
             <div class="max-w-4xl mx-auto">
                 <div class="inline-flex items-center gap-2 bg-primary/10 text-primary border border-primary/20 px-3 py-1 font-label font-semibold text-[11px] uppercase tracking-wider mb-4">
-                    <span class="material-symbols-outlined text-sm">analytics</span> Dual-Track Readiness Tool
+                    <span class="material-symbols-outlined text-sm" id="page-header-icon">dns</span>
+                    <span id="page-header-badge">Track A • MicroNode Deployment Assessment</span>
                 </div>
-                <h1 class="font-headline font-extrabold text-4xl md:text-5xl tracking-tighter text-on-background mb-4">
-                    AI Infrastructure &amp; Site Assessment
+                <h1 id="page-header-title" class="font-headline font-extrabold text-3xl md:text-5xl tracking-tighter text-on-background mb-4">
+                    MicroNode Deployment Assessment
                 </h1>
-                <p class="font-body text-lg leading-relaxed text-on-surface-variant max-w-3xl">
-                    Whether you want to deploy a private, on-premise <strong>MicroNode</strong> inside your building or evaluate an <strong>industrial power site</strong> with 1 MW to 10 MW of electrical headroom, select your track below for an instant readiness assessment.
+                <p id="page-header-subtitle" class="font-body text-base md:text-lg leading-relaxed text-on-surface-variant max-w-3xl">
+                    Evaluate your space, electrical circuit, and network boundary for a managed, on-premise <strong>MicroNode</strong> deployment. Runs on modest hardware with zero external data egress.
                 </p>
                 <div class="mt-4 text-xs font-label text-primary font-semibold uppercase tracking-wider flex items-center gap-2">
                     <span class="material-symbols-outlined text-sm">schedule</span> Takes approximately 2–4 minutes • Plainspoken questions with "Not Sure" options
+                </div>
+                <div class="mt-6 pt-5 border-t border-outline-variant/20">
+                    <button type="button" id="top-track-toggle" onclick="toggleEvaluationTrack()"
+                        class="text-left font-body text-sm font-semibold text-primary hover:text-on-background transition-colors inline-flex items-center gap-1.5 cursor-pointer bg-transparent border-0 p-0">
+                        <span id="top-track-toggle-text">Have an energized 1–10 MW industrial site? Switch to Power &amp; Brownfield Siting →</span>
+                    </button>
                 </div>
             </div>
         </section>
 
         <!-- Assessment Workspace -->
-        <section class="py-12 md:py-16 px-6 md:px-12 bg-surface">
-            
-            <!-- ========================================================== -->
-            <!-- STEP 0: INITIAL PATH SELECTOR                              -->
-            <!-- ========================================================== -->
-            <div class="max-w-4xl mx-auto" id="path-selector-box">
-                <div class="mb-8">
-                    <span class="font-label text-xs font-bold uppercase tracking-widest text-primary block mb-2">Step 1: Choose Your Evaluation Path</span>
-                    <h2 class="font-headline font-bold text-2xl md:text-3xl text-on-background">What type of deployment or property are you evaluating?</h2>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
-                    <!-- Option A: MicroNode / On-Premise Deployment -->
-                    <button type="button" onclick="selectTrack('micronode')" class="choice-card text-left bg-surface-container-low hover:bg-surface-container-high border-2 border-outline-variant/30 hover:border-primary p-8 md:p-10 flex flex-col justify-between transition-all duration-200 shadow-sm group">
-                        <div>
-                            <div class="flex items-center justify-between mb-6">
-                                <span class="bg-primary text-on-primary px-3 py-1 font-label font-bold text-[10px] uppercase tracking-widest">Option A • Track A</span>
-                                <span class="material-symbols-outlined text-3xl text-primary">dns</span>
-                            </div>
-                            <h3 class="font-headline font-extrabold text-2xl text-on-background mb-3 group-hover:text-primary transition-colors">
-                                MicroNode / On-Premise Deployment
-                            </h3>
-                            <p class="font-body text-sm text-on-surface-variant leading-relaxed mb-6">
-                                For municipal halls, regional health facilities, insurance brokerages, and enterprise offices seeking private, sovereign AI.
-                            </p>
-                            <div class="space-y-2 border-t border-outline-variant/20 pt-5 text-xs font-body text-on-surface-variant">
-                                <div class="flex items-center gap-2">
-                                    <span class="material-symbols-outlined text-sm text-primary">check_circle</span>
-                                    <span>Fits in an existing IT closet, utility room, or exterior mini-pod</span>
-                                </div>
-                                <div class="flex items-center gap-2">
-                                    <span class="material-symbols-outlined text-sm text-primary">check_circle</span>
-                                    <span>Uses standard commercial power or a 30A–100A circuit</span>
-                                </div>
-                                <div class="flex items-center gap-2">
-                                    <span class="material-symbols-outlined text-sm text-primary">check_circle</span>
-                                    <span>Built for BC FIPPA, OCAP®, and PIPEDA data sovereignty</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="mt-8 pt-4 border-t border-outline-variant/20 flex items-center justify-between font-label font-bold text-xs uppercase tracking-widest text-primary">
-                            <span>Start 4-Step MicroNode Check</span>
-                            <span class="material-symbols-outlined text-base choice-arrow transition-transform">arrow_forward</span>
-                        </div>
-                    </button>
-
-                    <!-- Option B: Industrial Power / Brownfield Siting -->
-                    <button type="button" onclick="selectTrack('industrial')" class="choice-card text-left bg-surface-container-low hover:bg-surface-container-high border-2 border-outline-variant/30 hover:border-primary p-8 md:p-10 flex flex-col justify-between transition-all duration-200 shadow-sm group">
-                        <div>
-                            <div class="flex items-center justify-between mb-6">
-                                <span class="bg-[#283439] text-white px-3 py-1 font-label font-bold text-[10px] uppercase tracking-widest">Option B • Track B</span>
-                                <span class="material-symbols-outlined text-3xl text-primary">bolt</span>
-                            </div>
-                            <h3 class="font-headline font-extrabold text-2xl text-on-background mb-3 group-hover:text-primary transition-colors">
-                                Industrial Power / Brownfield Siting
-                            </h3>
-                            <p class="font-body text-sm text-on-surface-variant leading-relaxed mb-6">
-                                For property owners, IPPs, and operators with 1 MW to 10 MW of energized industrial headroom.
-                            </p>
-                            <div class="space-y-2 border-t border-outline-variant/20 pt-5 text-xs font-body text-on-surface-variant">
-                                <div class="flex items-center gap-2">
-                                    <span class="material-symbols-outlined text-sm text-primary">check_circle</span>
-                                    <span>Shuttered mills, industrial parks, IPPs, and cold storage sites</span>
-                                </div>
-                                <div class="flex items-center gap-2">
-                                    <span class="material-symbols-outlined text-sm text-primary">check_circle</span>
-                                    <span>Screens for fast-track sub-10 MW deployment without utility queues</span>
-                                </div>
-                                <div class="flex items-center gap-2">
-                                    <span class="material-symbols-outlined text-sm text-primary">check_circle</span>
-                                    <span>Evaluates 25 kV feeds, fiber proximity, and water-free dry cooling</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="mt-8 pt-4 border-t border-outline-variant/20 flex items-center justify-between font-label font-bold text-xs uppercase tracking-widest text-primary">
-                            <span>Start 5-Step Siting Assessment</span>
-                            <span class="material-symbols-outlined text-base choice-arrow transition-transform">arrow_forward</span>
-                        </div>
-                    </button>
-                </div>
-            </div>
+        <section class="py-10 md:py-14 px-6 md:px-12 bg-surface">
 
             <!-- ========================================================== -->
-            <!-- WIZARD CONTAINER (Shown once Track A or Track B selected)  -->
+            <!-- WIZARD CONTAINER (Defaults to Track A: MicroNode)          -->
             <!-- ========================================================== -->
-            <div class="max-w-4xl mx-auto bg-surface-container-low border border-outline-variant/15 p-6 md:p-12 shadow-sm hidden" id="wizard-box">
+            <div class="max-w-4xl mx-auto bg-surface-container-low border border-outline-variant/15 p-6 md:p-12 shadow-sm" id="wizard-box">
                 
                 <!-- Track Banner & Switch Link -->
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-6 mb-8 border-b border-outline-variant/20">
@@ -418,8 +345,9 @@
                         <span id="active-track-badge" class="bg-primary text-on-primary px-2.5 py-1 font-label font-bold text-[10px] uppercase tracking-widest">Track A</span>
                         <span id="active-track-name" class="font-headline font-bold text-sm text-on-background">MicroNode / On-Premise Deployment</span>
                     </div>
-                    <button type="button" onclick="returnToPathSelector()" class="text-xs font-label font-semibold text-primary hover:text-on-background inline-flex items-center gap-1 self-start sm:self-auto">
-                        <span class="material-symbols-outlined text-sm">swap_horiz</span> Switch Evaluation Track
+                    <button type="button" onclick="toggleEvaluationTrack()" class="text-xs font-label font-semibold text-primary hover:text-on-background inline-flex items-center gap-1 self-start sm:self-auto cursor-pointer bg-transparent border-0 p-0">
+                        <span class="material-symbols-outlined text-sm">swap_horiz</span>
+                        <span id="banner-track-toggle-text">Switch to Power &amp; Brownfield Siting</span>
                     </button>
                 </div>
 
@@ -441,7 +369,7 @@
                 <!-- ====================================================== -->
                 <!-- TRACK A FORM: MicroNode (4 Steps)                      -->
                 <!-- ====================================================== -->
-                <form id="micronode-form" onsubmit="handleMicroNodeSubmit(event)" class="hidden space-y-8">
+                <form id="micronode-form" onsubmit="handleMicroNodeSubmit(event)" class="space-y-8">
                     <div style="position:absolute;left:-9999px;opacity:0;height:0;width:0;overflow:hidden;" aria-hidden="true">
                         <label for="mn_hp_website">Website</label>
                         <input type="text" id="mn_hp_website" name="company_website" autocomplete="off" tabindex="-1" />
@@ -1111,6 +1039,17 @@
                     </button>
                 </div>
             </div>
+
+            <!-- Secondary Track Toggle (Bottom) -->
+            <div class="max-w-4xl mx-auto mt-8 bg-surface-container-low border border-outline-variant/20 p-5 md:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                <p id="bottom-track-prompt" class="font-body text-sm text-on-surface-variant">
+                    Have an energized 1–10 MW industrial site?
+                </p>
+                <button type="button" id="bottom-track-toggle" onclick="toggleEvaluationTrack()"
+                    class="font-label font-semibold text-xs uppercase tracking-wider text-primary hover:text-on-background transition-colors inline-flex items-center gap-1.5 cursor-pointer bg-transparent border-0 p-0 text-left">
+                    <span id="bottom-track-toggle-text">Switch to Power &amp; Brownfield Siting →</span>
+                </button>
+            </div>
         </section>
     </main>
 
@@ -1137,6 +1076,7 @@
             </div>
             <div></div>
             <div class="flex flex-col gap-3 md:items-end">
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-on-background hover:text-primary transition-colors hover:underline" href="/infrastructure">Infrastructure</a>
                 <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-on-background hover:text-primary transition-colors hover:underline" href="/map">Datacentres Map</a>
                 <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-on-background hover:text-primary transition-colors hover:underline" href="/#signals">Market Signals</a>
                 <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-on-background hover:text-primary transition-colors hover:underline" href="/investors">Investors</a>
@@ -1189,45 +1129,78 @@
         };
         const assessmentFormLoadedAt = Date.now();
 
-        function selectTrack(track) {
-            activeTrack = track === "micronode" ? "micronode" : "industrial";
+        function selectTrack(track, options) {
+            const opts = options || {};
+            const shouldScroll = opts.scroll !== false;
+            const shouldUpdateUrl = opts.updateUrl === true;
+
+            activeTrack = (track === "industrial" || track === "power") ? "industrial" : "micronode";
             currentStep = 1;
 
             const cfg = trackConfig[activeTrack];
+            const isMicroNode = activeTrack === "micronode";
 
-            // Hide path selector, show wizard
-            document.getElementById("path-selector-box").classList.add("hidden");
             document.getElementById("results-box").classList.add("hidden");
             document.getElementById("wizard-box").classList.remove("hidden");
 
-            // Update track header badge
+            const headerIcon = document.getElementById("page-header-icon");
+            const headerBadge = document.getElementById("page-header-badge");
+            const headerTitle = document.getElementById("page-header-title");
+            const headerSubtitle = document.getElementById("page-header-subtitle");
+            const topToggleText = document.getElementById("top-track-toggle-text");
+            const bannerToggleText = document.getElementById("banner-track-toggle-text");
+            const bottomPrompt = document.getElementById("bottom-track-prompt");
+            const bottomToggleText = document.getElementById("bottom-track-toggle-text");
+
+            if (isMicroNode) {
+                if (headerIcon) headerIcon.textContent = "dns";
+                if (headerBadge) headerBadge.textContent = "Track A • MicroNode Deployment Assessment";
+                if (headerTitle) headerTitle.textContent = "MicroNode Deployment Assessment";
+                if (headerSubtitle) headerSubtitle.innerHTML = "Evaluate your space, electrical circuit, and network boundary for a managed, on-premise <strong>MicroNode</strong> deployment. Runs on modest hardware with zero external data egress.";
+                if (topToggleText) topToggleText.textContent = "Have an energized 1–10 MW industrial site? Switch to Power & Brownfield Siting →";
+                if (bannerToggleText) bannerToggleText.textContent = "Switch to Power & Brownfield Siting";
+                if (bottomPrompt) bottomPrompt.textContent = "Have an energized 1–10 MW industrial site?";
+                if (bottomToggleText) bottomToggleText.textContent = "Switch to Power & Brownfield Siting →";
+            } else {
+                if (headerIcon) headerIcon.textContent = "bolt";
+                if (headerBadge) headerBadge.textContent = "Track B • Industrial Power & Brownfield Siting";
+                if (headerTitle) headerTitle.textContent = "Industrial Power & Brownfield Siting";
+                if (headerSubtitle) headerSubtitle.innerHTML = "Screen an energized <strong>1–10 MW industrial property</strong> for transformer headroom, carrier fiber proximity, and water-free dry-cooler readiness.";
+                if (topToggleText) topToggleText.textContent = "Evaluating an office or on-premise MicroNode instead? Switch to MicroNode Deployment Assessment →";
+                if (bannerToggleText) bannerToggleText.textContent = "Switch to MicroNode Deployment";
+                if (bottomPrompt) bottomPrompt.textContent = "Looking for a managed on-premise office deployment instead?";
+                if (bottomToggleText) bottomToggleText.textContent = "Switch to MicroNode Deployment Assessment →";
+            }
+
             const badgeEl = document.getElementById("active-track-badge");
             badgeEl.innerText = cfg.badge;
-            badgeEl.className = activeTrack === "micronode"
+            badgeEl.className = isMicroNode
                 ? "bg-primary text-on-primary px-2.5 py-1 font-label font-bold text-[10px] uppercase tracking-widest"
                 : "bg-[#283439] text-white px-2.5 py-1 font-label font-bold text-[10px] uppercase tracking-widest";
             document.getElementById("active-track-name").innerText = cfg.name;
 
-            // Show appropriate form and hide the other
-            document.getElementById("micronode-form").classList.toggle("hidden", activeTrack !== "micronode");
-            document.getElementById("industrial-form").classList.toggle("hidden", activeTrack !== "industrial");
+            document.getElementById("micronode-form").classList.toggle("hidden", !isMicroNode);
+            document.getElementById("industrial-form").classList.toggle("hidden", isMicroNode);
 
-            // Reset step visibility inside active form
             for (let i = 1; i <= cfg.totalSteps; i++) {
                 const el = document.getElementById(`${cfg.stepPrefix}${i}`);
                 if (el) el.classList.toggle("hidden", i !== 1);
             }
 
+            if (shouldUpdateUrl && window.history && typeof window.history.replaceState === "function") {
+                const targetUrl = isMicroNode ? "/site-assessment" : "/site-assessment?track=power";
+                window.history.replaceState(null, "", targetUrl);
+            }
+
             updateWizardProgress();
-            window.scrollTo({ top: document.getElementById("wizard-box").offsetTop - 90, behavior: "smooth" });
+            if (shouldScroll) {
+                window.scrollTo({ top: document.getElementById("wizard-box").offsetTop - 90, behavior: "smooth" });
+            }
         }
 
-        function returnToPathSelector() {
-            activeTrack = null;
-            document.getElementById("wizard-box").classList.add("hidden");
-            document.getElementById("results-box").classList.add("hidden");
-            document.getElementById("path-selector-box").classList.remove("hidden");
-            window.scrollTo({ top: document.getElementById("path-selector-box").offsetTop - 90, behavior: "smooth" });
+        function toggleEvaluationTrack() {
+            const nextTrack = activeTrack === "industrial" ? "micronode" : "industrial";
+            selectTrack(nextTrack, { scroll: true, updateUrl: true });
         }
 
         function updateWizardProgress() {
@@ -1243,7 +1216,8 @@
             const nextBtn = document.getElementById(cfg.nextBtnId);
             const submitBtn = document.getElementById(cfg.submitBtnId);
 
-            backBtn.innerText = currentStep === 1 ? "Change Track" : "Back";
+            backBtn.classList.toggle("hidden", currentStep === 1);
+            backBtn.innerText = "Back";
             nextBtn.classList.toggle("hidden", currentStep >= cfg.totalSteps);
             submitBtn.classList.toggle("hidden", currentStep < cfg.totalSteps);
         }
@@ -1281,11 +1255,7 @@
         }
 
         function prevWizardStep() {
-            if (!activeTrack) return;
-            if (currentStep === 1) {
-                returnToPathSelector();
-                return;
-            }
+            if (!activeTrack || currentStep <= 1) return;
             const cfg = trackConfig[activeTrack];
             document.getElementById(`${cfg.stepPrefix}${currentStep}`).classList.add("hidden");
             currentStep--;
@@ -1642,12 +1612,14 @@
             }
         }
 
-        // Support direct URL parameters (?track=micronode or ?track=industrial)
+        // Default to Track A (MicroNode), or open Track B on ?track=power / ?track=industrial
         document.addEventListener("DOMContentLoaded", () => {
             const params = new URLSearchParams(window.location.search);
-            const trackParam = params.get("track");
-            if (trackParam === "micronode" || trackParam === "industrial") {
-                selectTrack(trackParam);
+            const trackParam = (params.get("track") || "").toLowerCase();
+            if (trackParam === "power" || trackParam === "industrial") {
+                selectTrack("industrial", { scroll: false });
+            } else {
+                selectTrack("micronode", { scroll: false });
             }
         });
     </script>

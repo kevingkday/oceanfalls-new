@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3VG7NTE3TN"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-3VG7NTE3TN');
+    </script>
+    <title>Power &amp; Scale-Up Infrastructure | Ocean Falls</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+    <meta name="description"
+        content="From single-rack office MicroNodes to outdoor micro-pods and energized sub-10 MW brownfield industrial sites. Explore Ocean Falls' power, cooling, siting, and idle-compute economics." />
+    <link rel="canonical" href="https://oceanfalls.com/infrastructure" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://oceanfalls.com/infrastructure" />
+    <meta property="og:title" content="Power &amp; Scale-Up Infrastructure | Ocean Falls" />
+    <meta property="og:description"
+        content="From single-rack office MicroNodes to outdoor micro-pods and energized sub-10 MW brownfield industrial sites. Explore Ocean Falls' power, cooling, siting, and idle-compute economics." />
+    <meta property="og:image" content="https://oceanfalls.com/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="Ocean Falls Technology Corp" />
+    <meta property="og:locale" content="en_CA" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@ocean_falls" />
+    <meta name="twitter:title" content="Power &amp; Scale-Up Infrastructure | Ocean Falls" />
+    <meta name="twitter:description"
+        content="From single-rack office MicroNodes to outdoor micro-pods and energized sub-10 MW brownfield industrial sites." />
+    <meta name="twitter:image" content="https://oceanfalls.com/og-image.jpg" />
+
+    <meta name="robots" content="index, follow" />
+    <meta name="geo.region" content="CA-BC" />
+    <meta name="geo.placename" content="Ocean Falls, British Columbia" />
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Public_Sans:wght@300;400;500&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-dim": "#ccdde4",
+                        "on-primary-container": "#39527b",
+                        "surface": "#f7fafc",
+                        "on-tertiary-fixed": "#394355",
+                        "on-error": "#fff7f6",
+                        "primary-dim": "#3a537c",
+                        "background": "#f7fafc",
+                        "inverse-primary": "#aec7f7",
+                        "secondary-fixed": "#d8e3fa",
+                        "surface-container-low": "#eff4f7",
+                        "secondary": "#546073",
+                        "error-dim": "#4e0309",
+                        "on-surface-variant": "#546166",
+                        "outline": "#707d82",
+                        "tertiary-fixed-dim": "#d0daf0",
+                        "on-primary": "#f6f7ff",
+                        "surface-variant": "#d7e5eb",
+                        "secondary-fixed-dim": "#cad5ec",
+                        "primary": "#465f88",
+                        "on-tertiary-container": "#4b5568",
+                        "outline-variant": "#a7b4ba",
+                        "surface-tint": "#465f88",
+                        "primary-fixed-dim": "#c0d5ff",
+                        "on-background": "#283439",
+                        "on-primary-fixed": "#264067",
+                        "surface-bright": "#f7fafc",
+                        "primary-fixed": "#d6e3ff",
+                        "on-surface": "#283439",
+                        "on-primary-fixed-variant": "#435c85",
+                        "surface-container-highest": "#d7e5eb",
+                        "error-container": "#fe8983",
+                        "error": "#9f403d",
+                        "on-secondary-container": "#475265",
+                        "on-secondary": "#f8f8ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#354052",
+                        "surface-container-high": "#dfeaef",
+                        "on-secondary-fixed-variant": "#515c6f",
+                        "surface-container": "#e7eff3",
+                        "on-error-container": "#752121",
+                        "secondary-container": "#d8e3fa",
+                        "inverse-surface": "#0b0f10",
+                        "secondary-dim": "#495467",
+                        "tertiary-dim": "#495366",
+                        "primary-container": "#d6e3ff",
+                        "inverse-on-surface": "#9a9d9f",
+                        "tertiary-container": "#dee8ff",
+                        "tertiary-fixed": "#dee8ff",
+                        "on-tertiary": "#f8f8ff",
+                        "tertiary": "#555f72",
+                        "on-tertiary-fixed-variant": "#555f72"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Public Sans"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            font-family: 'Public Sans', sans-serif;
+            background-color: #f7fafc;
+            color: #283439;
+        }
+
+        .site-nav-links > a,
+        .site-nav-links .nav-dropdown-trigger {
+            white-space: nowrap;
+            font-size: 12px;
+        }
+
+        @media (min-width: 1536px) {
+            .site-nav-links > a,
+            .site-nav-links .nav-dropdown-trigger { font-size: 13px; }
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface antialiased">
+    <!-- Top Navigation Bar -->
+    <nav class="bg-surface/80 backdrop-blur-lg fixed w-full top-0 z-50">
+        <div class="flex justify-between items-center w-full px-6 xl:px-10 py-6 max-w-full gap-4">
+            <a href="/" class="flex items-center gap-2.5 font-headline font-bold text-xl tracking-tighter text-on-background whitespace-nowrap shrink-0 hover:opacity-90 transition-opacity">
+                <img src="/logo.png" alt="Ocean Falls logo" class="h-8 w-auto object-contain" width="46" height="32" />
+                <span>Ocean Falls</span>
+            </a>
+            <div class="site-nav-links hidden min-[1380px]:flex items-center gap-4 2xl:gap-6">
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-on-background hover:text-primary transition-colors duration-200"
+                    href="/#pocket-to-pod">MicroNode</a>
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-on-background hover:text-primary transition-colors duration-200"
+                    href="/#focus">Workloads</a>
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-on-background hover:text-primary transition-colors duration-200"
+                    href="/site-assessment">Site Assessment</a>
+                <div class="live-demos-dropdown relative" onmouseenter="openLiveDemosMenu()" onmouseleave="scheduleCloseLiveDemosMenu()">
+                    <button id="live-demos-btn" type="button" onclick="toggleLiveDemosMenu(event)"
+                        aria-haspopup="true" aria-expanded="false" aria-controls="live-demos-menu"
+                        class="nav-dropdown-trigger inline-flex items-center gap-1 font-label font-semibold tracking-tight uppercase text-sm text-on-background hover:text-primary transition-colors duration-200 cursor-pointer bg-transparent border-0 p-0">
+                        <span>Live Demos</span>
+                        <span id="live-demos-caret" class="text-[10px] leading-none transition-transform duration-200" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div id="live-demos-menu" role="menu" aria-labelledby="live-demos-btn"
+                        class="hidden absolute left-0 top-full pt-2.5 z-[100] w-80">
+                        <div class="bg-white border border-slate-200 shadow-xl py-2">
+                            <a href="/delta-demo" role="menuitem"
+                                class="block px-4 py-3 hover:bg-slate-50 transition-colors whitespace-normal border-b border-slate-100">
+                                <div class="font-headline font-semibold text-sm text-[#111827] leading-snug">Delta Development Tracker</div>
+                                <div class="font-body text-xs text-[#475569] mt-0.5 leading-snug">Local MicroNode PDF extraction (60 City of Delta reports)</div>
+                            </a>
+                            <a href="https://twinrover.com" target="_blank" rel="noopener" role="menuitem"
+                                class="block px-4 py-3 hover:bg-slate-50 transition-colors whitespace-normal border-b border-slate-100">
+                                <div class="font-headline font-semibold text-sm text-[#111827] leading-snug flex items-center justify-between gap-2">
+                                    <span>TwinRover Edge Sandbox</span>
+                                    <span class="material-symbols-outlined text-sm text-slate-400">open_in_new</span>
+                                </div>
+                                <div class="font-body text-xs text-[#475569] mt-0.5 leading-snug">100% offline mobile vision &amp; voice AI (WebGPU)</div>
+                            </a>
+                            <a href="/map" role="menuitem"
+                                class="block px-4 py-3 hover:bg-slate-50 transition-colors whitespace-normal">
+                                <div class="font-headline font-semibold text-sm text-[#111827] leading-snug">Canadian Datacentres Map</div>
+                                <div class="font-body text-xs text-[#475569] mt-0.5 leading-snug">Interactive public AI &amp; power infrastructure map</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-on-background hover:text-primary transition-colors duration-200"
+                    href="/#signals">Market Signals</a>
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-on-background hover:text-primary transition-colors duration-200"
+                    href="/#about">About</a>
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-on-background hover:text-primary transition-colors duration-200"
+                    href="/investors">Investors</a>
+                <a class="font-label font-semibold tracking-tight uppercase text-sm text-on-background hover:text-primary transition-colors duration-200"
+                    href="/#contact">Contact</a>
+            </div>
+            <a href="/#contact"
+                class="hidden min-[1380px]:inline-block bg-primary text-on-primary px-4 xl:px-6 py-2 font-label font-semibold tracking-tight uppercase text-xs xl:text-sm hover:opacity-90 transition-opacity whitespace-nowrap shrink-0">
+                Corporate Inquiries
+            </a>
+            <button id="mobile-menu-btn" type="button" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" aria-expanded="false"
+                class="min-[1380px]:hidden flex items-center justify-center p-2 -mr-2 text-on-background hover:text-primary transition-colors focus:outline-none">
+                <span id="mobile-menu-icon" class="material-symbols-outlined text-2xl">menu</span>
+            </button>
+        </div>
+        <div class="bg-surface-dim h-[1px] w-full"></div>
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden min-[1380px]:hidden bg-surface/95 backdrop-blur-lg border-b border-surface-dim shadow-lg max-h-[calc(100vh-73px)] overflow-y-auto">
+            <div class="flex flex-col px-6 py-3 divide-y divide-outline-variant/15">
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-on-background hover:text-primary transition-colors"
+                    href="/#pocket-to-pod">MicroNode</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-on-background hover:text-primary transition-colors"
+                    href="/#focus">Workloads</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-on-background hover:text-primary transition-colors"
+                    href="/site-assessment">Site Assessment</a>
+                <div class="py-3">
+                    <div class="font-label font-semibold tracking-widest uppercase text-[10px] text-slate-500 mb-2">Live Demos</div>
+                    <div class="flex flex-col gap-2 pl-2 border-l-2 border-slate-200">
+                        <a onclick="closeMobileMenu()" href="/delta-demo" class="py-1.5 group">
+                            <div class="font-headline font-semibold text-xs text-[#111827] group-hover:text-primary transition-colors">Delta Development Tracker</div>
+                            <div class="font-body text-[11px] text-[#475569] leading-snug">Local MicroNode PDF extraction (60 City of Delta reports)</div>
+                        </a>
+                        <a onclick="closeMobileMenu()" href="https://twinrover.com" target="_blank" rel="noopener" class="py-1.5 group">
+                            <div class="font-headline font-semibold text-xs text-[#111827] group-hover:text-primary transition-colors flex items-center gap-1">
+                                <span>TwinRover Edge Sandbox</span>
+                                <span class="material-symbols-outlined text-xs text-slate-400">open_in_new</span>
+                            </div>
+                            <div class="font-body text-[11px] text-[#475569] leading-snug">100% offline mobile vision &amp; voice AI (WebGPU)</div>
+                        </a>
+                        <a onclick="closeMobileMenu()" href="/map" class="py-1.5 group">
+                            <div class="font-headline font-semibold text-xs text-[#111827] group-hover:text-primary transition-colors">Canadian Datacentres Map</div>
+                            <div class="font-body text-[11px] text-[#475569] leading-snug">Interactive public AI &amp; power infrastructure map</div>
+                        </a>
+                    </div>
+                </div>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-on-background hover:text-primary transition-colors"
+                    href="/#signals">Market Signals</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-on-background hover:text-primary transition-colors"
+                    href="/#about">About</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-on-background hover:text-primary transition-colors"
+                    href="/investors">Investors</a>
+                <a onclick="closeMobileMenu()" class="py-3 font-label font-semibold tracking-tight uppercase text-xs text-on-background hover:text-primary transition-colors"
+                    href="/#contact">Contact</a>
+            </div>
+        </div>
+        <script>
+            function toggleMobileMenu() {
+                const menu = document.getElementById('mobile-menu');
+                const icon = document.getElementById('mobile-menu-icon');
+                const btn = document.getElementById('mobile-menu-btn');
+                if (!menu) return;
+                const isHidden = menu.classList.contains('hidden');
+                if (isHidden) {
+                    menu.classList.remove('hidden');
+                    if (icon) icon.textContent = 'close';
+                    if (btn) btn.setAttribute('aria-expanded', 'true');
+                } else {
+                    menu.classList.add('hidden');
+                    if (icon) icon.textContent = 'menu';
+                    if (btn) btn.setAttribute('aria-expanded', 'false');
+                }
+            }
+            function closeMobileMenu() {
+                const menu = document.getElementById('mobile-menu');
+                const icon = document.getElementById('mobile-menu-icon');
+                const btn = document.getElementById('mobile-menu-btn');
+                if (menu && !menu.classList.contains('hidden')) {
+                    menu.classList.add('hidden');
+                    if (icon) icon.textContent = 'menu';
+                    if (btn) btn.setAttribute('aria-expanded', 'false');
+                }
+            }
+            let liveDemosCloseTimer = null;
+            let liveDemosOpenedAt = 0;
+            function openLiveDemosMenu() {
+                if (liveDemosCloseTimer) {
+                    clearTimeout(liveDemosCloseTimer);
+                    liveDemosCloseTimer = null;
+                }
+                const menu = document.getElementById('live-demos-menu');
+                const btn = document.getElementById('live-demos-btn');
+                const caret = document.getElementById('live-demos-caret');
+                if (menu) menu.classList.remove('hidden');
+                if (btn) btn.setAttribute('aria-expanded', 'true');
+                if (caret) caret.style.transform = 'rotate(180deg)';
+                liveDemosOpenedAt = Date.now();
+            }
+            function closeLiveDemosMenu() {
+                const menu = document.getElementById('live-demos-menu');
+                const btn = document.getElementById('live-demos-btn');
+                const caret = document.getElementById('live-demos-caret');
+                if (menu) menu.classList.add('hidden');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
+                if (caret) caret.style.transform = '';
+            }
+            function scheduleCloseLiveDemosMenu() {
+                liveDemosCloseTimer = setTimeout(closeLiveDemosMenu, 140);
+            }
+            function toggleLiveDemosMenu(e) {
+                if (e) e.stopPropagation();
+                const menu = document.getElementById('live-demos-menu');
+                if (!menu) return;
+                if (menu.classList.contains('hidden')) {
+                    openLiveDemosMenu();
+                } else if (Date.now() - liveDemosOpenedAt > 350) {
+                    closeLiveDemosMenu();
+                }
+            }
+            document.addEventListener('click', function (e) {
+                const dropdown = document.querySelector('.live-demos-dropdown');
+                if (dropdown && !dropdown.contains(e.target)) {
+                    closeLiveDemosMenu();
+                }
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') {
+                    closeLiveDemosMenu();
+                }
+            });
+        </script>
+    </nav>
+
+    <main class="pt-[73px]">
+        <!-- Page Header -->
+        <section class="py-16 md:py-24 px-6 md:px-12 bg-surface border-b border-outline-variant/15">
+            <div class="max-w-5xl">
+                <div class="inline-flex items-center gap-2 bg-primary/10 text-primary border border-primary/20 px-3 py-1 font-label font-semibold text-[11px] uppercase tracking-wider mb-5">
+                    <span class="material-symbols-outlined text-sm">bolt</span> Power &amp; Scale-Up Infrastructure
+                </div>
+                <h1 class="font-headline font-extrabold text-4xl md:text-6xl tracking-tighter text-on-background mb-6 leading-[1.02]">
+                    Built by Infrastructure Operators.<br />Designed to Scale with Your Workloads.
+                </h1>
+                <p class="font-body text-lg md:text-xl leading-relaxed text-on-surface-variant max-w-3xl mb-8">
+                    Ocean Falls spent years operating power-intensive computing infrastructure in British Columbia. Most organizations start with a phone or a single office MicroNode — and when workloads outgrow an office closet, our siting, power, cooling, and risk-placement experience supports ruggedized outdoor micro-pods and energized sub-10 MW industrial sites.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 items-stretch sm:items-center">
+                    <a href="/site-assessment?track=power"
+                        class="bg-primary text-on-primary px-8 py-4 font-label font-semibold uppercase tracking-widest text-xs hover:bg-on-background transition-colors text-center">
+                        Submit an Energized Power Site →
+                    </a>
+                    <a href="/investors"
+                        class="bg-transparent border border-on-background text-on-background px-8 py-4 font-label font-semibold uppercase tracking-widest text-xs hover:bg-on-background hover:text-surface transition-colors text-center">
+                        Investor Information
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 1. Small -> Mid -> Large Compute Positioning -->
+        <section id="scale-tiers" class="py-20 md:py-24 px-6 md:px-12 bg-surface-container-low border-b border-outline-variant/15">
+            <div class="max-w-full">
+                <div class="mb-14 max-w-3xl">
+                    <h2 class="font-headline font-bold text-sm uppercase tracking-widest text-primary mb-3">Compute Scale-Up Path</h2>
+                    <h3 class="font-headline font-extrabold text-3xl md:text-5xl tracking-tight text-on-background mb-4">
+                        Small → Mid → Large Compute
+                    </h3>
+                    <p class="font-body text-base md:text-lg text-on-surface-variant leading-relaxed">
+                        AI training requires large centralized clusters. Most day-to-day inference does not. Ocean Falls starts at customer-controlled small compute and provides a practical engineering path to larger footprints only when workload volume justifies it.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+                    <!-- Tier 1: Small Compute -->
+                    <div class="bg-surface p-8 md:p-10 flex flex-col justify-between border border-outline-variant/20">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="font-headline font-extrabold text-3xl text-primary/40">01</span>
+                                <span class="material-symbols-outlined text-3xl text-primary">memory</span>
+                            </div>
+                            <p class="font-label text-xs font-bold uppercase tracking-widest text-primary mb-2">Small Compute • Up to ~100 kW</p>
+                            <h4 class="font-headline font-bold text-2xl mb-4 text-on-background">Phones &amp; Single-Rack MicroNodes</h4>
+                            <p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                                Customer-controlled hardware running on standard office circuits (15A–100A) or hosted local enclaves, paired with TwinRover on staff phones and laptops. Deployed directly behind existing firewalls with managed updates and monitoring.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-5 border-t border-outline-variant/15 text-xs font-label uppercase tracking-widest text-on-surface-variant">
+                            Standard Office Power • Immediate Deployment
+                        </div>
+                    </div>
+
+                    <!-- Tier 2: Mid Compute -->
+                    <div class="bg-surface p-8 md:p-10 flex flex-col justify-between border border-outline-variant/20">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="font-headline font-extrabold text-3xl text-primary/40">02</span>
+                                <span class="material-symbols-outlined text-3xl text-primary">hub</span>
+                            </div>
+                            <p class="font-label text-xs font-bold uppercase tracking-widest text-primary mb-2">Mid Compute • 100 kW – 1 MW</p>
+                            <h4 class="font-headline font-bold text-2xl mb-4 text-on-background">Ruggedized Outdoor Micro-Pods &amp; MicroClusters</h4>
+                            <p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                                Weatherproof, self-contained outdoor micro-pods and multi-rack MicroClusters placed on parking pads, commercial yards, or light-industrial lots using closed-loop dry cooling and existing electrical service.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-5 border-t border-outline-variant/15 text-xs font-label uppercase tracking-widest text-on-surface-variant">
+                            Water-Free Dry Cooling • Behind-the-Meter
+                        </div>
+                    </div>
+
+                    <!-- Tier 3: Large Compute -->
+                    <div class="bg-surface p-8 md:p-10 flex flex-col justify-between border-2 border-primary/35">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="font-headline font-extrabold text-3xl text-primary">03</span>
+                                <span class="material-symbols-outlined text-3xl text-primary">factory</span>
+                            </div>
+                            <p class="font-label text-xs font-bold uppercase tracking-widest text-primary mb-2">Large Compute • 1 MW – Sub-10 MW</p>
+                            <h4 class="font-headline font-bold text-2xl mb-4 text-on-background">Energized Sub-10 MW Industrial Sites</h4>
+                            <p class="font-body text-sm text-on-surface-variant leading-relaxed mb-4">
+                                Partner and affiliate deployments on brownfield industrial properties with existing transformers, active utility accounts, and carrier fiber — avoiding multi-year greenfield substation queues.
+                            </p>
+                            <p class="font-body text-xs text-on-surface-variant/80 leading-relaxed italic">
+                                Longer-term, Ocean Falls also plans to explore routing eligible workloads across distributed nodes via an orchestration layer (the Ocean Falls Grid — a planned future concept, not currently an operating platform).
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-5 border-t border-outline-variant/15 text-xs font-label uppercase tracking-widest text-primary">
+                            Partner &amp; Affiliate Sites • Sub-10 MW Fast-Track
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Sub-10 MW Brownfield & Energized Power Siting -->
+        <section id="siting" class="py-20 md:py-24 px-6 md:px-12 bg-surface border-b border-outline-variant/15">
+            <div class="grid grid-cols-12 gap-x-0 gap-y-12 lg:gap-12 max-w-full">
+                <!-- Left Column -->
+                <div class="col-span-12 lg:col-span-5">
+                    <h2 class="font-headline font-bold text-sm uppercase tracking-widest text-primary mb-3">Brownfield &amp; Power Siting</h2>
+                    <h3 class="font-headline font-bold text-3xl md:text-4xl tracking-tight text-on-background mb-6">
+                        Why Sub-10 MW Energized Sites Win on Speed
+                    </h3>
+                    <p class="font-body text-base text-on-surface-variant leading-relaxed mb-6">
+                        Instead of waiting years to bring massive new transmission lines to greenfield campuses, distributed inference brings modular compute to smaller pools of energized power that already exist at shuttered mills, industrial parks, cold-storage yards, and IPPs.
+                    </p>
+                    <div class="bg-surface-container-low p-6 border-l-4 border-primary space-y-2">
+                        <p class="font-label font-bold text-xs uppercase tracking-wider text-primary">BC Hydro Sub-10 MW Context</p>
+                        <p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                            In British Columbia, loads requesting 10 MW or more are pushed into BC Hydro’s oversubscribed competitive Call for Demand queue. Sub-10 MW brownfield deployments and behind-the-meter sites stay on the standard interconnection process — the fastest compliant path to energization.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Column: Site Evaluation Criteria -->
+                <div class="col-span-12 lg:col-start-6 lg:col-span-7">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="bg-surface-container-low p-7 border border-outline-variant/15">
+                            <span class="material-symbols-outlined text-3xl text-primary mb-4 block">bolt</span>
+                            <h4 class="font-headline font-bold text-lg text-on-background mb-2">Energized Transformer Headroom</h4>
+                            <p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                                Existing 25 kV (or medium-voltage) distribution feeds, on-ground step-down transformers, and active or re-energizable utility accounts between 1 MW and 10 MW.
+                            </p>
+                        </div>
+                        <div class="bg-surface-container-low p-7 border border-outline-variant/15">
+                            <span class="material-symbols-outlined text-3xl text-primary mb-4 block">ac_unit</span>
+                            <h4 class="font-headline font-bold text-lg text-on-background mb-2">Water-Free Closed-Loop Cooling</h4>
+                            <p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                                Cleared concrete pads or industrial yards suited for closed-loop dry coolers — eliminating municipal water draw and simplifying environmental permitting.
+                            </p>
+                        </div>
+                        <div class="bg-surface-container-low p-7 border border-outline-variant/15">
+                            <span class="material-symbols-outlined text-3xl text-primary mb-4 block">settings_ethernet</span>
+                            <h4 class="font-headline font-bold text-lg text-on-background mb-2">Carrier Fiber Proximity</h4>
+                            <p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                                Lit dark fiber at the property line, commercial carrier presence on-site, or proximity within 1–2 km of a highway or rail fiber corridor for low-latency regional backhaul.
+                            </p>
+                        </div>
+                        <div class="bg-surface-container-low p-7 border border-outline-variant/15">
+                            <span class="material-symbols-outlined text-3xl text-primary mb-4 block">shield</span>
+                            <h4 class="font-headline font-bold text-lg text-on-background mb-2">Community Alignment &amp; Risk Placement</h4>
+                            <p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                                Up-front municipal and First Nations engagement, industrial zoning verification, and specialized compute insurance placement.*
+                            </p>
+                        </div>
+                    </div>
+                    <p class="font-body text-xs text-on-surface-variant/75 italic mt-4">
+                        *Insurance advisory, placement, and brokerage services are provided by Ocean Falls Insurance Services Limited.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. The Night-Shift Advantage: Idle-Compute Economics (#night-shift) -->
+        <section id="night-shift" class="py-20 md:py-24 px-6 md:px-12 bg-surface-container-lowest border-b border-outline-variant/15">
+            <style>
+                .nightshift-container {
+                    background: linear-gradient(145deg, #161f24 0%, #1d282e 100%);
+                    border: 1px solid rgba(34, 211, 238, 0.22);
+                    border-radius: 16px;
+                    box-shadow: 0 20px 50px rgba(11, 15, 16, 0.28);
+                }
+                .nightshift-dashboard {
+                    background: rgba(15, 22, 26, 0.85);
+                    border: 1px solid rgba(34, 211, 238, 0.25);
+                    border-radius: 12px;
+                }
+                .nightshift-slider {
+                    -webkit-appearance: none;
+                    appearance: none;
+                    width: 100%;
+                    height: 8px;
+                    border-radius: 9999px;
+                    background: linear-gradient(to right, #06b6d4 0%, #22d3ee 58.33%, #2b3940 58.33%, #2b3940 100%);
+                    outline: none;
+                    cursor: pointer;
+                    transition: background 0.1s ease;
+                }
+                .nightshift-slider::-webkit-slider-thumb {
+                    -webkit-appearance: none;
+                    appearance: none;
+                    width: 22px;
+                    height: 22px;
+                    border-radius: 9999px;
+                    background: #22d3ee;
+                    border: 3px solid #0f161a;
+                    box-shadow: 0 0 12px rgba(34, 211, 238, 0.65);
+                    cursor: pointer;
+                    transition: transform 0.15s ease, box-shadow 0.15s ease;
+                }
+                .nightshift-slider::-webkit-slider-thumb:hover {
+                    transform: scale(1.12);
+                    box-shadow: 0 0 18px rgba(34, 211, 238, 0.9);
+                }
+                .nightshift-slider::-moz-range-thumb {
+                    width: 22px;
+                    height: 22px;
+                    border-radius: 9999px;
+                    background: #22d3ee;
+                    border: 3px solid #0f161a;
+                    box-shadow: 0 0 12px rgba(34, 211, 238, 0.65);
+                    cursor: pointer;
+                    transition: transform 0.15s ease, box-shadow 0.15s ease;
+                }
+                .nightshift-slider::-moz-range-thumb:hover {
+                    transform: scale(1.12);
+                    box-shadow: 0 0 18px rgba(34, 211, 238, 0.9);
+                }
+            </style>
+
+            <div class="nightshift-container p-8 md:p-14 lg:p-16 text-white relative overflow-hidden">
+                <div class="grid grid-cols-12 gap-x-0 gap-y-10 lg:gap-12 items-center relative z-10">
+                    <!-- Left Column: Controls & Explanation -->
+                    <div class="col-span-12 lg:col-span-7 space-y-8">
+                        <div class="space-y-4">
+                            <div class="inline-flex items-center gap-2 bg-cyan-500/10 border border-cyan-400/30 px-3.5 py-1 rounded-full">
+                                <span class="material-symbols-outlined text-xs text-cyan-400">bolt</span>
+                                <span class="font-label text-[10px] font-bold uppercase tracking-widest text-cyan-300">Federated Compute Economics</span>
+                            </div>
+                            <h3 class="font-headline font-bold text-3xl md:text-4xl text-white tracking-tight leading-tight">
+                                The Night-Shift Advantage: Idle-Compute Economics
+                            </h3>
+                            <p class="font-body text-slate-300 text-base leading-relaxed max-w-2xl">
+                                Larger multi-rack deployments often peak during business hours and sit idle overnight. Operators and power hosts can optionally federate unallocated GPU hours onto vetted secondary compute networks — offsetting hardware and electricity costs while keeping business-hours workloads strictly isolated.
+                            </p>
+                        </div>
+
+                        <div class="space-y-7 pt-2">
+                            <!-- Slider 1: Idle Hours -->
+                            <div class="space-y-3">
+                                <div class="flex flex-wrap items-center justify-between gap-2">
+                                    <label for="ns-idle-hours" class="font-label font-semibold text-xs uppercase tracking-widest text-slate-200">
+                                        Daily Unallocated GPU Hours
+                                    </label>
+                                    <span id="ns-hours-display" class="font-headline font-bold text-sm text-cyan-400 bg-cyan-950/60 border border-cyan-400/30 px-3 py-1 rounded-full">
+                                        14 Hours / Day (e.g., 5 PM – 7 AM)
+                                    </span>
+                                </div>
+                                <input
+                                    type="range"
+                                    id="ns-idle-hours"
+                                    class="nightshift-slider"
+                                    min="0"
+                                    max="24"
+                                    step="1"
+                                    value="14"
+                                    aria-label="Daily Unallocated GPU Hours"
+                                />
+                                <div class="flex justify-between font-label text-[11px] uppercase tracking-wider text-slate-400">
+                                    <span>0 hrs (100% Internal)</span>
+                                    <span>12 hrs</span>
+                                    <span>14 hrs (Overnight Default)</span>
+                                    <span>24 hrs</span>
+                                </div>
+                            </div>
+
+                            <!-- Slider 2: Node Size -->
+                            <div class="space-y-3">
+                                <div class="flex flex-wrap items-center justify-between gap-2">
+                                    <label for="ns-node-size" class="font-label font-semibold text-xs uppercase tracking-widest text-slate-200">
+                                        MicroNode Deployment Scale
+                                    </label>
+                                    <span id="ns-node-display" class="font-headline font-bold text-sm text-cyan-400 bg-cyan-950/60 border border-cyan-400/30 px-3 py-1 rounded-full">
+                                        1 Rack (16 GPUs)
+                                    </span>
+                                </div>
+                                <input
+                                    type="range"
+                                    id="ns-node-size"
+                                    class="nightshift-slider"
+                                    min="1"
+                                    max="4"
+                                    step="1"
+                                    value="1"
+                                    aria-label="MicroNode Deployment Scale"
+                                />
+                                <div class="flex justify-between font-label text-[11px] uppercase tracking-wider text-slate-400">
+                                    <span>1 Rack (16 GPUs)</span>
+                                    <span>2 Racks (32 GPUs)</span>
+                                    <span>3 Racks (48 GPUs)</span>
+                                    <span>4 Racks (64 GPUs)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Real-Time Earnings Dashboard -->
+                    <div class="col-span-12 lg:col-span-5">
+                        <div class="nightshift-dashboard p-8 md:p-10 space-y-6">
+                            <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+                                <span class="font-label font-bold text-xs uppercase tracking-widest text-slate-400">
+                                    Real-Time Earnings Dashboard
+                                </span>
+                                <span class="inline-flex items-center gap-1.5 font-label text-[11px] uppercase tracking-wider text-cyan-400">
+                                    <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                                    $0.40 USD / GPU-hr
+                                </span>
+                            </div>
+
+                            <div class="space-y-2 py-2">
+                                <p class="font-label font-semibold text-xs uppercase tracking-widest text-slate-300">
+                                    Projected Monthly Yield
+                                </p>
+                                <div id="ns-monthly-yield" class="font-headline font-extrabold text-4xl sm:text-5xl text-cyan-400 tracking-tight" aria-live="polite">
+                                    $2,688 / month
+                                </div>
+                                <p class="font-label text-xs uppercase tracking-wider text-slate-400 pt-1">
+                                    USD Gross Secondary Market Offset
+                                </p>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-4 pt-2 border-t border-slate-800/90">
+                                <div class="bg-slate-900/70 border border-slate-800 p-4" style="border-radius: 8px;">
+                                    <p class="font-label text-[10px] uppercase tracking-widest text-slate-400 mb-1">Daily Gross</p>
+                                    <p id="ns-daily-yield" class="font-headline font-bold text-lg text-white">$89.60 / day</p>
+                                </div>
+                                <div class="bg-slate-900/70 border border-slate-800 p-4" style="border-radius: 8px;">
+                                    <p class="font-label text-[10px] uppercase tracking-widest text-slate-400 mb-1">Federated Fleet</p>
+                                    <p id="ns-gpu-count" class="font-headline font-bold text-lg text-white">16 GPUs</p>
+                                </div>
+                            </div>
+
+                            <p class="font-body text-xs md:text-sm text-slate-300 leading-relaxed border-t border-slate-800 pt-5">
+                                Federating idle capacity on vetted compute networks can offset local hardware and power costs for multi-rack hosts while preserving isolated local execution during operating hours.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <script>
+                (function () {
+                    const idleSlider = document.getElementById('ns-idle-hours');
+                    const nodeSlider = document.getElementById('ns-node-size');
+                    const hoursDisplay = document.getElementById('ns-hours-display');
+                    const nodeDisplay = document.getElementById('ns-node-display');
+                    const monthlyYieldEl = document.getElementById('ns-monthly-yield');
+                    const dailyYieldEl = document.getElementById('ns-daily-yield');
+                    const gpuCountEl = document.getElementById('ns-gpu-count');
+
+                    if (!idleSlider || !nodeSlider) return;
+
+                    const GPUS_PER_RACK = 16;
+                    const RATE_PER_GPU_HOUR = 0.40;
+                    const DAYS_PER_MONTH = 30;
+
+                    function updateTrackFill(slider) {
+                        const min = parseFloat(slider.min) || 0;
+                        const max = parseFloat(slider.max) || 100;
+                        const val = parseFloat(slider.value) || 0;
+                        const pct = ((val - min) / (max - min)) * 100;
+                        slider.style.background = `linear-gradient(to right, #06b6d4 0%, #22d3ee ${pct}%, #2b3940 ${pct}%, #2b3940 100%)`;
+                    }
+
+                    function recalculateNightShift() {
+                        const idleHours = parseInt(idleSlider.value, 10) || 0;
+                        const nodeRacks = parseInt(nodeSlider.value, 10) || 1;
+                        const totalGpus = nodeRacks * GPUS_PER_RACK;
+
+                        const dailyGross = idleHours * totalGpus * RATE_PER_GPU_HOUR;
+                        const monthlyGross = dailyGross * DAYS_PER_MONTH;
+
+                        if (hoursDisplay) {
+                            hoursDisplay.textContent = idleHours === 14
+                                ? '14 Hours / Day (e.g., 5 PM – 7 AM)'
+                                : `${idleHours} ${idleHours === 1 ? 'Hour' : 'Hours'} / Day`;
+                        }
+                        if (nodeDisplay) {
+                            nodeDisplay.textContent = `${nodeRacks} ${nodeRacks === 1 ? 'Rack' : 'Racks'} (${totalGpus} GPUs)`;
+                        }
+
+                        const monthlyFormatted = new Intl.NumberFormat('en-US', {
+                            style: 'currency',
+                            currency: 'USD',
+                            minimumFractionDigits: monthlyGross % 1 === 0 ? 0 : 2,
+                            maximumFractionDigits: 2
+                        }).format(monthlyGross);
+
+                        const dailyFormatted = new Intl.NumberFormat('en-US', {
+                            style: 'currency',
+                            currency: 'USD',
+                            minimumFractionDigits: 2,
+                            maximumFractionDigits: 2
+                        }).format(dailyGross);
+
+                        if (monthlyYieldEl) {
+                            monthlyYieldEl.textContent = `${monthlyFormatted} / month`;
+                        }
+                        if (dailyYieldEl) {
+                            dailyYieldEl.textContent = `${dailyFormatted} / day`;
+                        }
+                        if (gpuCountEl) {
+                            gpuCountEl.textContent = `${totalGpus} GPUs`;
+                        }
+
+                        updateTrackFill(idleSlider);
+                        updateTrackFill(nodeSlider);
+                    }
+
+                    idleSlider.addEventListener('input', recalculateNightShift);
+                    nodeSlider.addEventListener('input', recalculateNightShift);
+
+                    recalculateNightShift();
+                })();
+            </script>
+        </section>
+
+        <!-- 4. Power Site & Investor CTA Band -->
+        <section class="py-16 md:py-20 px-6 md:px-12 bg-surface border-b border-outline-variant/15">
+            <div class="bg-surface-container-low border border-outline-variant/20 p-8 md:p-12 grid grid-cols-12 gap-y-6 lg:gap-8 items-center">
+                <div class="col-span-12 lg:col-span-7 space-y-3">
+                    <p class="font-label font-bold text-xs uppercase tracking-widest text-primary">For Landowners, IPPs &amp; Power Hosts</p>
+                    <h2 class="font-headline font-bold text-2xl md:text-4xl tracking-tight text-on-background">
+                        Have an Energized 1–10 MW Industrial Site?
+                    </h2>
+                    <p class="font-body text-base text-on-surface-variant leading-relaxed">
+                        Run our 5-step speed-to-power screening for energized transformers, carrier fiber, and dry-cooler pad readiness, or review our corporate and capital-efficient model on the Investors page.
+                    </p>
+                </div>
+                <div class="col-span-12 lg:col-span-5 flex flex-col sm:flex-row lg:justify-end gap-3">
+                    <a href="/site-assessment?track=power"
+                        class="inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-7 py-4 font-label font-semibold uppercase tracking-widest text-xs hover:bg-on-background transition-colors duration-300 text-center">
+                        <span>Submit an Energized Power Site</span>
+                        <span aria-hidden="true">→</span>
+                    </a>
+                    <a href="/investors"
+                        class="inline-flex items-center justify-center gap-2 border border-on-background text-on-background px-6 py-4 font-label font-semibold uppercase tracking-widest text-xs hover:bg-on-background hover:text-surface transition-colors duration-300 text-center">
+                        <span>Investors</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Subscription Section -->
+        <section id="newsletter" class="py-16 md:py-20 px-6 md:px-12 bg-surface-container-lowest border-b border-outline-variant/15">
+            <div class="bg-on-background text-surface p-8 md:p-14 border border-outline-variant/20 relative overflow-hidden">
+                <div class="grid grid-cols-12 gap-x-0 gap-y-8 lg:gap-10 items-center relative z-10">
+                    <div class="col-span-12 lg:col-span-6 space-y-4">
+                        <div class="inline-flex items-center gap-2 bg-primary/20 border border-primary/40 px-3 py-1">
+                            <span class="material-symbols-outlined text-xs text-primary-container">newspaper</span>
+                            <span class="font-label text-[10px] font-bold uppercase tracking-widest text-surface">Megawatt Weekly — Market Signals &amp; Shareholder Dispatches</span>
+                        </div>
+                        <h3 class="font-headline font-bold text-2xl md:text-4xl text-surface tracking-tight leading-tight">
+                            Subscribe to Megawatt Weekly &amp; Investor Communications
+                        </h3>
+                        <p class="font-body text-surface/80 text-sm md:text-base leading-relaxed max-w-xl">
+                            Our Market Signals briefings are published through <a href="https://megawattweekly.com" target="_blank" rel="noopener noreferrer" class="text-white font-semibold underline hover:text-primary-container transition-colors">MegawattWeekly.com</a> alongside official Ocean Falls shareholder updates and corporate communications. Sign up below to receive every issue by email.
+                        </p>
+                    </div>
+                    <div class="col-span-12 lg:col-span-6">
+                        <form id="newsletter-form" data-newsletter-form data-source="infrastructure-newsletter" class="bg-surface text-on-surface p-6 md:p-9 border border-outline-variant/20 shadow-lg space-y-4">
+                            <div>
+                                <label for="newsletter-email" class="block font-label font-semibold text-xs uppercase tracking-widest text-primary mb-2">
+                                    Email Address
+                                </label>
+                                <input type="email" id="newsletter-email" name="email" required
+                                    class="w-full bg-surface-container-low border border-outline-variant/30 px-4 py-3.5 font-body text-sm text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary rounded-none transition-colors"
+                                    placeholder="name@company.com" />
+                            </div>
+                            <button type="submit" id="newsletter-submit-btn"
+                                class="w-full bg-primary text-on-primary py-4 px-6 font-label font-semibold uppercase tracking-widest text-xs hover:bg-on-background transition-colors duration-300 shadow-sm flex items-center justify-center gap-2">
+                                <span>Subscribe to Megawatt Weekly</span>
+                                <span class="material-symbols-outlined text-sm">mail</span>
+                            </button>
+                            <div id="newsletter-feedback" data-newsletter-feedback class="hidden pt-2 text-xs font-body leading-relaxed"></div>
+                            <p class="font-body text-[11px] text-on-surface-variant/75 leading-relaxed">
+                                Receive Market Signals and official investor communications by email, or read online at <a href="https://megawattweekly.com" target="_blank" rel="noopener noreferrer" class="font-semibold text-primary hover:underline">megawattweekly.com</a>. Unsubscribe anytime.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-low w-full border-t border-outline-variant/15">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-6 md:px-12 py-16 w-full max-w-full items-start">
+            <div class="space-y-6">
+                <div class="font-headline font-bold text-lg text-on-background">
+                    Ocean Falls
+                </div>
+                <p class="font-body text-xs leading-relaxed tracking-wide uppercase text-on-surface-variant">
+                    &copy; 2026 Ocean Falls Technology Corp. All rights reserved.
+                </p>
+                <p class="font-body text-xs leading-relaxed text-on-surface-variant/75">
+                    Insurance products and advisory services are provided by Ocean Falls Insurance Services Limited.
+                </p>
+                <p class="font-body text-sm leading-relaxed text-on-surface-variant flex items-center gap-2">
+                    <svg class="w-4 h-4 text-primary" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                        stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-2.896-1.596-5.48-4.18-7.076-7.076l1.293-.97c.362-.271.527-.733.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                    </svg>
+                    <a href="tel:+17789065933" class="hover:text-primary transition-colors">+1 778-906-5933</a>
+                </p>
+                <p class="font-body text-xs leading-relaxed tracking-wide text-on-surface-variant">
+                    Powered by <a href="https://kevinday.ai" target="_blank" rel="noopener noreferrer"
+                        class="hover:text-primary transition-colors hover:underline">KevinDay.ai</a>
+                </p>
+            </div>
+            <div class="flex items-center gap-5 md:justify-center">
+                <a href="https://www.facebook.com/oceanfallstechnology/" target="_blank" rel="noopener noreferrer"
+                    class="text-on-surface-variant hover:text-primary transition-colors" aria-label="Facebook">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                    </svg>
+                </a>
+                <a href="https://www.instagram.com/oceanfallsblockchain/" target="_blank" rel="noopener noreferrer"
+                    class="text-on-surface-variant hover:text-primary transition-colors" aria-label="Instagram">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                    </svg>
+                </a>
+                <a href="https://x.com/ocean_falls/" target="_blank" rel="noopener noreferrer"
+                    class="text-on-surface-variant hover:text-primary transition-colors" aria-label="X (Twitter)">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/company/oceanfalls/" target="_blank" rel="noopener noreferrer"
+                    class="text-on-surface-variant hover:text-primary transition-colors" aria-label="LinkedIn">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                    </svg>
+                </a>
+            </div>
+            <div class="flex flex-col gap-3 md:items-end">
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-primary font-semibold hover:text-primary transition-colors hover:underline"
+                    href="/infrastructure">Infrastructure</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-on-background hover:text-primary transition-colors hover:underline"
+                    href="/map">Datacentres Map</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-on-background hover:text-primary transition-colors hover:underline"
+                    href="/site-assessment">Site Assessment</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-on-background hover:text-primary transition-colors hover:underline"
+                    href="/#signals">Market Signals</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-on-background hover:text-primary transition-colors hover:underline"
+                    href="/investors">Investors</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-on-background hover:text-primary transition-colors hover:underline"
+                    href="/legal-notice">Legal Notice</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-on-background hover:text-primary transition-colors hover:underline"
+                    href="/privacy-policy">Privacy Policy</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-on-background hover:text-primary transition-colors hover:underline"
+                    href="#newsletter">Newsletter</a>
+                <a class="font-body text-xs leading-relaxed tracking-wide uppercase text-on-background hover:text-primary transition-colors hover:underline"
+                    href="/#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+    <script src="/market-signals.js"></script>
+</body>
+
+</html>
