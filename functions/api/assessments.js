@@ -7,10 +7,29 @@ export async function onRequestPost(context) {
     // 1. Ensure database is initialized
     await ensureSchema(db);
     
-    // 2. Parse request payload
+    // 2. Parse & validate request payload
     const body = await context.request.json();
-    const track = body.assessment_track === "micronode" ? "micronode" : "industrial";
-    body.assessment_track = track;
+    if (!body || typeof body !== "object" || Array.isArray(body)) {
+      return jsonError("Invalid request payload.", 400);
+    }
+
+    // Bot / honeypot / instant-submit checks
+    if (typeof body.hp_website === "string" && body.hp_website.trim().length > 0) {
+      return jsonError("Submission rejected.", 400);
+    }
+    if (typeof body.form_elapsed_ms === "number" && body.form_elapsed_ms < 1500) {
+      return jsonError("Submission too fast. Please try again.", 400);
+    }
+
+    if (body.assessment_track !== "micronode" && body.assessment_track !== "industrial") {
+      return jsonError("Missing or invalid assessment_track.", 400);
+    }
+    const track = body.assessment_track;
+
+    const validationError = validateAssessmentPayload(body, track);
+    if (validationError) {
+      return jsonError(validationError, 400);
+    }
     
     // 3. Compute Assessment according to selected track
     const result = track === "micronode"
@@ -40,6 +59,50 @@ export async function onRequestPost(context) {
       headers: { "Content-Type": "application/json" }
     });
   }
+}
+
+function jsonError(message, status = 400) {
+  return new Response(JSON.stringify({ success: false, message }), {
+    status,
+    headers: { "Content-Type": "application/json" }
+  });
+}
+
+function hasMeaningfulText(value, minLetters = 2) {
+  if (typeof value !== "string") return false;
+  const trimmed = value.trim();
+  if (trimmed.length < minLetters) return false;
+  const letters = trimmed.match(/[a-zA-Z]/g);
+  return Array.isArray(letters) && letters.length >= minLetters;
+}
+
+function validateAssessmentPayload(body, track) {
+  if (track === "industrial") {
+    const name = body.property_name || body.site_name || "";
+    const city = body.city || "";
+    if (!hasMeaningfulText(name, 2)) {
+      return "Please provide a valid property or site name.";
+    }
+    if (!hasMeaningfulText(city, 2)) {
+      return "Please provide a valid city or municipality.";
+    }
+    if (!hasMeaningfulText(body.site_classification || "", 2) && !hasMeaningfulText(body.capacity_band || "", 2)) {
+      return "Please select a site classification or power capacity.";
+    }
+    return null;
+  }
+
+  // MicroNode track
+  if (!hasMeaningfulText(body.mn_org_type || "", 2)) {
+    return "Please select a valid organization type.";
+  }
+  if (body.mn_org_name && !hasMeaningfulText(body.mn_org_name, 2)) {
+    return "Please provide a valid organization or facility name.";
+  }
+  if (body.mn_city && !hasMeaningfulText(body.mn_city, 2)) {
+    return "Please provide a valid city or municipality.";
+  }
+  return null;
 }
 
 // ============================================================================
