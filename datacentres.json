@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-20",
   "facilities": [
     {
       "id": "national:ieso:3019",
@@ -1069,11 +1069,11 @@
       "site_type": "ai_datacentre",
       "developer": "Keel Infrastructure (formerly Bitfarms)",
       "noise_radius_m": 1239,
-      "notes": "Proposed ~96 MW HPC/AI campus at 290 Rue Léger — consolidates existing electricity from three Keel (formerly Bitfarms) crypto-mining sites rather than requesting new Hydro capacity. ~16,400 m² wooded industrial site near Orford substation; conditional municipal land sale approved (~$2.2M); Quebec electricity transfer under review. Closed-loop cooling proposed. Residential areas within ~1 km. Community opposition: sherbrookerefuse.ca. Nov 4, 2026: Sherbrooke's mayor deferred a proposed data centre moratorium; a petition opposing the land sale has passed 12,000 signatures (https://www.cbc.ca/news/canada/montreal/data-centre-moratorium-sherbrooke-que-9.7408805). Nov. 10, 2026: the petition demanding an environmental impact study and public consultation has reached 12,270 signatures, and Keel's planned open house was postponed to Nov. 25 (https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675).",
+      "notes": "Proposed ~96 MW HPC/AI campus at 290 Rue Léger — consolidates existing electricity from three Keel (formerly Bitfarms) crypto-mining sites rather than requesting new Hydro capacity. ~16,400 m² wooded industrial site near Orford substation; conditional municipal land sale approved (~$2.2M); Quebec electricity transfer under review. Closed-loop cooling proposed. Residential areas within ~1 km. Community opposition: sherbrookerefuse.ca. Nov 4, 2026: Sherbrooke's mayor deferred a proposed data centre moratorium; a petition opposing the land sale has passed 12,000 signatures (https://www.cbc.ca/news/canada/montreal/data-centre-moratorium-sherbrooke-que-9.7408805). Nov. 10, 2026: the petition demanding an environmental impact study and public consultation has reached 12,270 signatures, and Keel's planned open house was postponed to Nov. 25 (https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675). Dec. 16, 2026: Sherbrooke city councillors moved to impose a data centre moratorium while revising approval criteria; Backbone Hosting Solutions (Keel Infrastructure's Canadian subsidiary) would be excluded due to July electricity agreements but remains subject to Bylaw 1206 conditional-use review (https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke).",
       "source_url": "https://fairandfurious.substack.com/p/sherbrookes-mega-data-centre-what",
       "ai_tag": 1,
       "is_visible": 1,
-      "last_verified": "2026-11-15"
+      "last_verified": "2026-12-20"
     },
     {
       "id": "strathroy-ontario:site-1",
@@ -1456,10 +1456,11 @@
       "site_type": "ai_datacentre",
       "developer": "Emerald Energy Technologies Corp. / Tourmaline Oil Corp.",
       "noise_radius_m": 3857,
-      "notes": "Emerald Energy Technologies, a Tourmaline subsidiary, proposes a phased gas-powered data centre on Crown land beside the Banshee Gas Plant, about 40 km southwest of Edson. The developer's full-build concept lists up to 7.1 million square feet, a 30-year operating life, and estimated county property taxes of $52.39 million in 2032.",
-      "source_url": "https://albertadatacentrewatch.ca/?project=malachite-one#project-map",
+      "notes": "Emerald Energy Technologies, a Tourmaline subsidiary, proposes a phased gas-powered data centre on Crown land beside the Banshee Gas Plant, about 40 km southwest of Edson. The developer's full-build concept lists up to 7.1 million square feet, a 30-year operating life, and estimated county property taxes of $52.39 million in 2032. Dec. 17, 2026: Yellowhead County Municipal Planning Commission approved Development Permit D26-146 for Phase 1 (615 MW Data Processing Centre); subsequent phases require separate permits; Tourmaline is working exclusively with Stream Data Centers (https://www.yhcounty.ca/county-office/public-notices-alerts/post/development-permit-d26-146-approval).",
+      "source_url": "https://www.yhcounty.ca/county-office/public-notices-alerts/post/development-permit-d26-146-approval",
       "ai_tag": 1,
-      "is_visible": 1
+      "is_visible": 1,
+      "last_verified": "2026-12-20"
     },
     {
       "id": "of-dc-mtkiv9dr-l5o1",
