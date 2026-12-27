@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-27",
   "signals": [
     {
       "theme": "Enterprise Edge & Sovereign AI",
@@ -46,6 +46,46 @@
       "pinned": true
     },
     {
+      "theme": "Community & Environmental Backlash",
+      "date": "2026-12-26",
+      "dateDisplay": "December 2026",
+      "outlet": "CBC News / The Canadian Press",
+      "headline": "Seven Ontario moratoriums later, local data centre pauses are testing the province's AI push",
+      "theFact": "The Canadian Press reported on Dec. 26, 2026 that seven local moratoriums have now passed in Ontario, culminating in Toronto's vote earlier this month to pause new large data centres, and that about seven in 10 Ontarians polled by the Angus Reid Institute want governments to limit data centre construction. Mississauga is set to defend its one-year moratorium, which sets a 10-megawatt limit on new builds, against challenges before the Ontario Land Tribunal, with a first hearing set for next month.",
+      "oceanFallsAngle": "As Ontario towns freeze large campuses and Mississauga draws its line at 10 MW, Ocean Falls' sub-10 MW brownfield sites and on-premise MicroNode deployments fit under the limits communities are writing into local rules.",
+      "url": "https://www.cbc.ca/news/canada/toronto/local-moratoriums-testing-data-centre-push-9.7475026"
+    },
+    {
+      "theme": "Enterprise Edge & Sovereign AI",
+      "date": "2026-12-24",
+      "dateDisplay": "December 2026",
+      "outlet": "GlobeNewswire / GoodVision AI",
+      "headline": "GoodVision AI plans modular inference factories at sites that already have power connections",
+      "theFact": "On Dec. 24, 2026, GoodVision AI (NASDAQ: GVAI) said it plans to work with local infrastructure operators to build a distributed network of Modular AI Factories at sites that already have power connections, adding prefabricated modules that combine GPU clusters with power and cooling equipment in stages as local supply and demand allow. The company aims to bring some AI inference capacity closer to customers, with a nearby facility handling time-sensitive requests.",
+      "oceanFallsAngle": "Putting modular inference where a power connection already exists is the same brownfield logic behind Ocean Falls' sub-10 MW sites, which avoid waiting on new large-load grid allocations.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/25/3427370/0/en/goodvision-ai-plans-a-network-of-modular-ai-factories-at-sites-with-existing-power-connections.html"
+    },
+    {
+      "theme": "Enterprise Edge & Sovereign AI",
+      "date": "2026-12-22",
+      "dateDisplay": "December 2026",
+      "outlet": "The Next Web",
+      "headline": "AutoInference launches TokCAN so customers can run frontier AI on GPUs located in Canada",
+      "theFact": "On Dec. 22, 2026, Toronto startup AutoInference launched TokCAN, a sovereign Canadian token factory that gives businesses, researchers and public institutions API access to frontier-class open-source models served by a Canadian company on GPUs located entirely in Canada. AutoInference says prompts and outputs are not stored once a request completes and are never used to train models.",
+      "oceanFallsAngle": "Canadian buyers asking for inference that stays in Canada, on Canadian-operated GPUs, are the demand Ocean Falls is building for with local, on-premise MicroNode compute rather than infrastructure outside the country.",
+      "url": "https://thenextweb.com/news/autoinference-tokcan-sovereign-canadian-token-factory"
+    },
+    {
+      "theme": "Digital Infrastructure Risk & Insurance",
+      "date": "2026-12-21",
+      "dateDisplay": "December 2026",
+      "outlet": "Qorus / AXA XL",
+      "headline": "AXA XL says data centres create a \"poly-exposure\" that piles up risk across sites and insurance lines",
+      "theFact": "On Dec. 21, 2026, AXA XL Global Chief Underwriting Officer Jeanmarie Giordano wrote that a data centre is not simply a property, construction, cyber or energy risk, but can be all of these at once. She said their scale, cost and complexity can create significant concentrations of value and accumulation of risk across individual sites, geographies and product lines.",
+      "oceanFallsAngle": "Spreading inference across smaller sub-10 MW sites, backed by Ocean Falls' captive program, reduces the single-site accumulation that AXA XL says large data centres concentrate.",
+      "url": "https://www.qorusglobal.com/content/31909-data-center-risks-understanding-poly-exposure"
+    },
+    {
       "theme": "Digital Infrastructure Risk & Insurance",
       "date": "2026-12-18",
       "dateDisplay": "December 2026",
@@ -64,46 +104,6 @@
       "theFact": "A Float analysis of more than 10,000 Canadian businesses cited by Digital Journal on Dec. 16 found that 71% of companies buying AI had at least one month where their bill jumped more than 50% under token-based pricing. Lenovo Canada leaders John Barkla and Colin McIsaac noted that an owned eight-GPU server running 24/7 pays for itself in about 13 months versus a three-year cloud commitment—and beats renting over five years at 5.3 hours of daily use—though mid-market firms often lack the staff to run on-premise hardware.",
       "oceanFallsAngle": "Volatile cloud token bills are pushing Canadian organizations toward local inference, and Ocean Falls' managed on-premise MicroNodes close the exact operations gap mid-market teams cannot staff themselves.",
       "url": "https://www.digitaljournal.com/article/token-bills-are-pushing-ai-work-onto-servers-companies-own/"
-    },
-    {
-      "theme": "Community & Environmental Backlash",
-      "date": "2026-12-16",
-      "dateDisplay": "December 2026",
-      "outlet": "Radio-Canada",
-      "headline": "Sherbrooke councillors move to impose a data centre moratorium after backlash to a 96 MW campus",
-      "theFact": "Following citizen opposition to Backbone Hosting Solutions' (Keel Infrastructure's Canadian subsidiary) proposed megaproject, Sherbrooke, Quebec city councillors voted on Dec. 16 to launch a moratorium on new data centre projects while the city rewrites its approval criteria. Three proposals with July power agreements—including Backbone's site, Hébergement ASCI Canada's 6 MW project, and a 20 MW CentHill-linked project at a former shoe factory—would be grandfathered, though still bound by strict water, noise, and heat rules under Bylaw 1206.",
-      "oceanFallsAngle": "Municipal moratoriums are spreading from Ontario into Quebec as residents push back against hyperscale campuses, showing why sub-10 MW brownfield conversions and quiet on-premise MicroNodes face far less community resistance.",
-      "url": "https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke"
-    },
-    {
-      "theme": "Utility Interconnect Bottlenecks",
-      "date": "2026-12-11",
-      "dateDisplay": "December 2026",
-      "outlet": "AESO",
-      "headline": "Alberta cuts its large data centre threshold from 75 MW to 20 MW after 1,400 MW of sub-75 MW requests pile up",
-      "theFact": "Effective Dec. 11, 2026, the Alberta Electric System Operator (AESO) lowered its large data centre regulatory threshold from 75 MW to 20 MW after more than 1,400 MW of sub-75 MW applications entered its connection queue—including developers sizing projects at 74.9 MW to avoid regulation. AESO also warned it is evaluating whether to cut the threshold further to 10 MW or impose a capped connection queue for smaller facilities.",
-      "oceanFallsAngle": "As provincial grid operators tighten allocation rules down toward 10 MW, Ocean Falls' sub-10 MW brownfield sites and on-premise MicroNodes stay outside the large-load bottleneck.",
-      "url": "https://aeso.ca/grid/connecting-to-the-grid/large-load-projects/large-load-integration-phase-2a-byog-update-and-connection-process-changes/"
-    },
-    {
-      "theme": "Enterprise Edge & Sovereign AI",
-      "date": "2026-12-07",
-      "dateDisplay": "December 2026",
-      "outlet": "DataCenterNews Canada",
-      "headline": "Toronto startup Corsantic launches on-premises micro AI data centres for healthcare and defence",
-      "theFact": "Toronto-founded startup Corsantic announced on Dec. 7 that it is rolling out compact, on-premises micro AI data centres configured to run open-weight models directly inside customer facilities rather than remote clouds. Co-founders Sparsh Sethi and Moksh Trehan are targeting healthcare, defence technology, and computer vision teams where privacy, data residency, and operational control restrict public-cloud use.",
-      "oceanFallsAngle": "Rising Canadian demand for compact, on-premise AI deployments in regulated sectors validates the sovereign-edge shift that Ocean Falls serves with managed MicroNodes and sub-10 MW B.C. brownfield capacity.",
-      "url": "https://datacenternews.ca/story/corsantic-launches-on-premises-micro-ai-data-centres"
-    },
-    {
-      "theme": "Community & Environmental Backlash",
-      "date": "2026-12-10",
-      "dateDisplay": "December 2026",
-      "outlet": "CBC News",
-      "headline": "Toronto freezes hyperscale data centres for a year but leaves room for smaller sites",
-      "theFact": "Toronto city council voted 22-2 on Dec. 10 for an interim control bylaw that pauses proposed 'hyperscale' data centre developments and expansions of 5,000 square metres or more for one year, extendable to two, while the city studies noise, water, grid and air-quality impacts. The bylaw still allows smaller-scale data centres and those tied to public utility, hospital and post-secondary spaces, and it follows similar freezes in Mississauga and Oakville.",
-      "oceanFallsAngle": "When Canada's largest city carves out smaller and institution-linked sites from its freeze, sub-10 MW brownfield and on-premise MicroNodes are the kind of compute that can still get built.",
-      "url": "https://www.cbc.ca/news/canada/toronto/toronto-city-council-data-centre-freeze-9.7456684"
     }
   ]
 }
