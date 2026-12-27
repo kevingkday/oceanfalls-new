@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-27",
   "facilities": [
     {
       "id": "national:ieso:3019",
@@ -397,10 +397,11 @@
       "site_type": "ai_datacentre",
       "developer": "O'Leary Digital Limited",
       "noise_radius_m": 4000,
-      "notes": "A proposed off-grid AI data centre industrial park south of Grande Prairie. O'Leary Digital now describes a Phase 1 build of up to ten approximately 100 MW data centre facilities supported by up to 2 GW of on-site power.",
+      "notes": "A proposed off-grid AI data centre industrial park south of Grande Prairie. O'Leary Digital now describes a Phase 1 build of up to ten approximately 100 MW data centre facilities supported by up to 2 GW of on-site power. Dec. 21, 2026: O'Leary Digital filed AUC application 31103-A001 for 9,166 MW of natural gas generation covering all four phases of Wonder Valley, with 1,078 MW of emergency diesel backup and 5,500 MW of computing load; the power plant remains under review (Alberta Data Centre Watch weekly, Dec. 23, 2026: https://albertadatacentrewatch.ca/weekly/).",
       "source_url": "https://albertadatacentrewatch.ca/projects/wonder-valley-ai-data-centre-park/",
       "ai_tag": 1,
-      "is_visible": 1
+      "is_visible": 1,
+      "last_verified": "2026-12-27"
     },
     {
       "id": "national:ieso:3002",
@@ -917,10 +918,11 @@
       "site_type": "ai_datacentre",
       "developer": "Bell Canada",
       "noise_radius_m": 2191,
-      "notes": "Bell AI Fabric — 300 MW purpose-built AI data centre on ~160 acres in RM of Sherwood, adjacent to SaskPower's Regina South switching infrastructure. Rezoning approved Feb 2026; provincial announcement 16 Mar 2026; construction underway spring 2026. Pin on Park Street corridor south of Regina — exact campus footprint not yet public.",
+      "notes": "Bell AI Fabric — 300 MW purpose-built AI data centre on ~160 acres in RM of Sherwood, adjacent to SaskPower's Regina South switching infrastructure. Rezoning approved Feb 2026; provincial announcement 16 Mar 2026; construction underway spring 2026. Pin on Park Street corridor south of Regina — exact campus footprint not yet public. Dec. 23, 2026 (Regina Leader-Post via Yahoo News): as of Nov. 27, Bell owns 1,052 acres south of Regina, including 892.7 additional acres approved by the Farm Land Security Board on Nov. 12 for the expansion; land titles put the property value at about $31.5 million (https://ca.news.yahoo.com/bell-canada-completes-30m-land-120000871.html).",
       "source_url": "https://www.cbc.ca/news/canada/saskatchewan/ai-data-rm-of-sherwood-9.7130417",
       "ai_tag": 1,
-      "is_visible": 1
+      "is_visible": 1,
+      "last_verified": "2026-12-27"
     },
     {
       "id": "national:watchlist:adcw:estruxture-cal3",
@@ -1069,11 +1071,11 @@
       "site_type": "ai_datacentre",
       "developer": "Keel Infrastructure (formerly Bitfarms)",
       "noise_radius_m": 1239,
-      "notes": "Proposed ~96 MW HPC/AI campus at 290 Rue Léger — consolidates existing electricity from three Keel (formerly Bitfarms) crypto-mining sites rather than requesting new Hydro capacity. ~16,400 m² wooded industrial site near Orford substation; conditional municipal land sale approved (~$2.2M); Quebec electricity transfer under review. Closed-loop cooling proposed. Residential areas within ~1 km. Community opposition: sherbrookerefuse.ca. Nov 4, 2026: Sherbrooke's mayor deferred a proposed data centre moratorium; a petition opposing the land sale has passed 12,000 signatures (https://www.cbc.ca/news/canada/montreal/data-centre-moratorium-sherbrooke-que-9.7408805). Nov. 10, 2026: the petition demanding an environmental impact study and public consultation has reached 12,270 signatures, and Keel's planned open house was postponed to Nov. 25 (https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675). Dec. 16, 2026: Sherbrooke city councillors moved to impose a data centre moratorium while revising approval criteria; Backbone Hosting Solutions (Keel Infrastructure's Canadian subsidiary) would be excluded due to July electricity agreements but remains subject to Bylaw 1206 conditional-use review (https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke).",
+      "notes": "Proposed ~96 MW HPC/AI campus at 290 Rue Léger — consolidates existing electricity from three Keel (formerly Bitfarms) crypto-mining sites rather than requesting new Hydro capacity. ~16,400 m² wooded industrial site near Orford substation; conditional municipal land sale approved (~$2.2M); Quebec electricity transfer under review. Closed-loop cooling proposed. Residential areas within ~1 km. Community opposition: sherbrookerefuse.ca. Nov 4, 2026: Sherbrooke's mayor deferred a proposed data centre moratorium; a petition opposing the land sale has passed 12,000 signatures (https://www.cbc.ca/news/canada/montreal/data-centre-moratorium-sherbrooke-que-9.7408805). Nov. 10, 2026: the petition demanding an environmental impact study and public consultation has reached 12,270 signatures, and Keel's planned open house was postponed to Nov. 25 (https://www.cbc.ca/news/canada/montreal/data-centres-quebec-calls-for-moratorium-9.7412675). Dec. 16, 2026: Sherbrooke city councillors moved to impose a data centre moratorium while revising approval criteria; Backbone Hosting Solutions (Keel Infrastructure's Canadian subsidiary) would be excluded due to July electricity agreements but remains subject to Bylaw 1206 conditional-use review (https://ici.radio-canada.ca/article/info/2307725/moratoire-centre-donnees-megacentre-sherbrooke). Dec. 18, 2026: Backbone Hosting Solutions, Keel Infrastructure's Canadian subsidiary, formally filed its 96 MW data centre project with the City of Sherbrooke for conditional-use review; the city has no fixed deadline to study the file (https://ici.radio-canada.ca/article/info/2308500/keel-infrastructure-projet-megacentre-donnees-sherbrooke).",
       "source_url": "https://fairandfurious.substack.com/p/sherbrookes-mega-data-centre-what",
       "ai_tag": 1,
       "is_visible": 1,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "id": "strathroy-ontario:site-1",
@@ -1456,11 +1458,11 @@
       "site_type": "ai_datacentre",
       "developer": "Emerald Energy Technologies Corp. / Tourmaline Oil Corp.",
       "noise_radius_m": 3857,
-      "notes": "Emerald Energy Technologies, a Tourmaline subsidiary, proposes a phased gas-powered data centre on Crown land beside the Banshee Gas Plant, about 40 km southwest of Edson. The developer's full-build concept lists up to 7.1 million square feet, a 30-year operating life, and estimated county property taxes of $52.39 million in 2032. Dec. 17, 2026: Yellowhead County Municipal Planning Commission approved Development Permit D26-146 for Phase 1 (615 MW Data Processing Centre); subsequent phases require separate permits; Tourmaline is working exclusively with Stream Data Centers (https://www.yhcounty.ca/county-office/public-notices-alerts/post/development-permit-d26-146-approval).",
+      "notes": "Emerald Energy Technologies, a Tourmaline subsidiary, proposes a phased gas-powered data centre on Crown land beside the Banshee Gas Plant, about 40 km southwest of Edson. The developer's full-build concept lists up to 7.1 million square feet, a 30-year operating life, and estimated county property taxes of $52.39 million in 2032. Dec. 17, 2026: Yellowhead County Municipal Planning Commission approved Development Permit D26-146 for Phase 1 (615 MW Data Processing Centre); subsequent phases require separate permits; Tourmaline is working exclusively with Stream Data Centers (https://www.yhcounty.ca/county-office/public-notices-alerts/post/development-permit-d26-146-approval). Dec. 21, 2026 (CBC): the Phase 1 development permit was approved despite resident pushback, including water concerns; the cooling system would need 625 cubic metres of water recirculating in a sealed loop, and the power plant would use up to 2,500 cubic metres of water a day. Parts of the proposal still need provincial approval (https://www.cbc.ca/news/canada/edmonton/west-central-alberta-data-centre-permit-approved-county-council-9.7467994).",
       "source_url": "https://www.yhcounty.ca/county-office/public-notices-alerts/post/development-permit-d26-146-approval",
       "ai_tag": 1,
       "is_visible": 1,
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "id": "of-dc-mtkiv9dr-l5o1",
@@ -1495,12 +1497,12 @@
       "site_type": "ai_datacentre",
       "developer": "EverWind Fuels",
       "noise_radius_m": null,
-      "notes": "At EverWind's existing Point Tupper industrial site, just outside Port Hawkesbury, Richmond County, Cape Breton. Anthropic has leased phase 1 for at least 20 years to power Claude models. Pre-construction: land clearing is under way, with foundations planned before winter (CBC, Oct 16, 2026). EverWind is raising about $8B for the campus plus $2B for four onshore wind farms. Grid supply comes first from existing provincial generation, and EverWind and Anthropic will pay for required grid upgrades. Closed-loop cooling uses about 100,000 L/day in phase 1, drawn from Landrie Lake.",
+      "notes": "At EverWind's existing Point Tupper industrial site, just outside Port Hawkesbury, Richmond County, Cape Breton. Anthropic has leased phase 1 for at least 20 years to power Claude models. Pre-construction: land clearing is under way, with foundations planned before winter (CBC, Oct 16, 2026). EverWind is raising about $8B for the campus plus $2B for four onshore wind farms. Grid supply comes first from existing provincial generation, and EverWind and Anthropic will pay for required grid upgrades. Closed-loop cooling uses about 100,000 L/day in phase 1, drawn from Landrie Lake. Dec. 22, 2026: Nova Scotia's Department of Environment and Climate Change issued an industrial approval for Phase 1, a 95 MW data centre, and approved 14 diesel generators totalling 42 MW for backup, with enforceable conditions on air, noise and water use (https://www.halifaxexaminer.ca/province-house-2/merry-christmas-mr-vichie-point-tupper-data-centre-receives-green-light-from-n-s-government/ ; https://www.ctvnews.ca/atlantic/nova-scotia/article/nova-scotia-approves-everwinds-backup-power-plan-at-its-10-billion-ai-data-centre/).",
       "source_url": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotia-to-host-massive-data-centre-to-power-anthropic-s-ai-assistant-claude-9.7383129",
       "ai_tag": 1,
       "is_visible": 1,
-      "interconnect_status": "Subject to provincial system studies and approvals before grid connection. EverWind says it has been assured there is capacity for phase 1, and EverWind and Anthropic will pay for any required upgrades.",
-      "last_verified": "2026-11-22"
+      "interconnect_status": "Dec. 22, 2026: Nova Scotia issued an industrial approval for Phase 1. Phase 1 will rely on the provincial grid for 95 MW, which can be cut off or interrupted at peak demand; EverWind plans 200 MWh of battery storage and 42 MW of diesel backup (Halifax Examiner and CTV News, Dec. 22, 2026).",
+      "last_verified": "2026-12-27"
     },
     {
       "id": "national:news:westbank-m3-vancouver-2026",
