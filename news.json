@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27",
+  "lastUpdated": "2026-12-29",
   "signals": [
     {
       "theme": "Enterprise Edge & Sovereign AI",
@@ -44,6 +44,16 @@
       "oceanFallsAngle": "As provinces price data centres by the grid upgrades they trigger, Ocean Falls' model of placing small inference nodes where power and buildings already exist, instead of adding large new loads, keeps compute off the upgrade bill.",
       "url": "https://www.cbc.ca/news/canada/toronto/ontario-data-centres-electricity-rate-9.7441927",
       "pinned": true
+    },
+    {
+      "theme": "Enterprise Edge & Sovereign AI",
+      "date": "2026-12-29",
+      "dateDisplay": "December 2026",
+      "outlet": "CNN Business",
+      "headline": "The future of data centers is tiny",
+      "theFact": "CNN Business reported on Dec. 29, 2026 that the AI industry is shifting from massive, football-field-sized data centres toward smaller, modular and more efficient systems as power, capacity and chip bottlenecks raise costs. Carnegie Mellon's Aditi Raghunathan said AI computing is expected to move from about 80% training last year to 80% inference next year, while startups and researchers work to shrink models so they run on more devices.",
+      "oceanFallsAngle": "It aligns with Ocean Falls' MicroNode and TwinRover architecture: deploying private, sovereign AI locally without hyperscale capital or multi-year utility queues.",
+      "url": "https://www.cnn.com/2026/12/29/business/data-center-efficiency"
     },
     {
       "theme": "Community & Environmental Backlash",
@@ -94,16 +104,6 @@
       "theFact": "Writing in City A.M. on Dec. 18, former UK minister Steve Baker warned that individual hyperscale campuses now concentrate tens of billions of dollars in single-site capital—citing Meta's $27 billion Hyperion project and Microsoft's $364.6 billion in uncommenced leases—leaving no single insurer with the balance sheet to cover them. He urged owners and lenders to limit accumulation exposure and structure captive insurers at Lloyd's to handle perils like power failure without physical damage, cyber events, and conflict.",
       "oceanFallsAngle": "As hyperscale concentration outgrows traditional insurer balance sheets, Ocean Falls reduces single-site accumulation with distributed sub-10 MW compute backed by a dedicated AI Infrastructure Captive Program.",
       "url": "https://www.cityam.com/insure-data-centres-before-their-exxon-valdez-moment/"
-    },
-    {
-      "theme": "Enterprise Edge & Sovereign AI",
-      "date": "2026-12-16",
-      "dateDisplay": "December 2026",
-      "outlet": "Digital Journal",
-      "headline": "71% of Canadian businesses using AI saw a monthly bill spike over 50%, pushing workloads onto owned servers",
-      "theFact": "A Float analysis of more than 10,000 Canadian businesses cited by Digital Journal on Dec. 16 found that 71% of companies buying AI had at least one month where their bill jumped more than 50% under token-based pricing. Lenovo Canada leaders John Barkla and Colin McIsaac noted that an owned eight-GPU server running 24/7 pays for itself in about 13 months versus a three-year cloud commitment—and beats renting over five years at 5.3 hours of daily use—though mid-market firms often lack the staff to run on-premise hardware.",
-      "oceanFallsAngle": "Volatile cloud token bills are pushing Canadian organizations toward local inference, and Ocean Falls' managed on-premise MicroNodes close the exact operations gap mid-market teams cannot staff themselves.",
-      "url": "https://www.digitaljournal.com/article/token-bills-are-pushing-ai-work-onto-servers-companies-own/"
     }
   ]
 }
