@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "signals": [
     {
       "theme": "Enterprise Edge & Sovereign AI",
@@ -44,6 +44,16 @@
       "oceanFallsAngle": "As provinces price data centres by the grid upgrades they trigger, Ocean Falls' model of placing small inference nodes where power and buildings already exist, instead of adding large new loads, keeps compute off the upgrade bill.",
       "url": "https://www.cbc.ca/news/canada/toronto/ontario-data-centres-electricity-rate-9.7441927",
       "pinned": true
+    },
+    {
+      "theme": "Enterprise Edge & Sovereign AI",
+      "date": "2026-12-29",
+      "dateDisplay": "December 2026",
+      "outlet": "TechCrunch",
+      "headline": "AI will get cheaper to use, and pricier to build, in 2027",
+      "theFact": "TechCrunch reported on Dec. 29, 2026 that token consumption has surged 89% since the summer while overall token spending stayed flat, even as GPU prices, supply shortages and rising interest rates make the AI buildout more expensive. Theory Ventures' Tomasz Tunguz predicts corporate AI sovereignty will be the hottest enterprise trend of 2027, with local and encrypted inference becoming the default for the most sensitive work, and expects new U.S. data centre permits to fall to zero amid local moratoriums and political pushback.",
+      "oceanFallsAngle": "Enterprises moving their weights, prompts and context inside their own perimeter while large builds stall is the demand Ocean Falls serves with local, on-premise inference instead of distant hyperscale capacity.",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
     },
     {
       "theme": "Enterprise Edge & Sovereign AI",
@@ -94,16 +104,6 @@
       "theFact": "On Dec. 21, 2026, AXA XL Global Chief Underwriting Officer Jeanmarie Giordano wrote that a data centre is not simply a property, construction, cyber or energy risk, but can be all of these at once. She said their scale, cost and complexity can create significant concentrations of value and accumulation of risk across individual sites, geographies and product lines.",
       "oceanFallsAngle": "Spreading inference across smaller sub-10 MW sites, backed by Ocean Falls' captive program, reduces the single-site accumulation that AXA XL says large data centres concentrate.",
       "url": "https://www.qorusglobal.com/content/31909-data-center-risks-understanding-poly-exposure"
-    },
-    {
-      "theme": "Digital Infrastructure Risk & Insurance",
-      "date": "2026-12-18",
-      "dateDisplay": "December 2026",
-      "outlet": "City A.M.",
-      "headline": "No single insurer can cover hyperscale data centre campuses, driving calls for Lloyd's captives",
-      "theFact": "Writing in City A.M. on Dec. 18, former UK minister Steve Baker warned that individual hyperscale campuses now concentrate tens of billions of dollars in single-site capital—citing Meta's $27 billion Hyperion project and Microsoft's $364.6 billion in uncommenced leases—leaving no single insurer with the balance sheet to cover them. He urged owners and lenders to limit accumulation exposure and structure captive insurers at Lloyd's to handle perils like power failure without physical damage, cyber events, and conflict.",
-      "oceanFallsAngle": "As hyperscale concentration outgrows traditional insurer balance sheets, Ocean Falls reduces single-site accumulation with distributed sub-10 MW compute backed by a dedicated AI Infrastructure Captive Program.",
-      "url": "https://www.cityam.com/insure-data-centres-before-their-exxon-valdez-moment/"
     }
   ]
 }
