@@ -1,5 +1,6 @@
 import { describe, it, beforeEach } from "node:test";
 import assert from "node:assert/strict";
+import worker from "../index.js";
 import { onRequestPost as contactPost } from "../functions/api/contact.js";
 import { onRequestPost as leadPost } from "../functions/api/lead.js";
 
@@ -293,5 +294,32 @@ describe("POST /api/lead", () => {
     assert.equal(data.success, false);
     assert.equal(data.saved, true);
     assert.equal(db.state.contactsUpdated, 1);
+  });
+});
+
+describe("Worker www.oceanfalls.com routing", () => {
+  it("handles POST /api/contact on www.oceanfalls.com without a cross-origin 301 redirect", async () => {
+    const db = createMockDb();
+    const email = createEmailBinding();
+    const res = await worker.fetch(
+      jsonRequest("https://www.oceanfalls.com/api/contact", validContact),
+      { DB: db, EMAIL: email, GOHIGHLEVEL_WEBHOOK_URL: "" },
+      { waitUntil() {} }
+    );
+    const data = await res.json();
+    assert.equal(res.status, 200);
+    assert.equal(data.success, true);
+    assert.equal(db.state.inquiries.length, 1);
+    assert.equal(email.sent.length, 1);
+  });
+
+  it("still redirects non-API requests from www.oceanfalls.com to oceanfalls.com", async () => {
+    const res = await worker.fetch(
+      new Request("https://www.oceanfalls.com/some-page", { method: "GET" }),
+      {},
+      { waitUntil() {} }
+    );
+    assert.equal(res.status, 301);
+    assert.equal(res.headers.get("location"), "https://oceanfalls.com/some-page");
   });
 });
