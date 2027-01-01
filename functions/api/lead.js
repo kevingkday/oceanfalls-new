@@ -1,46 +1,116 @@
 import { ensureSchema } from "./_schema.js";
+import {
+  forwardGoHighLevel,
+  isValidEmail,
+  jsonResponse,
+  sendInquiryEmail,
+  spamRejected,
+  trimField
+} from "./_notify.js";
 
 export async function onRequestPost(context) {
   const db = context.env.DB;
   
   try {
+    if (!db) {
+      return jsonResponse({
+        success: false,
+        message: "Unable to save your request. Please email kevin@oceanfalls.com directly."
+      }, 500);
+    }
+
     await ensureSchema(db);
 
-    const body = await context.request.json();
-    const siteId = parseInt(body.site_id);
+    let body;
+    try {
+      body = await context.request.json();
+    } catch (e) {
+      return jsonResponse({
+        success: false,
+        message: "Invalid JSON payload."
+      }, 400);
+    }
+
+    if (!body || typeof body !== "object" || Array.isArray(body)) {
+      return jsonResponse({
+        success: false,
+        message: "Invalid submission payload."
+      }, 400);
+    }
+
+    const spamError = spamRejected(body);
+    if (spamError) {
+      return jsonResponse({ success: false, message: spamError }, 400);
+    }
+
+    const siteId = parseInt(body.site_id, 10);
     
     if (!siteId) {
-      return new Response(JSON.stringify({
+      return jsonResponse({
         success: false,
-        message: "Missing valid site_id parameter."
-      }), {
-        status: 400,
-        headers: { "Content-Type": "application/json" }
-      });
+        message: "This assessment was not saved, so the follow-up request cannot be submitted. Please email kevin@oceanfalls.com directly."
+      }, 400);
+    }
+
+    const lead = {
+      name: trimField(body.name, 200),
+      company: trimField(body.company, 200),
+      email: trimField(body.email, 320).toLowerCase(),
+      phone: trimField(body.phone, 50),
+      relationship_to_property: trimField(body.relationship_to_property, 200),
+      preferred_contact_method: trimField(body.preferred_contact_method, 80),
+      preferred_window: trimField(body.preferred_window, 200),
+      comments: trimField(body.comments, 5000),
+      assessment_track: trimField(body.assessment_track, 40)
+    };
+
+    if (lead.name.length < 2) {
+      return jsonResponse({ success: false, message: "Please enter your full name." }, 400);
+    }
+    if (!isValidEmail(lead.email)) {
+      return jsonResponse({ success: false, message: "Please enter a valid email address." }, 400);
+    }
+    if (lead.company.length < 2) {
+      return jsonResponse({ success: false, message: "Please enter your organization or company." }, 400);
+    }
+
+    const existingSite = await db.prepare("SELECT id, name, assessment_track FROM sites WHERE id = ?").bind(siteId).first();
+    if (!existingSite) {
+      return jsonResponse({
+        success: false,
+        message: "This assessment was not saved, so the follow-up request cannot be submitted. Please email kevin@oceanfalls.com directly."
+      }, 400);
     }
 
     // Combine scheduling preference with comments if provided
     const combinedComments = [
-      body.preferred_window ? `Preferred Pilot Call Window: ${body.preferred_window}` : "",
-      body.comments || ""
+      lead.preferred_window ? `Preferred Pilot Call Window: ${lead.preferred_window}` : "",
+      lead.comments || ""
     ].filter(Boolean).join(" | ");
     
     // 1. Update the contacts table for the site
-    await db.prepare(`
+    const contactUpdate = await db.prepare(`
       UPDATE contacts 
       SET name = ?, company = ?, email = ?, phone = ?, 
           relationship_to_property = ?, preferred_contact_method = ?, comments = ?
       WHERE site_id = ?
     `).bind(
-      body.name || "",
-      body.company || "",
-      body.email || "",
-      body.phone || "",
-      body.relationship_to_property || "",
-      body.preferred_contact_method || "",
+      lead.name,
+      lead.company,
+      lead.email,
+      lead.phone,
+      lead.relationship_to_property,
+      lead.preferred_contact_method,
       combinedComments,
       siteId
     ).run();
+
+    if (!contactUpdate || !contactUpdate.meta || contactUpdate.meta.changes < 1) {
+      return jsonResponse({
+        success: false,
+        message: "Unable to save your contact details. Please email kevin@oceanfalls.com directly."
+      }, 500);
+    }
     
     // 2. Set lead status to 'New'
     await db.prepare(`
@@ -70,6 +140,41 @@ export async function onRequestPost(context) {
       `).bind(siteId).first();
     } catch (dbErr) {
       console.error("Error fetching site details for webhook:", dbErr);
+    }
+
+    const submittedAt = new Date().toISOString();
+    try {
+      await sendInquiryEmail(context.env, {
+        subject: `[Ocean Falls Assessment Lead] ${lead.assessment_track || existingSite.assessment_track || "assessment"} — ${lead.company}`,
+        replyTo: lead.email,
+        fields: {
+          form: "Site assessment follow-up lead form",
+          site_id: siteId,
+          assessment_track: lead.assessment_track || existingSite.assessment_track || "",
+          site_name: (siteDetails && siteDetails.site_name) || existingSite.name || "",
+          city: siteDetails ? siteDetails.city : "",
+          province_state: siteDetails ? siteDetails.province_state : "",
+          classification: siteDetails ? siteDetails.classification : "",
+          calculated_score: siteDetails ? siteDetails.calculated_score : "",
+          confidence_level: siteDetails ? siteDetails.confidence_level : "",
+          name: lead.name,
+          email: lead.email,
+          phone: lead.phone,
+          company: lead.company,
+          relationship_to_property: lead.relationship_to_property,
+          preferred_contact_method: lead.preferred_contact_method,
+          preferred_window: lead.preferred_window,
+          comments: lead.comments,
+          submitted_at: submittedAt
+        }
+      });
+    } catch (emailErr) {
+      console.error("Assessment lead email failed:", emailErr && emailErr.code, emailErr);
+      return jsonResponse({
+        success: false,
+        saved: true,
+        message: "Your request was saved, but we could not deliver the notification. Please email kevin@oceanfalls.com directly."
+      }, 502);
     }
 
     // 4. Trigger GoHighLevel Webhook (if URL configured)
@@ -286,45 +391,21 @@ export async function onRequestPost(context) {
           generated_body: generatedBody
         };
 
-        const postPromise = fetch(ghlUrl, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(ghlPayload)
-        }).then(res => {
-          if (!res.ok) {
-            console.error("GoHighLevel Webhook returned error status:", res.status);
-          } else {
-            console.log("Successfully posted lead contact details to GoHighLevel.");
-          }
-        }).catch(err => {
-          console.error("Failed to send webhook to GoHighLevel:", err);
-        });
-
-        if (context.waitUntil) {
-          context.waitUntil(postPromise);
-        } else {
-          await postPromise;
-        }
+        await forwardGoHighLevel(context.env, ghlPayload, context.waitUntil);
       } catch (ghlErr) {
         console.error("Error setting up GoHighLevel webhook payload:", ghlErr);
       }
     }
     
-    return new Response(JSON.stringify({
+    return jsonResponse({
       success: true,
       message: "Lead information successfully recorded."
-    }), {
-      headers: { "Content-Type": "application/json" }
     });
   } catch (error) {
     console.error("Error saving lead details:", error);
-    return new Response(JSON.stringify({
+    return jsonResponse({
       success: false,
-      message: "Failed to record contact information.",
-      error: error.message
-    }), {
-      status: 500,
-      headers: { "Content-Type": "application/json" }
-    });
+      message: "Failed to record contact information. Please email kevin@oceanfalls.com directly."
+    }, 500);
   }
 }

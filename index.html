@@ -763,6 +763,10 @@
                 <div class="col-span-12 md:col-span-6 md:col-start-7">
                     <form id="native-contact-form" action="#" method="POST"
                         class="space-y-6 bg-surface p-6 md:p-10 border border-outline-variant/15 shadow-sm">
+                        <div style="position:absolute;left:-9999px;opacity:0;height:0;width:0;overflow:hidden;" aria-hidden="true">
+                            <label for="contact-hp-website">Website</label>
+                            <input type="text" id="contact-hp-website" name="company_website" autocomplete="off" tabindex="-1" />
+                        </div>
                         <div>
                             <label for="contact-name"
                                 class="block font-label font-semibold text-xs uppercase tracking-widest text-primary mb-2">Full
@@ -825,6 +829,7 @@
                             class="w-full bg-primary text-on-primary py-4 font-label font-semibold uppercase tracking-widest text-sm hover:bg-on-background transition-colors duration-300 shadow-md">
                             Submit Inquiry
                         </button>
+                        <div id="contact-form-feedback" class="hidden text-sm font-body leading-relaxed" role="alert"></div>
                     </form>
                 </div>
             </div>
@@ -1096,13 +1101,19 @@
             }
 
             // Native Contact Form Submission Handling
+            const contactFormLoadedAt = Date.now();
             if (contactForm) {
                 contactForm.addEventListener('submit', async (e) => {
                     e.preventDefault();
                     const submitBtn = contactForm.querySelector('button[type="submit"]');
+                    const feedbackEl = document.getElementById('contact-form-feedback');
                     if (submitBtn) {
                         submitBtn.disabled = true;
                         submitBtn.innerText = 'Submitting...';
+                    }
+                    if (feedbackEl) {
+                        feedbackEl.className = 'hidden text-sm font-body leading-relaxed';
+                        feedbackEl.textContent = '';
                     }
 
                     const formData = {
@@ -1111,33 +1122,56 @@
                         phone: document.getElementById('contact-phone')?.value || '',
                         company: document.getElementById('contact-company')?.value || '',
                         interest: selectInterest?.value || '',
-                        message: document.getElementById('contact-message')?.value || ''
+                        message: document.getElementById('contact-message')?.value || '',
+                        hp_website: document.getElementById('contact-hp-website')?.value || '',
+                        form_elapsed_ms: Date.now() - contactFormLoadedAt
+                    };
+
+                    const showContactError = (message) => {
+                        if (feedbackEl) {
+                            feedbackEl.className = 'text-sm font-body leading-relaxed text-error';
+                            feedbackEl.innerHTML = `${message} You can also email <a class="underline font-semibold" href="mailto:kevin@oceanfalls.com">kevin@oceanfalls.com</a> directly.`;
+                        }
+                        if (submitBtn) {
+                            submitBtn.disabled = false;
+                            submitBtn.innerText = 'Submit Inquiry';
+                        }
                     };
 
                     try {
-                        await fetch('/api/contact', {
+                        const res = await fetch('/api/contact', {
                             method: 'POST',
                             headers: { 'Content-Type': 'application/json' },
                             body: JSON.stringify(formData)
                         });
-                    } catch (err) {
-                        console.log('Submission forwarded:', err);
-                    }
+                        let data = {};
+                        try {
+                            data = await res.json();
+                        } catch (parseErr) {
+                            data = {};
+                        }
 
-                    const isCaptive = formData.interest === 'captive-access';
-                    contactForm.innerHTML = `
-                        <div class="py-12 px-6 text-center space-y-4">
-                            <span class="material-symbols-outlined text-5xl text-primary">check_circle</span>
-                            <h4 class="font-headline font-bold text-2xl text-on-background">
-                                ${isCaptive ? 'Early Access Request Received' : 'Inquiry Received'}
-                            </h4>
-                            <p class="font-body text-sm text-on-surface-variant max-w-md mx-auto leading-relaxed">
-                                ${isCaptive
-                                    ? 'Thank you for your interest in the AI Infrastructure Captive Program. We have added your organization to our pilot review queue and our team will be in touch shortly.'
-                                    : 'Thank you for contacting Ocean Falls Technology Corp. We have received your inquiry and our team will be in touch.'}
-                            </p>
-                        </div>
-                    `;
+                        if (!res.ok || !data.success) {
+                            throw new Error(data.message || 'We could not send your inquiry.');
+                        }
+
+                        const isCaptive = formData.interest === 'captive-access';
+                        contactForm.innerHTML = `
+                            <div class="py-12 px-6 text-center space-y-4">
+                                <span class="material-symbols-outlined text-5xl text-primary">check_circle</span>
+                                <h4 class="font-headline font-bold text-2xl text-on-background">
+                                    ${isCaptive ? 'Early Access Request Received' : 'Inquiry Received'}
+                                </h4>
+                                <p class="font-body text-sm text-on-surface-variant max-w-md mx-auto leading-relaxed">
+                                    ${isCaptive
+                                        ? 'Thank you for your interest in the AI Infrastructure Captive Program. We have added your organization to our pilot review queue and our team will be in touch shortly.'
+                                        : 'Thank you for contacting Ocean Falls Technology Corp. We have received your inquiry and our team will be in touch.'}
+                                </p>
+                            </div>
+                        `;
+                    } catch (err) {
+                        showContactError(err.message || 'We could not send your inquiry. Please try again.');
+                    }
                 });
             }
         });

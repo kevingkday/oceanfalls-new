@@ -6,3 +6,7 @@ node_modules
 wrangler.jsonc
 package.json
 package-lock.json
+tests
+tests/**
+docs
+docs/**

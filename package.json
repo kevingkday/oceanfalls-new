@@ -1,0 +1,12 @@
+{
+  "name": "oceanfalls-new",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/contact-lead.test.js",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}
