@@ -333,6 +333,7 @@
 
         <!-- Assessment Workspace -->
         <section class="py-10 md:py-14 px-6 md:px-12 bg-surface">
+            <div id="assessment-submit-error" class="hidden max-w-4xl mx-auto mb-6 text-sm font-body leading-relaxed text-error" role="alert"></div>
 
             <!-- ========================================================== -->
             <!-- WIZARD CONTAINER (Defaults to Track A: MicroNode)          -->
@@ -1310,7 +1311,7 @@
             btn.disabled = true;
             btn.innerText = "Calculating Readiness...";
 
-            const errorEl = document.getElementById("mn-assessment-error");
+            const errorEl = document.getElementById("assessment-submit-error");
             if (errorEl) {
                 errorEl.classList.add("hidden");
                 errorEl.textContent = "";
@@ -1380,7 +1381,7 @@
             btn.disabled = true;
             btn.innerText = "Calculating Speed-to-Power...";
 
-            const errorEl = document.getElementById("ind-assessment-error");
+            const errorEl = document.getElementById("assessment-submit-error");
             if (errorEl) {
                 errorEl.classList.add("hidden");
                 errorEl.textContent = "";
@@ -1416,7 +1417,8 @@
             const isMicroNode = track === "micronode";
 
             document.getElementById("wizard-box").classList.add("hidden");
-            document.getElementById("path-selector-box").classList.add("hidden");
+            const pathSelector = document.getElementById("path-selector-box");
+            if (pathSelector) pathSelector.classList.add("hidden");
             document.getElementById("results-box").classList.remove("hidden");
             window.scrollTo({ top: document.getElementById("results-box").offsetTop - 90, behavior: "smooth" });
 
