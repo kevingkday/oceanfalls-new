@@ -613,6 +613,7 @@
                             Calculate MicroNode Readiness
                         </button>
                     </div>
+                    <div id="mn-assessment-error" class="hidden mt-4 text-sm font-body leading-relaxed text-error" role="alert"></div>
                 </form>
 
                 <!-- ====================================================== -->
@@ -870,6 +871,7 @@
                             Calculate Speed-to-Power Score
                         </button>
                     </div>
+                    <div id="ind-assessment-error" class="hidden mt-4 text-sm font-body leading-relaxed text-error" role="alert"></div>
                 </form>
             </div>
 
@@ -961,6 +963,10 @@
                     <form id="lead-form" onsubmit="handleLeadSubmit(event)" class="space-y-6 max-w-xl mx-auto bg-surface p-8 border border-outline-variant/15 shadow-sm">
                         <input type="hidden" id="lead_site_id" value="" />
                         <input type="hidden" id="lead_track" value="micronode" />
+                        <div style="position:absolute;left:-9999px;opacity:0;height:0;width:0;overflow:hidden;" aria-hidden="true">
+                            <label for="lead_hp_website">Website</label>
+                            <input type="text" id="lead_hp_website" name="company_website" autocomplete="off" tabindex="-1" />
+                        </div>
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                             <div>
@@ -1030,6 +1036,7 @@
                         <button type="submit" id="lead-submit-btn" class="w-full bg-primary text-on-primary py-4 font-label font-semibold uppercase tracking-widest text-sm hover:bg-on-background transition-colors duration-300 shadow-sm">
                             Schedule a 15-Minute MicroNode Pilot Assessment
                         </button>
+                        <div id="lead-form-error" class="hidden text-sm font-body leading-relaxed text-error" role="alert"></div>
                     </form>
                 </div>
 
@@ -1303,6 +1310,12 @@
             btn.disabled = true;
             btn.innerText = "Calculating Readiness...";
 
+            const errorEl = document.getElementById("mn-assessment-error");
+            if (errorEl) {
+                errorEl.classList.add("hidden");
+                errorEl.textContent = "";
+            }
+
             try {
                 const response = await fetch("/api/assessments", {
                     method: "POST",
@@ -1310,15 +1323,16 @@
                     body: JSON.stringify(payload)
                 });
                 const data = await response.json();
-                if (data.success) {
-                    displayResults(data.result, data.site_id, "micronode", payload);
-                } else {
+                if (!response.ok || !data.success || !data.site_id) {
                     throw new Error(data.message || "Assessment error");
                 }
+                displayResults(data.result, data.site_id, "micronode", payload);
             } catch (err) {
-                console.warn("API fallback calculation used:", err);
-                const fallbackResult = computeLocalFallback(payload, "micronode");
-                displayResults(fallbackResult, 0, "micronode", payload);
+                console.error("Assessment submission failed:", err);
+                if (errorEl) {
+                    errorEl.classList.remove("hidden");
+                    errorEl.innerHTML = `${err.message || "We could not save this assessment."} Please try again, or email <a class="underline font-semibold" href="mailto:kevin@oceanfalls.com">kevin@oceanfalls.com</a> directly.`;
+                }
             } finally {
                 btn.disabled = false;
                 btn.innerText = "Calculate MicroNode Readiness";
@@ -1366,6 +1380,12 @@
             btn.disabled = true;
             btn.innerText = "Calculating Speed-to-Power...";
 
+            const errorEl = document.getElementById("ind-assessment-error");
+            if (errorEl) {
+                errorEl.classList.add("hidden");
+                errorEl.textContent = "";
+            }
+
             try {
                 const response = await fetch("/api/assessments", {
                     method: "POST",
@@ -1373,15 +1393,16 @@
                     body: JSON.stringify(payload)
                 });
                 const data = await response.json();
-                if (data.success) {
-                    displayResults(data.result, data.site_id, "industrial", payload);
-                } else {
+                if (!response.ok || !data.success || !data.site_id) {
                     throw new Error(data.message || "Assessment error");
                 }
+                displayResults(data.result, data.site_id, "industrial", payload);
             } catch (err) {
-                console.warn("API fallback calculation used:", err);
-                const fallbackResult = computeLocalFallback(payload, "industrial");
-                displayResults(fallbackResult, 0, "industrial", payload);
+                console.error("Assessment submission failed:", err);
+                if (errorEl) {
+                    errorEl.classList.remove("hidden");
+                    errorEl.innerHTML = `${err.message || "We could not save this assessment."} Please try again, or email <a class="underline font-semibold" href="mailto:kevin@oceanfalls.com">kevin@oceanfalls.com</a> directly.`;
+                }
             } finally {
                 btn.disabled = false;
                 btn.innerText = "Calculate Speed-to-Power Score";
@@ -1505,11 +1526,35 @@
                 phone: document.getElementById("lead_phone").value.trim(),
                 preferred_contact_method: document.getElementById("lead_contact_method").value,
                 preferred_window: preferredWindow,
-                comments: document.getElementById("lead_comments").value.trim()
+                comments: document.getElementById("lead_comments").value.trim(),
+                hp_website: document.getElementById("lead_hp_website") ? document.getElementById("lead_hp_website").value : "",
+                form_elapsed_ms: Date.now() - assessmentFormLoadedAt
             };
+
+            const errorEl = document.getElementById("lead-form-error");
+            if (errorEl) {
+                errorEl.classList.add("hidden");
+                errorEl.textContent = "";
+            }
 
             btn.disabled = true;
             btn.innerText = "Submitting Request...";
+
+            const showLeadError = (message) => {
+                if (errorEl) {
+                    errorEl.classList.remove("hidden");
+                    errorEl.innerHTML = `${message} You can also email <a class="underline font-semibold" href="mailto:kevin@oceanfalls.com">kevin@oceanfalls.com</a> directly.`;
+                }
+                btn.disabled = false;
+                btn.innerText = isMicroNode
+                    ? "Schedule a 15-Minute MicroNode Pilot Assessment"
+                    : "Submit Site for Infrastructure Review";
+            };
+
+            if (!payload.site_id) {
+                showLeadError("This assessment was not saved, so the follow-up request cannot be submitted.");
+                return;
+            }
 
             try {
                 const response = await fetch("/api/lead", {
@@ -1517,22 +1562,19 @@
                     headers: { "Content-Type": "application/json" },
                     body: JSON.stringify(payload)
                 });
-                const data = await response.json();
-                if (!data.success && payload.site_id) {
+                let data = {};
+                try {
+                    data = await response.json();
+                } catch (parseErr) {
+                    data = {};
+                }
+                if (!response.ok || !data.success) {
                     throw new Error(data.message || "Submission failed");
                 }
                 showLeadConfirmation(payload, isMicroNode);
             } catch (err) {
                 console.error(err);
-                if (!payload.site_id) {
-                    showLeadConfirmation(payload, isMicroNode);
-                } else {
-                    alert("An error occurred while submitting your request. Please try again.");
-                    btn.disabled = false;
-                    btn.innerText = isMicroNode
-                        ? "Schedule a 15-Minute MicroNode Pilot Assessment"
-                        : "Submit Site for Infrastructure Review";
-                }
+                showLeadError(err.message || "An error occurred while submitting your request. Please try again.");
             }
         }
 
@@ -1552,64 +1594,6 @@
 
         function resetAssessment() {
             window.location.href = "/site-assessment";
-        }
-
-        // Local fallback evaluator when viewing static file offline
-        function computeLocalFallback(data, track) {
-            if (track === "micronode") {
-                const needsAudit = (data.mn_electrical || "").toLowerCase().includes("not sure");
-                return {
-                    classification: needsAudit ? "Electrical / Network Audit Needed" : "Ready for Pilot",
-                    calculated_score: needsAudit ? 68 : 88,
-                    confidence_level: needsAudit ? "Medium" : "High",
-                    key_strengths: [
-                        `Strong sovereign AI fit for ${data.mn_org_type} under ${data.mn_compliance}.`,
-                        `Selected workload(s): ${(data.mn_use_cases || []).join(", ")}.`,
-                        `Proposed placement: ${data.mn_placement}.`
-                    ],
-                    verification_issues: [
-                        "Confirm receptacle type and breaker allocation at proposed placement location.",
-                        `Validate initial document connectors for ${data.mn_doc_volume}.`
-                    ],
-                    potential_constraints: [
-                        needsAudit
-                            ? "Electrical circuit capacity requires a brief on-site check."
-                            : "No major physical or electrical blockers identified."
-                    ],
-                    recommended_steps: [
-                        "Schedule a 15-minute MicroNode Pilot Assessment call below.",
-                        "Confirm physical placement and local VLAN boundary with your IT lead."
-                    ]
-                };
-            } else {
-                const fastTrack = ["1-3 MW", "3-5 MW", "5-10 MW"].includes(data.capacity_band) &&
-                    !(data.interconnection_status || "").includes("Requires utility upgrade");
-                return {
-                    classification: fastTrack
-                        ? "Fast-Track Qualified (Sub-10 MW Speed-to-Power)"
-                        : "Promising Brownfield Candidate — Verification Needed",
-                    calculated_score: fastTrack ? 84 : 66,
-                    confidence_level: "High",
-                    key_strengths: [
-                        `${data.site_classification} with ${data.capacity_band} target capacity.`,
-                        `Interconnection profile: ${data.interconnection_status}.`,
-                        `Cooling & footprint: ${data.pad_space} (${data.cooling_suitability}).`
-                    ],
-                    verification_issues: [
-                        "Verify single-line diagram (SLD) and transformer nameplate MVA.",
-                        "Confirm carrier fiber splice point and lateral routing."
-                    ],
-                    potential_constraints: [
-                        fastTrack
-                            ? "No major fast-track disqualifiers identified."
-                            : "Interconnection or backhaul timeline requires technical verification."
-                    ],
-                    recommended_steps: [
-                        "Submit your site below for an Ocean Falls Infrastructure Review.",
-                        "Gather recent utility bills and transformer nameplate specs."
-                    ]
-                };
-            }
         }
 
         // Default to Track A (MicroNode), or open Track B on ?track=power / ?track=industrial

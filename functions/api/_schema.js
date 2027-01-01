@@ -227,6 +227,29 @@ export async function ensureSchema(db) {
     console.error("Newsletter table init error:", err);
   }
 
+  // 5. Ensure contact_inquiries table exists so website inquiries persist even if email fails
+  try {
+    await db.prepare(`
+      CREATE TABLE IF NOT EXISTS contact_inquiries (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        name TEXT,
+        email TEXT,
+        phone TEXT,
+        company TEXT,
+        interest TEXT,
+        message TEXT,
+        source TEXT DEFAULT 'oceanfalls-website-contact',
+        email_status TEXT DEFAULT 'pending',
+        created_at TEXT
+      )
+    `).run();
+    await db.prepare(`
+      CREATE INDEX IF NOT EXISTS idx_contact_inquiries_created_at ON contact_inquiries(created_at)
+    `).run();
+  } catch (err) {
+    console.error("Contact inquiries table init error:", err);
+  }
+
   console.log("Database schema successfully verified and initialized.");
 }
 
